@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T01:00+08:00",
+ "generated": "2026-11-29T04:45+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,8 +9,8 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": true,
- "model": "haiku",
+ "claude_ok": false,
+ "model": null,
  "claude_at": "2026-11-29T01:00+08:00",
  "summary": "聯儲局 12 月加息機會已升至 100%，市場幾乎全面定價，對高估值科技股構成壓力。通脹數字各方報道唔一致，要以官方數據為準。NVDA 有出貨暫停傳聞，SNDK 由高位急跌，AI 相關股波動仍大。",
  "items": [

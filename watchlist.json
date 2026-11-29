@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-11-29",
  "entries": [
   {
    "sym": "CAG",
@@ -24,7 +24,7 @@
    "added": "2026-11-22",
    "entry_price": 14.92,
    "cap_b": 7.1,
-   "price": 14.920000076293945
+   "price": 15.520000457763672
   },
   {
    "sym": "IPGP",
@@ -49,7 +49,7 @@
    "added": "2026-11-22",
    "entry_price": 58.64,
    "cap_b": 2.5,
-   "price": 58.63999938964844
+   "price": 63.689998626708984
   },
   {
    "sym": "NVMI",
@@ -74,7 +74,7 @@
    "added": "2026-11-22",
    "entry_price": 280.86,
    "cap_b": 8.9,
-   "price": 280.8599853515625
+   "price": 306.8500061035156
   },
   {
    "sym": "AXSM",
@@ -99,7 +99,32 @@
    "added": "2026-11-22",
    "entry_price": 129.36,
    "cap_b": 6.8,
-   "price": 129.36000061035156
+   "price": 147.91000366210938
+  },
+  {
+   "sym": "VRTX",
+   "name": "Vertex Pharmaceuticals",
+   "theme": "biotech-pharma",
+   "industry": "大型生物科技（腎病新藥）",
+   "event": "povetacicept（IgA 腎病）FDA 審批決定延遲到 2027 年 2 月 28 日或之前",
+   "event_date": "2027-02-28",
+   "window_end": "2027-02-28",
+   "window": "2027 年 2 月 28 日或之前（FDA 延長審批最多三個月）",
+   "date_confirmed": true,
+   "why": "FDA 將 Vertex 回覆嘅資料當成「重大修訂」，所以延長審批，唔係拒絕。消息出咗之後，股價由 564 美元跌到大約 525–535 美元，市場期望已經降低，如果 2 月獲批有機會收復失地。風險：有人入咗公民請願，要求每月監測免疫球蛋白，可能令藥物標籤更嚴；對手 Vera Therapeutics 就因為今次延遲受惠。",
+   "priced_in": "med",
+   "priced_in_model": "med",
+   "ret3m": -0.013,
+   "buy_low": 500.0,
+   "buy_high": 535.0,
+   "stop": 470.0,
+   "exit_plan": "run-up",
+   "exit_note": "審批日前如果回升到 560 美元以上，可以分批減一半，餘下嘅等結果先決定。",
+   "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFN4X2VZYVE2RXhBLUxCMDE3eGRFNldETTNqN3ppOElGaHRqU1RlMXdMSldUd0N2X0I4MHZkd2NTcEk0TVFSQkV4M1JEdUctWlBjR0dMbjJnR3hGUnVwZzFIZ2U0WnpqSm5BMG1VM19sdV9aSUIxcjg3RjVuSGdMNDBaTHhvZ2M?oc=5",
+   "added": "2026-11-29",
+   "entry_price": 534.57,
+   "cap_b": 135.5,
+   "price": 534.5700073242188
   },
   {
    "sym": "BMRN",
@@ -124,7 +149,7 @@
    "added": "2026-11-22",
    "entry_price": 60.41,
    "cap_b": 11.7,
-   "price": 60.40999984741211
+   "price": 67.94999694824219
   }
  ],
  "archive": []

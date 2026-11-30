@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:00+08:00",
+ "generated": "2026-11-30T18:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -11,9 +11,140 @@
  ],
  "claude_ok": true,
  "model": "haiku",
- "claude_at": "2026-11-30T12:00+08:00",
- "summary": "市場今日反彈，QQQ、QQQM 升約 2.7%，主要因為科技股反彈。最大風險係聯儲局：市場押注再加息，而且 12 月議息前進入靜默期。英偉達受華府質詢同毛利壓力憂慮影響，要留意。台積電（TSM）升 3.21%，名單入面同核實搜尋都搵唔到明確原因，唔好自己估。",
+ "claude_at": "2026-11-30T18:00+08:00",
+ "summary": "而家最要留意三件事：市場押注聯儲局 12 月加息，會壓住大市同高估值科技股；英偉達黃仁勳本週要出席國會質詢，加上新晶片傳聞，令 AI 股波動增加；SNDK 同 TSM 受 AI 記憶體及晶片需求消息帶動反彈。對你嘅持倉：科技股反彈力強，但波幅大，指數 ETF（VOO、QQQ）同樣受利率影響。",
  "items": [
+  {
+   "time": "2026-11-30 17:45",
+   "headline": "而家係咪買 Alphabet 嘅好時機？歷史點睇",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFVtZUFIVWptRUpCZlFRc2RYME9KbG4xUWpaejBRVkVQRlpHOS1xaG5JV3VIakJ0RVZMd2RKRC1kbEk0OTFfcXBwYnJkTThFdlBQdjFHVHlxS3ZxQmE1VVJFX1U2Z25iRWxNeHVYZ2dfRndnU25ZeTFwYV9ULW9qdmx0SkFWYjhsYXg2UkdKZFFob051T2tVcmw3bmY3NmF5eExB?oc=5",
+   "summary": "文章從歷史角度討論 Alphabet 股價，屬觀點文章，名單入面冇 Alphabet 公司新公告。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "mixed",
+     "why": "觀點文章冇新基本面消息，對股價方向冇明確影響"
+    }
+   ],
+   "takeaway": "GOOG 昨日升 0.54%，名單入面暫時冇 Alphabet 公司新聞；觀點文章唔等於新事實，留意公司公告即可。",
+   "found": "2026-11-30 18:00"
+  },
+  {
+   "time": "2026-11-30 17:29",
+   "headline": "英偉達傳推出 Blackwell 之後兩款新晶片",
+   "source": "TradingKey",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd1pXMWt4VHk3MS1ZLVVKN1d4OVZkdEVfeEJ0NlVjbmUwd0RLODN5QURsWFdNOE9TN0hhenVBcTM3MUVYMzUwLThianViRmFGQi1TRU5VNXFwNFNLZnlRaFI2QzkzOGdZb09mTjBKblg0b2g4SWdZUFB5RW5CazNJbC1LNDhiZUdFNjRVX2xKSXVOd0h4OFhSMDFOeDVxSjRfZ05raE5EQ00yUjBpV2tLdVN2NEJvdw?oc=5",
+   "summary": "報道指英偉達會推出 Blackwell 之後嘅兩款新晶片，文章亦討論呢啲新產品會否紓緩國會質詢帶來嘅壓力。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "up",
+     "why": "新產品線有助市場對長遠增長嘅想像，但仍屬報道，未有官方公布"
+    }
+   ],
+   "takeaway": "新產品消息要等公司正式公布先作實；持有 NVDA 嘅人留意英偉達官方公告。",
+   "found": "2026-11-30 18:00"
+  },
+  {
+   "time": "2026-11-30 17:04",
+   "headline": "黃仁勳本週要面對國會質詢",
+   "source": "TradingKey",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMU9SUFp4SWlaSkZoYkdJZm9hbUpUaGViWEhXNFdVR3VienZyWUpwV1U3V1dFNEpBQldHNW1fY3piUVZqaFM1anFSUXFOWURmc0YzVC1YX0hLTEowbWZ1VGI5NUxtLTg5MmlNNDN2RVlzNC1ZbkpkUXVYWUgzT2ZEQUg4bjVoTDZadHJ6bXByVDVwQzNiaDZHOXFEOFotUG1IMEVwX1lfS1M2ams0T2xaYVQ4T2NXSEhnOWxwS2ZxU1dKS3pfMlFzR3pB?oc=5",
+   "summary": "報道指黃仁勳本週出席國會聆訊，市場關注英偉達股價會否受影響，議員早前已質疑特朗普喺其復任中嘅角色。",
+   "level": "high",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "國會質詢帶來政策及政治不確定性，影響方向暫時未定"
+    }
+   ],
+   "takeaway": "持有 NVDA 嘅人可以留意聆訊有咩政策消息；消息未出之前，唔使單憑標題判斷。",
+   "found": "2026-11-30 18:00"
+  },
+  {
+   "time": "2026-11-30 16:35",
+   "headline": "MU、SNDK 隔夜升：AI 或吃掉明年三分一 DRAM 產能",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR1F3X1ZwZ0dxb1BwNjh6NVdqTU5CVGNMNUp0WWtvNmV3cEdqSGh2LTh6b0xudUxPWTRVSWFtM3JPNTE1SkVLWGQ0VzdXMXE0MUIzQmRuMjRyQk11U0dKdlVydndYLXlpOU1URUluTUtZN2Y0Nm12QUYyX3pTUEM5VTdCaDEtc1p0aG1oMkpRRTRWM0wxZWc?oc=5",
+   "summary": "報道引述分析，AI 需求可能佔明年三分之一 DRAM 晶圓產能，MU、SNDK 同 SKHY 隔夜造好。",
+   "level": "high",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "SNDK",
+     "dir": "up",
+     "why": "記憶體供應趨緊嘅預期有利價格同收入前景"
+    }
+   ],
+   "takeaway": "SNDK 波幅仍然大；呢類係行業分析預測，唔係已確認嘅業績，留意公司之後公布嘅數字。",
+   "found": "2026-11-30 18:00"
+  },
+  {
+   "time": "2026-11-30 16:02",
+   "headline": "SanDisk 跌 50% 與基本面脫節？分析：評級上調",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHdxWXJxbWtlTFVQSU1nbnp6dXlsb3pkNHBzYTNhUE1sZjkwT2JqM3czNGhxNUIweHBnLUFnTVBqblJvejFYOWhBMXE2emVTejhXaXZPd3RlbWMwa1pVaFNYamViTWdqZ3FlWXZ3eFhMdEpEV01ZalNXejQ5b3g2OXVRYTE0NkVMQV9WOGNMUm95bnptZ3VzWHF6TWwwMm1WaUQ0Tg?oc=5",
+   "summary": "分析文章認為 SNDK 跌約 50% 與基本面脫節，並帶有評級上調嘅字眼，屬於個人意見文章。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "SNDK",
+     "dir": "up",
+     "why": "分析認為股價被低估，但仍只屬意見，未必代表結果"
+    }
+   ],
+   "takeaway": "呢類係分析意見，唔係公司公告；持有 SNDK 嘅人可以留意之後業績同股價走勢。",
+   "found": "2026-11-30 18:00"
+  },
+  {
+   "time": "2026-11-30 16:01",
+   "headline": "台積電反彈 3.91%，仍低過主要平均線",
+   "source": "tokenpost",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rSG1TR0NDcGcxcHdqTnVINklnemF5emJ4cXBaQ3QxdFZMZ1BHMnM0UVMyaXVVUml6ZzF5cWxfdUJiM1B6OXNNVHliT3BqZDNQOWVZamlacHV5dw?oc=5",
+   "summary": "台積電股價反彈 3.91%，但仍低於主要平均線。名單入面暫時冇講清楚 TSM 昨日升約 3% 嘅直接原因。",
+   "level": "high",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "mixed",
+     "why": "今日反彈，但未突破主要平均線，走勢仍要再確認"
+    }
+   ],
+   "takeaway": "TSM 單日升 3% 唔代表趨勢已經轉好；留意佢能否守住或升穿主要均線。",
+   "found": "2026-11-30 18:00"
+  },
+  {
+   "time": "2026-11-30 15:58",
+   "headline": "市場押注聯儲局 12 月加息",
+   "source": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbDVOVUZ5OWFiS214a3g1RkZ5bzc3UlFLWkoycjU2WW5jRWZLemZwOGFVYzBSZHJPMlJSdEsxU0lBd0JUS0N4R1k4azhnVE9JSldrNWM0djBkZEFOdVlHMUFxdlNERWkyT09jWXRYelozRlpQOGFaSkI2SDRSUmJycndRbzhjUE85NFFDeGxEZENUeHlENnVFemJZdDRIUmh0TmltVUpuNVRDNFRUYTJzTGI2MW5SRk9GaktpT245MA?oc=5",
+   "summary": "文章討論聯儲局 12 月加息對股市、AI 股同比特幣嘅可能影響，市場對加息嘅關注度偏高。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "加息會推高借貸成本，科技股估值較敏感，受壓風險較大"
+    },
+    {
+     "sym": "VOO",
+     "dir": "down",
+     "why": "大市估值受利率預期影響，加息預期會令指數承壓"
+    }
+   ],
+   "takeaway": "你持有嘅指數 ETF 會受大市影響；留意聯儲局議息同之後嘅通脹及就業數據，唔好單靠新聞標題判斷。",
+   "found": "2026-11-30 18:00"
+  },
   {
    "time": "2026-11-30 11:25",
    "headline": "聯儲局進入靜默期，市場押注再加息三次",
@@ -526,21 +657,26 @@
   },
   {
    "time": "2026-11-30 00:08",
-   "headline": "標普 500 由高位跌 11.6% 進入調整",
+   "headline": "標普 500 據報跌約 11.6% 進入修正",
    "source": "Pluang",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV25CZHEteHZaYnBjUFd6Z0szdndHb19SOXNDUHRsR09UcFR0NzUxWjNab3B6OWQtaW1NOEdFTFVFVUhvNW90aF85X0MzcV8xdkQzQ3E0VF9FNUtmdi1RU3lpY3JkTVozSVNjdkQwUzVjdk5BRWN2NFB3c0w0RkhINDNYd0E1Ql95QVpJemhhVVkxZEdRZW5jRHRn?oc=5",
-   "summary": "標題指標普 500 已由高位跌 11.6%，進入調整區，文章並提及歷史上調整後曾有反彈。",
-   "level": "high",
+   "summary": "報道指標普 500 曾跌約 11.6% 進入修正區，屬近期較大嘅回調，之後大市已有反彈。",
+   "level": "medium",
    "scope": "market",
    "affects": [
     {
      "sym": "VOO",
      "dir": "mixed",
-     "why": "VOO 追蹤標普 500，大市調整會直接影響佢"
+     "why": "大市波動令指數 ETF 短期起跌幅度較大"
+    },
+    {
+     "sym": "QQQ",
+     "dir": "mixed",
+     "why": "科技股偏進取，波動通常較大"
     }
    ],
-   "takeaway": "VOO 跟大市走，留意大市能否企穩；歷史反彈只係參考，唔保證會重演。",
-   "found": "2026-11-30 01:00"
+   "takeaway": "指數 ETF 受大市影響大，回調時波動會較大；留意大市走勢，唔使因單一新聞作決定。",
+   "found": "2026-11-30 18:00"
   },
   {
    "time": "2026-11-30 00:08",
@@ -677,152 +813,6 @@
    ],
    "takeaway": "留意息率相關數據同議息消息，波動期間唔好單憑新聞作決定。",
    "found": "2026-11-30 01:00"
-  },
-  {
-   "time": "2026-11-29 22:00",
-   "headline": "股市或已見底，但聯儲局仍是變數",
-   "source": "MarketWatch",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnBOLWFqYURfdG14ZU9kbjdnUUtCMUdQYTNucWt3eDV0WWV4YVZVNDFQb2lpdnJvTDJyTG90VExDNmtGamdPVEtBa0RuN3dFXzVmMVVRdDhJTWtwRlBRWVVwTEp3OWNVNlJrQWRHNlNnM1lSbUN0bkFkeVE3STUyY1BpNWRtaXBVYXZNQjhDMF9GbGlEXy1EaEVWS0lZMFVoanVzalJqRnlOd2cyV0lvaldNRQ?oc=5",
-   "summary": "文章指股市有機會已見底，但聯儲局會否加息仍然係最大變數。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "mixed",
-     "why": "VOO 跟住大市走，息率走向會直接影響股市"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "mixed",
-     "why": "科技股對利率較敏感，走勢取決於息率消息"
-    }
-   ],
-   "takeaway": "留意息率同議息消息，單日反彈未必代表趨勢已經改變。",
-   "found": "2026-11-30 01:00"
-  },
-  {
-   "time": "2026-11-29 21:46",
-   "headline": "馬斯克話超級智能令軟件護城河消失，英偉達 CUDA 優勢受質疑",
-   "source": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONk9ocDRZdVE1OVRCQnFxcnFsSGxoaHZJa3M4WlQyWnNpWUpYMGQtN0V1VUdGenp4T1lfcWs4WmVVeUotcmlCRWZlTDZ0UnBFbjFJMDl2REJKTmJfbktMeHRPWGp0OTRuME1pT1AwVXA2d09pcFFjbGZnTzFta0haSUlEZmdQYXpkN045ZWNuNW9EZF9SZVV2U1l2aDc1Mm45LXhsQlY4TzhEOU1LLVJ1NzFEQWxUQ0xSby1KLVRNS2tjX3Fmb2w5UzRxN2Iwdw?oc=5",
-   "summary": "這是評論文章，討論超級智能可能改變軟件競爭優勢，對英偉達 CUDA 的長遠影響仍有爭議。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "mixed",
-     "why": "觀點有爭議，並非已發生的業務變化"
-    }
-   ],
-   "takeaway": "呢類係評論而非事實，唔好當作買賣依據，睇清楚即可。",
-   "found": "2026-11-29 22:30"
-  },
-  {
-   "time": "2026-11-29 21:30",
-   "headline": "恐慌指數大幅波動，由 86% 跌至 30%",
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSFBxU19yRE1jaU91YWo2aDV6VWFLdlNmUS14THlaUjA4UU42QkRlZ3FhSk1sX0ZnUkY0aGRQV1dDTHJxeWlNT3QwTHUyQVpYUUM1aktwOGM0OVhoYnBzTFV2MnFIUGVZWTF5aUJPM3lGN1Z3TXZrZGNNQW9jMVl5MVNGMTMxTU9lYVpRQjFzV1RId1BVWnZldXQ3MDZDWlVzU2hjanNNUU8tRGo4WjVnZkFrTXlnWUV3djBUZkU1VG5lblBCUVcwcGc4TFlvanVValNsajlocXBaczVxcFFKRmhn0gHqAUFVX3lxTFB3QTRxQjN6ZWNBdTB4bGNGZk04d2trUFpyUXY5aUhhMUR5T3BGMDgxXzlObDYxS2VIWTlmYzB6M3VWMTlGMmgzVmhhUEt3Mm00SkVmekNlMm93cUhNWi14azhVWjNKLVdMdkx4VkdTR2laWENyU3ZSMUh4bjNXYldMVFBPWVZrT0lxOWRaWHAxaGpMYUZfd3N0UDY5c0g2RVpiZGNoVUkxYWZ4SU9mLXVhOHR2cjk2MlM1b0RVOVJlckU1LVVtRkJ6eVRjdE84R2kyTGJOd0hsRF9oVTNYTTZIMER4aDFLQ3RYZw?oc=5",
-   "summary": "報道指 CEO 離任與復任令華爾街恐慌指數大起大落，標題所示由 86% 回落至 30%。",
-   "level": "medium",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "mixed",
-     "why": "恐慌情緒回落有利大市，但仍然反覆"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "mixed",
-     "why": "科技股情緒受英偉達消息影響較大"
-    }
-   ],
-   "takeaway": "恐慌指數回落代表情緒有所緩和，但仍然反覆，留意後續變化即可。",
-   "found": "2026-11-30 01:00"
-  },
-  {
-   "time": "2026-11-29 21:07",
-   "headline": "Alphabet 利潤逾半來自估值重估",
-   "source": "TIKR.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS3NyeTJ6MU52QjdyWVcwSEY0dUlfcUlZTk1VOUdPTVFZUGxFMmhtZ00yc2x1ZFFpY1BjSFV5dG1tV0k2MTdjMUE3bEZzS05RRlh4ekhCQU1WYlc0TUtNQS1uYUhPT0JSVEg0NFNGQUtmUnE3cHZXZDBIUXc0RFpGZGR6aVd3SFozb1BldkJKSnpiTVZiejBVNmlzX1g2emYycGhTY1Y1SExaVzY1TFVNV2x6Mk4xTVNnWkVDMnNITkVrUklMU0FKd21DMHdBUWVUX3gtclQ1bkRpZUk?oc=5",
-   "summary": "報道指 Alphabet 2026 年利潤逾半來自持股估值重估；Anthropic 股份解鎖被視為隱憂。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "GOOG",
-     "dir": "down",
-     "why": "利潤依賴估值重估，相關持股波動會影響業績觀感"
-    }
-   ],
-   "takeaway": "留意 Anthropic 股份解鎖同估值波動；GOOG 近期接近 52 週低位，波動可能加大。",
-   "found": "2026-11-30 04:45"
-  },
-  {
-   "time": "2026-11-29 20:39",
-   "headline": "華爾街分析師轉捧防守股，AI 熱潮動力減弱",
-   "source": "Traders Union",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM2R1WkJQLTJHVFZscjR0cUZoQy04dFo2N2FxYi1ZQjJOekVMckRvYnRWa0hwZlZ4MlB6eFZTZ0VRNnhVZ1V5SVNhRThQTVg0em40S1VyMUtyQURMOWdwWjh5dFhyT1VvUzBHZ0xfM0YzcF95TFhubV95OURPTzZLOFdybGd5bFJnX3pEMXVJclZhRWN1Unc?oc=5",
-   "summary": "分析師認為 AI 概念股升勢放緩，資金開始轉向防守型股票。",
-   "level": "medium",
-   "scope": "sector",
-   "affects": [
-    {
-     "sym": "QQQ",
-     "dir": "down",
-     "why": "科技股比重高，AI 熱潮減弱影響較大"
-    },
-    {
-     "sym": "VOO",
-     "dir": "mixed",
-     "why": "大市分散行業，影響較溫和"
-    }
-   ],
-   "takeaway": "你持有嘅 QQQ、QQQM 科技比重較高，波幅可能較大；VOO 比較分散。",
-   "found": "2026-11-29 22:30"
-  },
-  {
-   "time": "2026-11-29 20:15",
-   "headline": "強勁就業數據令聯儲局抗通脹更難",
-   "source": "SANA",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qcnV5T2tkN1FxcHIySmV6bEFxM2hteWM0LW83c21sMEpXUjNsZTQtVUpyZ2E5eUJjamJ2OG11UUpIMWx5WXotcF93aUk?oc=5",
-   "summary": "美國就業市場強勁，聯儲局要處理通脹問題，減息空間減少，加息憂慮有所增加。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "QQQ",
-     "dir": "down",
-     "why": "科技股估值對息率敏感，加息預期會壓低股價"
-    },
-    {
-     "sym": "VOO",
-     "dir": "down",
-     "why": "大市指數受息率走向影響"
-    }
-   ],
-   "takeaway": "你要留意之後的數據同聯儲局言論，波動可能加大。唔使因為一則新聞就改變長線計劃。",
-   "found": "2026-11-29 22:30"
-  },
-  {
-   "time": "2026-11-29 20:09",
-   "headline": "台積電 A14 製程套件達 0.9 版",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNHR1OXBiSUtBUlRvWFBzTXlEc1NoYU9NeERlZlRQUTZpVVVOZmJ2VmtCRlVBakN6WU9BWnhxS2hYbUV1aTVydndZeUVCNWlUQS1JUEI4MEFNUW1ubHhIQ1hNN2ExbFV1Tll5SWRzT0FXQUtrVlc2OWpBR0hLaGstSXUxcGJ5dEJXS0lEUzRUTk1QMkw4MlZUbk4tYWQwSTB6b3MxVlBqWTR6Q1U?oc=5",
-   "summary": "台積電先進製程 A14 嘅製程套件已推進至 0.9 版，技術進展正面。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "TSM",
-     "dir": "up",
-     "why": "技術進展有助長線競爭力，但未直接說明股價影響"
-    }
-   ],
-   "takeaway": "今日 TSM 升 3.21%，名單內搵唔到直接原因；呢條只係技術背景，唔等於已確認升幅原因。",
-   "found": "2026-11-29 22:30"
   }
  ]
 }

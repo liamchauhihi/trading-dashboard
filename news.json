@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T04:45+08:00",
+ "generated": "2026-11-30T08:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -11,9 +11,150 @@
  ],
  "claude_ok": true,
  "model": "haiku",
- "claude_at": "2026-11-30T04:45+08:00",
- "summary": "加息幾乎已計入，標普 500 一周反彈 5.6%，本週就業數據同英偉達國會聽證是考驗。TSM 上個交易日升 3.21%，名單內未搵到明確原因；SNDK 拆股，要核對股數同成本。",
+ "claude_at": "2026-11-30T08:00+08:00",
+ "summary": "市場焦點係科技股同英偉達：道指、納指想延續上週反彈，英偉達一個月跌約三成，GTC 大會本週開幕。台積電上日升 3.21%，原因未明，或與 AI 供應鏈升勢有關。持倉波動仍大，留意大會同經濟數據。",
  "items": [
+  {
+   "time": "2026-11-30 07:30",
+   "headline": "英偉達一個月跌 30%，係買入機會定仍有下跌風險？",
+   "source": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOeW9OVVo0Vmpvc0J1S05wVHpER2MyNUVtQ0Z5clJ2X3R2M2t5Z1g3NHlSWndHUkFhd1MyMUxjUzRwQkhOQ0xrZmtoNUEyRVBzRFpRR2pGbWhWVkNCdERvY3d3VkdVVmdCVFQ2ZVE5bDJWWklSNVMyRjI5VnRZSzdCVUZtVmlrN3ZXMml3eTFBVE0yNUZjcDdtZzItejdXYzkxd0hjY1NUYy1YZy05NHVvYUVIOTI4TUlyeEVVTU1SYmQxcWlvcmxETlNnNDZQWUJ1S3hlT3dTVGZwVjkyWEdBOGZuWVVXbldSOVZnLU9TTDNxLW1QakJSVm9fTDREZEF1TUg5elcwOFBHZkE?oc=5",
+   "summary": "文章指英偉達過去一個月跌約三成，討論而家係咪買入機會，抑或仍有下跌空間。屬分析文章，唔係新事件。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "過去一個月跌約三成，股價走勢仍有不確定性"
+    }
+   ],
+   "takeaway": "持有英偉達嘅人要留意自己嘅 −8% 止蝕線，唔好只睇一篇分析",
+   "found": "2026-11-30 08:00"
+  },
+  {
+   "time": "2026-11-30 07:28",
+   "headline": "道指、納指冀延續上週反彈，本週兩大觸發因素受關注",
+   "source": "CNBC TV18",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOVNQcDZOUjUybjZzRE96eXdabkhGd1dOb1FtaGJKVnVNQVNWTVUweVlnVm5RSFJva1ZuSmNZWDM4OW9vTHRMNVFRU2NQbWMzYnZGNThXZXZObXlqMmE4c0ZiWlNHWTNwVmt1LWNLNXpGV3U0UkNtRFlFYWdQNXJNTFE0NHo0UzRhbHhaVFJZOWh0WHM3R0VRTmF5MnZLWmxrbVBaWHdkVURQQWVwTm0zWTc2dThpeUVWeFpKeWdEVDRqaUNObGVsd2xlaVNUN2lvbENxMGJ1Um9Ud9IB3wFBVV95cUxPVG5XdEdPczBzS1JpN041NGRlX1dRdE5obEZxWEpCTmVNcUZ3STh1NkNhYndtaDFES2Fta25EOUNyT2I0YkVsOXQzc2tBREs2eEFGdmlHczJSNjUwZ1RJSzV0TThYVlBtcFJfTUlHaFNvVVJSUWVETXB0WG41Xzg5Ty0xZWZTQkZ4WlZ1NWlYOXo1TVg2bU9EZ0ZYaTZFV2EzYnAwOElnUjFpeFFUb3JPcmpqdjI4QXpYNUlEclF1czhRaHZjV3dYVVdST0owMDNmYlFENUlnUUQyTTRaUk5B?oc=5",
+   "summary": "市場討論道指同納指能否延續上週反彈，文章列出本週兩個關鍵觸發因素。名單標題未列明詳情，要睇原文。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "mixed",
+     "why": "納指以科技股為主，方向要睇本週觸發因素，未有定論"
+    },
+    {
+     "sym": "VOO",
+     "dir": "mixed",
+     "why": "VOO 追蹤標普 500，受大市方向影響，暫時未定"
+    }
+   ],
+   "takeaway": "大市仍然波動，一日升跌唔代表趨勢，留意本週數據同息率消息",
+   "found": "2026-11-30 08:00"
+  },
+  {
+   "time": "2026-11-30 07:12",
+   "headline": "科技股期貨上升，美股反彈有冇後勁？",
+   "source": "Investor's Business Daily",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
+   "summary": "科技股期貨升，市場討論今次反彈能否持續。標題只提出疑問，未有具體數據。",
+   "level": "medium",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "up",
+     "why": "科技股期貨上升，短線氣氛偏正面，但能否持續未定"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "up",
+     "why": "同樣追蹤納指成分股，短線受科技股氣氛影響"
+    }
+   ],
+   "takeaway": "反彈未必即係見底，等收市同數據先至有較清楚睇法",
+   "found": "2026-11-30 08:00"
+  },
+  {
+   "time": "2026-11-30 06:52",
+   "headline": "英偉達 GTC 大會華盛頓開幕，市場關注點",
+   "source": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQclZfc09Za1VwQm1pb1JGYlRLY28zMG9sdlp5UTVLUW9POXh1QlBVY2RPSTBFRUxSWTQzOFlDWG1UdHpoZm5CZlZpTGJMVTJUNF9Oam1kaU1RX0xlRXdlemFQb1NzUEpZSHNOTnJHeUo3MXBFN20xLWNncXJiVk9HNTJBRHdzNXNaRFlnamhtSlRkVjlYYTNaOVJOSTdOUHNaMlkzT3hYSzEyckVVZjI5TVJRa09vMjRMQXlTS0pISmxVa3dzY29JTWplUUk1Zw?oc=5",
+   "summary": "英偉達 GTC 大會喺華盛頓開幕，文章講點樣衡量英偉達嘅投資價值。名單標題未寫明大會具體內容。",
+   "level": "high",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "大會係英偉達重要活動，會影響市場對 AI 前景嘅情緒，方向未定"
+    }
+   ],
+   "takeaway": "大會前後股價波動可能加大，睇清大會公布嘅內容先再作打算",
+   "found": "2026-11-30 08:00"
+  },
+  {
+   "time": "2026-11-30 06:05",
+   "headline": "分析預測標普 500 年底或升至 7,500 點",
+   "source": "Pluang",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGNrZGduZHFFV2dJTDBmbEREU29Cb1FzdER3LUVTZ1hvYWhadjRqQkZNNzdKcFgwM3ZPNUhaZWJEMVhzdlpXREFKYmhmMlB2dUVRbG9qM3FaeWROTlVWUkFFVDJXTkZHWE5PVWhyQXgxLXFmbW1pcERYQnlYY3psV285NDBiWk41MUItREhxbUxuQQ?oc=5",
+   "summary": "文章引述預測，標普 500 今年底可達 7,500 點。呢個係預測，唔係保證。",
+   "level": "low",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "VOO",
+     "dir": "up",
+     "why": "VOO 追蹤標普 500；預測只係分析，唔代表一定會升"
+    }
+   ],
+   "takeaway": "預測唔可靠，唔好因為目標點數而改變你嘅計劃",
+   "found": "2026-11-30 08:00"
+  },
+  {
+   "time": "2026-11-30 06:03",
+   "headline": "英偉達 AI 供應鏈股大升，五隻相關股單日升逾雙位數",
+   "source": "Foreign Policy Journal",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPM3MwUWFFazZjczFic3plTktISXRacFVidzFpa245U255YjUtMk5PcWc1UTZSR2VsNXRwZDFCZzk2UW5LeXBBdC1peDh0ZFp1aVlLdVZvbUNkcGFwcmtLVFFuMzBhTERTUGlGY0hERWY1aXE4cU80RnE0S0xvekRBNjRjdER3akFCLUJSSVZvaW5UcWw3NDVjNWw4ZjZuRWZRdG9qaW5xbXdESFM1VVhDY3g3V29ZSGx5cWQ0MjVDWHlWWjBYSk13a09MQ3hoRzh6MWRfWVdiZUVDdnY1a05tcDNIY3FiRmFsb1VETnJzaGtmcUE?oc=5",
+   "summary": "報道指英偉達 AI 供應鏈有五隻相關股單日升幅逾雙位數。名單冇列出具體股票，亦未核實是否包括台積電。",
+   "level": "high",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "up",
+     "why": "供應鏈股齊升，對英偉達情緒有正面影響"
+    },
+    {
+     "sym": "TSM",
+     "dir": "up",
+     "why": "台積電係 AI 供應鏈重要一環；上日升 3.21%，原因未明，此新聞可能相關，但未直接提及台積電"
+    }
+   ],
+   "takeaway": "供應鏈股升得急，短線波動會大，留意自己嘅止蝕線同目標位",
+   "found": "2026-11-30 08:00"
+  },
+  {
+   "time": "2026-11-30 05:37",
+   "headline": "閃迪內部人士 Form 4 申報文件（11 月 29 日）",
+   "source": "Investing.com Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV0ZUQWxfc00wM1h0S3FobGJpR2NldC1uSVZ1MG1ocEgwUndhU2MzY0ZNXzVQSWdwZXptM3lCOC03dkJmMEVuR0xmT2VEX29hRUdYNHFlMkY4a3dGNkFHS1hjaHlvOW0yX241UlFDbXhyYjZOSXJpMDRsWmlPQkU3enJBUnRzcVRLTnhDVUUzNTBDclllLV9ReGctY3dkRDZTUXZUNWFB?oc=5",
+   "summary": "Form 4 係高層或大股東買賣股票嘅申報文件，今次係 11 月 29 日嘅申報。標題冇列明係買定賣，亦冇數量，要睇原文。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "SNDK",
+     "dir": "mixed",
+     "why": "內部人士買賣方向未知，要睇申報內容先知"
+    }
+   ],
+   "takeaway": "買定賣要睇原文先知，單一份申報唔好當成決定嘅依據",
+   "found": "2026-11-30 08:00"
+  },
   {
    "time": "2026-11-30 04:19",
    "headline": "閃迪完成 8 拆 1 拆股",
@@ -108,6 +249,24 @@
    ],
    "takeaway": "NVDA 持有者留意國會聽證同中國晶片消息，單日波動唔代表趨勢。",
    "found": "2026-11-30 04:45"
+  },
+  {
+   "time": "2026-11-30 02:26",
+   "headline": "Alphabet 對博通投資者係壞消息？",
+   "source": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSFltMDEweUpodnJDbFhrdE1fZmNEVFZoTWlxY1ZZSFJraEdkU0dDTWxjc2F5V3RaX0FwWTJGb3dOMDI2N3dnTFFEOUNpNHQzZFNtSVp3eEF6WlpwLWNJYkcwUTZhLUExY0o2VmpkVHdpekRObnI5R0tVSTZ1Y1A0bFdjT2kwa2ZzWGgwYXFlYWh5Z0J0WVloR1gxN0NNcFdjMWFvU0xEVzE1bUdvcEdZa1RidXl3VGdCZzhfeTNUZ3VxZmd2dzdIMmtFTXlDNC14TmNtZ3lWcXlNU0c1TW1yUjFFV2ZDUjlnQkdmbWdUMjhqcmdxQXFB?oc=5",
+   "summary": "文章標題指 Alphabet 對博通投資者係壞消息，但文章內容未有顯示，只得標題。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "mixed",
+     "why": "文章重點似乎係博通，對 Alphabet 嘅直接影響未明"
+    }
+   ],
+   "takeaway": "屬單一文章觀點，唔使即刻反應，留意 Alphabet 下次業績",
+   "found": "2026-11-30 08:00"
   },
   {
    "time": "2026-11-30 02:07",
@@ -679,160 +838,6 @@
    ],
    "takeaway": "大市走勢反覆，唔使因單日新聞驚慌，睇清你自己嘅持倉比例。",
    "found": "2026-11-29 18:00"
-  },
-  {
-   "time": "2026-11-29 15:01",
-   "headline": "Gene Munster：而家買 NVDA 或者有回報",
-   "source": "Stocktwits",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQajNCblNMUUFvZENPdGNTRVlQWHR1RHJyaEJiTkN2dWFuUC0wRFVXNUE5T3U4VkYzVldlajh6YWVISlhiNTBObVo1NExienEzTUswdFNSMGh4NDAxbGlSNzRDbHVXek94YUVNLUcxc2hRYXdOS0xxemRWempUT2huenQ4eEhxbW5LTmFkTWFBa3VrbVdXeEk0NG5RWXpyYnlLbUFDTVBnV0pyV3RYWi1uQ0Z1cDVEa3hkWGQ1NQ?oc=5",
-   "summary": "分析師 Gene Munster 承認以前專注 AI 基本面係錯，但認為而家買入 NVDA 或者有回報。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "up",
-     "why": "分析師睇好，但屬個人意見"
-    }
-   ],
-   "takeaway": "呢個係分析師意見，唔係保證；NVDA 11 月大跌，留意你嘅持倉比例。",
-   "found": "2026-11-29 18:00"
-  },
-  {
-   "time": "2026-11-29 14:52",
-   "headline": "GOOG 股價約 272 美元，接近 52 週低位",
-   "source": "FinanceFeeds",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2JuNWNhRHBZZDN6cWRWUGpRR0VONDQ5SmQ0TEdJNW5Pbkxmd3hLbGxzMndXRHpUQ1dJU1dqX3l5Mk1ScG8wa1Nwb0hZVjlUZVVTZ0oxWWhRY28tVHItOEYtWjd2b3N3eXNPM1hhSTExc1hTMWptQnRQTDc3S0F1cFN4TGxadTRWTi1pWXFQNUtjSHB4RTFNTjEzM1AzcVEzNFItQkxRVzQzWXZFaTJxRkxfLXlFcXc?oc=5",
-   "summary": "GOOG 股價約 272.44 美元，11 月底接近 52 週低位，近期表現偏弱。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "GOOG",
-     "dir": "down",
-     "why": "股價靠近 52 週低位，近期偏弱"
-    }
-   ],
-   "takeaway": "近期偏弱，留意你自己嘅成本同 200 日線距離，唔使因一日波動驚慌。",
-   "found": "2026-11-29 18:00"
-  },
-  {
-   "time": "2026-11-29 14:51",
-   "headline": "SNDK 11 月跌 41%，UBS 會議前股價 85.36 美元",
-   "source": "FinanceFeeds",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFBVT2Q0LThuMG9SRWlkaGp0aTFYbWEtbnA2Q2VqOU9oVjVyT2ZsemtZbi1rS3Nranhzb2pSTzdZU2ZraUZRMVBFNVh0Y0xWSWNtbjFabzhneVhWMnJmcHBzNVBjQzlpMkVmUUE3MDNCOWVZQzZ6M1ZPdkMyeE9Vc0dTbUhZUWxsemJSd3p2UEhmRW10TVQ5Vi0yRktJcHhqdDFaZFBZZEhWNzJCTFR5ZEpiY1piOWVid3dMMm9kNVRVZEF3dXVXQg?oc=5",
-   "summary": "SNDK 股價約 85.36 美元，11 月跌約 41%，市場等待 UBS 相關會議。",
-   "level": "high",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "SNDK",
-     "dir": "down",
-     "why": "11 月跌幅大，股價波動明顯"
-    }
-   ],
-   "takeaway": "跌幅大，要睇清你自己嘅成本同 −8% 止蝕線，唔好只睇單日。",
-   "found": "2026-11-29 18:00"
-  },
-  {
-   "time": "2026-11-29 10:25",
-   "headline": "英偉達行政總裁復任後，股市反彈",
-   "source": "Pluang",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMFhVM0hHNGd6RHpjbXZJbXk5bVpvNTkwbm5ENnk4TUo3V19NTXhncVpadnNZN0gxUkk0WF84dVp0SnhNeHJ5ODZCUGJrVTl0N3Q2VlNiRFVGUGJmNW5CRU5PdE1xMmkyLVhzUXVxOTh4Tm03T0thelZOZS1BWVdYN3pMbE5vcTRGeUwydGg3dC0xUV9oRUxiVVJuRExDTWI0X2oxWm1R?oc=5",
-   "summary": "標題報道英偉達行政總裁復任後市場反彈，但原文細節暫時未核實，要睇報道先知道確切情況。",
-   "level": "high",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "mixed",
-     "why": "管理層消息同市場情緒都會影響股價，方向仍然唔清楚"
-    }
-   ],
-   "takeaway": "NVDA 近期波動大，最好等原文詳情，先再睇要唔要改變睇法。",
-   "found": "2026-11-29 12:00"
-  },
-  {
-   "time": "2026-11-29 10:09",
-   "headline": "聯儲局或於 12 月加息，美國中部經濟停滯",
-   "source": "FOX 2 Detroit",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUFadzk0QVdDZHhMenRuaXJ6TXoxSUU0OUFCZTlmTEhsSmNUdmNZdWpfNlB4YVQtSkRHY3Fpamh6VE90WDJIZ21Jd1hXNXR2ZlhiUlktNDZ3V29IT2J6WWRfYmNhajBYeVA1UFhSYnVGTjBZamdxSWlIMVRobkF6R3RTZU1HY19uNEVOVTdSZnAzTjJwSkJULUdxTQ?oc=5",
-   "summary": "報道指聯儲局 12 月可能加息，而部分地區經濟增長停滯，兩者帶來矛盾。",
-   "level": "medium",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "QQQM",
-     "dir": "down",
-     "why": "加息預期高，高估值科技股一般較易受壓"
-    },
-    {
-     "sym": "VOO",
-     "dir": "down",
-     "why": "利率上升會令整體股市估值承壓"
-    }
-   ],
-   "takeaway": "加息係主要風險，留意議息結果，唔使即刻有動作。",
-   "found": "2026-11-29 12:00"
-  },
-  {
-   "time": "2026-11-29 09:33",
-   "headline": "SanDisk 股價因中國晶片威脅及業績在即而急跌",
-   "source": "TradingKey",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV0NmMDJWSnAxRmh6NExlRUFaSFJxQ2Faa0I0RktRcGhHRmUxVjBXM3BzaWZUYVBLbjhldkJOWDRLVXBfeGp5bG5YdkFaM1JmV3NtazNfYllEWHA1SVoxZklWRk1QZlRjbFJwS3hodFRndUxrbVpVaDM0VFpKVWVFWlhpdGJTQUNZZjJMV05aVGI4VU4xdzRoMkRNZzZ0cFhRdXR6NVJpem15UUNBdEZad21JUUlpdm8ya2Q4U3doNnRsVGJuLXRrcUh3?oc=5",
-   "summary": "報道指 SanDisk 股價大跌逾 50%，原因包括中國晶片威脅同業績前嘅不確定性。",
-   "level": "high",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "SNDK",
-     "dir": "down",
-     "why": "股價跌幅極大，中國晶片風險同業績前不確定性都增加波動"
-    }
-   ],
-   "takeaway": "SNDK 波幅好大。留意公司業績同你自己嘅止蝕位，唔好因一則報道就急急行動。",
-   "found": "2026-11-29 22:30"
-  },
-  {
-   "time": "2026-11-29 08:33",
-   "headline": "黃仁勳下週赴國會，NVDA 留意波動",
-   "source": "Investor's Business Daily",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
-   "summary": "英偉達行政總裁黃仁勳下週出席參議院作供，市場會留意有咩表態。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "mixed",
-     "why": "作供內容可能影響市場對 AI 前景同公司管治嘅睇法"
-    }
-   ],
-   "takeaway": "作供前後 NVDA 可能大幅波動，你持有嘅話留意消息，唔使因為新聞即時行動。",
-   "found": "2026-11-29 12:00"
-  },
-  {
-   "time": "2026-11-29 08:10",
-   "headline": "就業數據同聯儲局會議前夕，市場等待消息",
-   "source": "Around Prague",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObnMxVV9wTVJMZkdYSjlSTmswMWdNbnpuM1hfWF8yZjg4bFUtQ2dUVVBvMDRDUG9lVUphcmpQRnBFM3FlLUxwUkpzMGVaSTV4QkhJV0RXMHl3OWlicVFURmJYQnNUc1ctWFJtcnllTUJiQTBHeWh2aV9Ib00tTmZZWjVTZjdUQUg4VzlGR1BRazVYOTc2c05vRmpiTXJpa2Q3M1BWVUpuSG00Y0VteEpteGt3?oc=5",
-   "summary": "下週有就業數據、聯儲局議息同黃仁勳國會作供，三件事都可能令大市波動。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "mixed",
-     "why": "國會作供同議息前後，NVDA 估計會有較大波動"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "mixed",
-     "why": "利率預期變化會同時影響科技股，方向未明"
-    }
-   ],
-   "takeaway": "下週多個大事件撞埋，留意波幅，唔好因為一兩日新聞而倉促決定。",
-   "found": "2026-11-29 12:00"
   }
  ]
 }

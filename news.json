@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T01:00+08:00",
+ "generated": "2026-12-02T04:45+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,8 +9,8 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": true,
- "model": "haiku",
+ "claude_ok": false,
+ "model": null,
  "claude_at": "2026-12-02T01:00+08:00",
  "summary": "最大變數係聯儲局：市場幾乎肯定 12 月 9 日再加息，就業數據又快到，科技股同 QQQ 系持倉可能會更波動。AI 股反彈，英偉達同 Google 有正面消息，台積電則面對美國出口管制壓力。對你持倉嚟講，大市風險大過個股消息。",
  "items": [

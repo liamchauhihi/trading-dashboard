@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T19:02+08:00",
+ "generated": "2026-12-02T19:02+08:00",
  "days": 60,
  "holdings": [
   "TSM",
@@ -11,13 +11,13 @@
   "SNDK"
  ],
  "claude_ok": true,
- "claude_at": "2026-12-01T19:02+08:00",
- "summary": "最緊要四件事：12/9 聯儲局議息（市場料加息 0.25 厘）；12/11 政府撥款到期；1/14 台積電業績；1/27–28 議息、科技巨頭業績同 GDP、PCE。Google 業績料在 2 月初。",
+ "claude_at": "2026-12-02T19:02+08:00",
+ "summary": "最重要係：12/9 聯儲局議息連利率預測；12/10 CPI 同 12/11 政府撥款限期；1 月中台積電業績；1/27–28 議息、科技巨頭業績（日期屬估計）同 GDP、PCE。Google、Sandisk、NVIDIA 業績預計喺 1 月之後。",
  "sources": [
   "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-  "https://www.bls.gov/schedule/news_release/cpi.htm",
-  "https://www.bea.gov/news/schedule",
-  "https://www.census.gov/retail/release_schedule.html",
+  "https://www.bls.gov/schedule/2027/01_sched.htm",
+  "https://www.bea.gov/news/schedule/next-year",
+  "https://www.census.gov/economic-indicators/calendar-listview.html",
   "https://investor.tsmc.com/english/financial-calendar"
  ],
  "events": [
@@ -26,31 +26,55 @@
    "time": "美東 08:30（香港 21:30）",
    "type": "jobs",
    "sym": null,
-   "name": "11月非農就業",
-   "why": "議息前最後一份就業報告，影響加息預期。",
-   "impact": "數據過熱或令加息預期升溫，QQQ、QQQM、NVDA、SNDK 等科技股受壓機會較大；急速轉弱亦會引發衰退憂慮。",
-   "watch": "新增職位、失業率、時薪按月升幅。",
+   "name": "美國 11 月非農就業",
+   "why": "議息前重要嘅就業數據，會影響市場對利率嘅預期。",
+   "impact": "遠超或遠低預期都可能令大市波動；利率預期上升通常對 NVDA、SNDK、QQQ/QQQM 等科技持倉壓力較大。",
+   "watch": "新增職位、失業率、時薪升幅、前值修訂",
    "affects": [
     "VOO",
     "QQQ",
     "QQQM",
     "NVDA",
-    "SNDK"
+    "SNDK",
+    "TSM",
+    "GOOG"
    ],
    "confidence": "confirmed",
    "src": "claude"
   },
   {
    "date": "2026-12-09",
-   "time": "收市後，電話會議美東 17:00（香港 12/10 06:00）",
-   "type": "earnings",
-   "sym": "AVGO",
-   "name": "Broadcom 業績",
-   "why": "AI 晶片大廠，反映雲端公司 AI 開支強弱。",
-   "impact": "AI 指引會牽動 NVDA、TSM（晶片代工）、GOOG（自研晶片合作）同 QQQ、QQQM；同日有議息，波動或疊加。",
-   "watch": "AI 收入指引、大客訂單、毛利率。",
+   "time": "美東 14:00（香港 12/10 03:00）",
+   "type": "fomc",
+   "sym": null,
+   "name": "聯儲局議息及利率預測",
+   "why": "今次公佈利率決定、經濟及利率預測，之後有記者會。",
+   "impact": "過去議息後兩日平均波幅：SNDK 約 5.2%、NVDA 2.6%、GOOG 1.7%、TSM 1.6%、QQQ 1.1%、VOO 0.8%。",
+   "watch": "利率決定、點陣圖、主席記者會語氣",
+   "affects": [
+    "SNDK",
+    "NVDA",
+    "GOOG",
+    "TSM",
+    "QQQ",
+    "QQQM",
+    "VOO"
+   ],
+   "confidence": "confirmed",
+   "src": "claude"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "美東 08:30（香港 21:30）",
+   "type": "cpi",
+   "sym": null,
+   "name": "美國 11 月 CPI",
+   "why": "主要通脹指標，影響之後嘅減息或加息預期。",
+   "impact": "通脹高過預期，高估值科技股（NVDA、SNDK）同 QQQ/QQQM 可能受壓；低過預期則可能紓緩壓力。",
+   "watch": "核心 CPI 按月、按年對比預期",
    "affects": [
     "NVDA",
+    "SNDK",
     "TSM",
     "GOOG",
     "QQQ",
@@ -61,74 +85,30 @@
    "src": "claude"
   },
   {
-   "date": "2026-12-09",
-   "time": "美東 14:00，記者會 14:30（香港 12/10 03:00 及 03:30）",
-   "type": "fomc",
-   "sym": null,
-   "name": "聯儲局議息及點陣圖",
-   "why": "市場普遍預期加息 0.25 厘，同時公佈利率及經濟預測。",
-   "impact": "若加 0.5 厘或暗示 2027 年加得更多，全部持倉可能受壓。過去議息 SNDK 平均郁約 5.2%、NVDA 約 2.6%。",
-   "watch": "加幅、點陣圖、主席對通脹嘅講法。",
-   "affects": [
-    "TSM",
-    "GOOG",
-    "NVDA",
-    "VOO",
-    "QQQM",
-    "QQQ",
-    "SNDK"
-   ],
-   "confidence": "confirmed",
-   "src": "claude"
-  },
-  {
    "date": "2026-12-10",
-   "time": "美東 08:30（香港 21:30）",
-   "type": "cpi",
-   "sym": null,
-   "name": "11月 CPI 通脹",
-   "why": "通脹仍明顯高於 2% 目標，左右之後加息步伐。",
-   "impact": "高過預期會推高息率預期，QQQ、QQQM、NVDA、SNDK 等高估值股較敏感；低過預期則有利氣氛。",
-   "watch": "核心 CPI 按月、按年，同市場預期比較。",
-   "affects": [
-    "VOO",
-    "QQQ",
-    "QQQM",
-    "NVDA",
-    "SNDK",
-    "GOOG",
-    "TSM"
-   ],
-   "confidence": "confirmed",
-   "src": "claude"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "台北 13:30（美東 00:30／香港 13:30）",
+   "time": "美東 00:30（香港 13:30）",
    "type": "other",
    "sym": "TSM",
-   "name": "台積電11月營收",
-   "why": "每月營收係 AI 晶片需求嘅早期指標。",
-   "impact": "增速強有利 TSM，亦支持 NVDA 需求睇法；明顯放緩可能拖累晶片股同 QQQ。",
-   "watch": "按年、按月增幅，對比季度指引。",
+   "name": "台積電 11 月營收",
+   "why": "每月營收反映 AI 同手機晶片需求。",
+   "impact": "直接影響 TSM；增長明顯轉強或轉弱，亦可能帶動 NVDA 同其他 AI 晶片股情緒。",
+   "watch": "按年、按月增幅；對比第四季指引",
    "affects": [
     "TSM",
-    "NVDA",
-    "QQQ",
-    "QQQM"
+    "NVDA"
    ],
    "confidence": "confirmed",
    "src": "claude"
   },
   {
    "date": "2026-12-11",
-   "time": "美東 23:59 到期（香港 12/12 12:59）",
+   "time": "美東 23:59（香港 12/12 12:59）",
    "type": "other",
    "sym": null,
    "name": "政府撥款限期",
-   "why": "臨時撥款到期，未通過新法案，部分政府部門會停擺。",
-   "impact": "停擺可能令大市波動、經濟數據延遲公佈，主要影響 VOO、QQQ、QQQM；若及時續撥，影響通常有限。",
-   "watch": "國會有冇通過撥款或新臨時法案。",
+   "why": "臨時撥款到期；搜尋時未見最終新協議。",
+   "impact": "如停擺，大市情緒可能轉差，部分經濟數據或延期，本表日期亦可能改動；VOO、QQQ 會受影響。",
+   "watch": "國會有冇通過新臨時撥款、延到幾時",
    "affects": [
     "VOO",
     "QQQ",
@@ -139,13 +119,13 @@
   },
   {
    "date": "2026-12-11",
-   "time": "預計收市後（香港 12/12 早上）",
+   "time": "預計美股收市後（香港 12/12 早上）",
    "type": "other",
    "sym": null,
-   "name": "納指100年度換股名單",
-   "why": "指數每年調整成份股，12/21 開市前生效。",
-   "impact": "QQQ、QQQM 成份會改變，追蹤基金要買賣相關股份，被加入或剔除嘅股票波動較大。",
-   "watch": "加入及剔除名單、持倉股權重變化。",
+   "name": "納指 100 年度換股公佈",
+   "why": "指數成分股一年一度大調整。",
+   "impact": "直接改變 QQQ、QQQM 持股；追蹤指數嘅基金要買賣，相關股份成交可能大增。",
+   "watch": "加入及剔除名單、生效日",
    "affects": [
     "QQQ",
     "QQQM"
@@ -158,10 +138,10 @@
    "time": "美東 08:30（香港 21:30）",
    "type": "other",
    "sym": null,
-   "name": "11月 PPI",
-   "why": "生產端通脹，會影響 PCE 通脹估算。",
-   "impact": "明顯偏高會加深加息憂慮，QQQ、QQQM、NVDA、SNDK 可能較波動。",
-   "watch": "核心 PPI 按月升幅。",
+   "name": "美國 11 月 PPI",
+   "why": "生產者價格反映上游通脹，亦影響 PCE 估算。",
+   "impact": "如明顯高過預期，利率憂慮可能升溫，影響 VOO、QQQ 同科技持倉；一般反應細過 CPI。",
+   "watch": "核心 PPI 對比預期",
    "affects": [
     "VOO",
     "QQQ",
@@ -177,10 +157,10 @@
    "time": "美東 08:30（香港 21:30）",
    "type": "other",
    "sym": null,
-   "name": "11月零售銷售",
-   "why": "反映佔美國經濟大部分嘅消費力，包括假期旺季。",
-   "impact": "太弱會令人擔心經濟，太強就擔心加息；主要影響 VOO，GOOG 廣告收入亦同消費有關。",
-   "watch": "整體及控制組銷售按月變化。",
+   "name": "美國 11 月零售銷售",
+   "why": "反映假期旺季初段嘅消費力。",
+   "impact": "太弱會引起經濟放緩憂慮，影響 VOO；亦關乎 GOOG 廣告需求前景。",
+   "watch": "整體及扣除汽車後嘅按月變化",
    "affects": [
     "VOO",
     "QQQ",
@@ -191,41 +171,43 @@
    "src": "claude"
   },
   {
-   "date": "2026-12-17",
-   "time": "收市後，約美東 16:30（香港 12/18 05:30）",
-   "type": "earnings",
-   "sym": "MU",
-   "name": "Micron 業績",
-   "why": "記憶體龍頭，係 SanDisk 業務景氣嘅重要參考。",
-   "impact": "記憶體價格同指引好壞，好可能直接牽動 SNDK；亦影響 NVDA、TSM 等 AI 供應鏈情緒。",
-   "watch": "NAND 價格、下季指引、資本開支。",
+   "date": "2026-12-18",
+   "time": "美股全日，尾段較波動（收市為香港 12/19 05:00）",
+   "type": "opex",
+   "sym": null,
+   "name": "四巫日及指數換股交易",
+   "why": "季度期權期貨結算，指數基金亦預計喺收市調倉。",
+   "impact": "成交同短線波幅可能放大，尤其 NVDA、GOOG 等大型股及 QQQ/QQQM；未必反映公司基本面。",
+   "watch": "收市前成交量同急升急跌",
    "affects": [
-    "SNDK",
     "NVDA",
+    "GOOG",
     "TSM",
+    "SNDK",
     "QQQ",
-    "QQQM"
+    "QQQM",
+    "VOO"
    ],
    "confidence": "confirmed",
    "src": "claude"
   },
   {
-   "date": "2026-12-18",
-   "time": "美股全日，尾段最波動（收市香港 12/19 05:00）",
-   "type": "opex",
+   "date": "2026-12-23",
+   "time": "美東 08:30 或稍後（以 BEA 公佈為準；08:30 即香港 21:30）",
+   "type": "pce",
    "sym": null,
-   "name": "四巫日",
-   "why": "季度期權期貨同時結算，亦臨近指數換股生效。",
-   "impact": "成交及尾市波幅或放大，QQQ、QQQM、VOO 同大型股 NVDA、GOOG 可能出現短暫急郁。",
-   "watch": "收市前成交量，避免追短線波動。",
+   "name": "美國 11 月 PCE",
+   "why": "聯儲局最重視嘅通脹指標。",
+   "impact": "高過預期會推高利率憂慮，NVDA、SNDK、QQQ/QQQM 較敏感。",
+   "watch": "核心 PCE 按月及按年、消費開支",
    "affects": [
-    "VOO",
+    "NVDA",
+    "SNDK",
+    "TSM",
+    "GOOG",
     "QQQ",
     "QQQM",
-    "NVDA",
-    "GOOG",
-    "SNDK",
-    "TSM"
+    "VOO"
    ],
    "confidence": "confirmed",
    "src": "claude"
@@ -233,19 +215,16 @@
   {
    "date": "2026-12-23",
    "time": "美東 08:30（香港 21:30）",
-   "type": "pce",
+   "type": "gdp",
    "sym": null,
-   "name": "11月 PCE 及 Q3 GDP 終值",
-   "why": "PCE 係聯儲局最重視嘅通脹指標。",
-   "impact": "核心 PCE 偏高會推高加息預期，科技股較受壓；假期前成交薄，VOO、QQQ 波動可能放大。",
-   "watch": "核心 PCE 按月、按年；消費開支。",
+   "name": "第三季 GDP 終值",
+   "why": "確認經濟增長同企業盈利狀況。",
+   "impact": "大幅修訂先較易郁市，主要影響 VOO、QQQ；假期前成交薄，波動可能放大。",
+   "watch": "增長率修訂、企業利潤",
    "affects": [
     "VOO",
     "QQQ",
-    "QQQM",
-    "NVDA",
-    "SNDK",
-    "GOOG"
+    "QQQM"
    ],
    "confidence": "confirmed",
    "src": "claude"
@@ -255,10 +234,10 @@
    "time": "美東 14:00（香港 12/31 03:00）",
    "type": "fomc",
    "sym": null,
-   "name": "議息會議紀錄",
-   "why": "透露官員對之後加息幅度同次數嘅分歧。",
-   "impact": "若多人主張更進取加息，QQQ、QQQM、SNDK、NVDA 可能受壓；年尾成交薄。",
-   "watch": "有幾多官員支持繼續或加大加息。",
+   "name": "12 月議息會議紀錄",
+   "why": "透露委員對通脹同利率路線嘅分歧。",
+   "impact": "語氣同市場預期有落差時，可能影響 VOO、QQQ 同科技股；一般反應細過議息當日。",
+   "watch": "對通脹、就業同下次行動嘅討論",
    "affects": [
     "VOO",
     "QQQ",
@@ -266,18 +245,18 @@
     "NVDA",
     "SNDK"
    ],
-   "confidence": "confirmed",
+   "confidence": "estimated",
    "src": "claude"
   },
   {
    "date": "2027-01-06",
-   "time": "CES 1/6–9 舉行；NVIDIA 演講時間待官方確認",
+   "time": "CES 1/6–1/9 拉斯維加斯（美西時間；NVIDIA 場次未確認）",
    "type": "other",
    "sym": "NVDA",
-   "name": "CES 科技展",
-   "why": "大型科技展，NVIDIA 料有新產品消息（演講未獲官方證實）。",
-   "impact": "新晶片、機械人、自動駕駛消息可能影響 NVDA、代工嘅 TSM；儲存需求話題或牽動 SNDK。",
-   "watch": "新品、量產時間、大客合作；留意利好出貨。",
+   "name": "CES 2027 科技展",
+   "why": "年初大型科技展，AI、晶片同儲存產品消息集中。",
+   "impact": "AI 新產品消息可能影響 NVDA，亦牽動代工嘅 TSM 同儲存股 SNDK；亦可能出現消息公佈後回吐。",
+   "watch": "NVIDIA 有冇主題演講、新晶片同訂單",
    "affects": [
     "NVDA",
     "TSM",
@@ -285,7 +264,7 @@
     "QQQ",
     "QQQM"
    ],
-   "confidence": "estimated",
+   "confidence": "confirmed",
    "src": "claude"
   },
   {
@@ -293,34 +272,34 @@
    "time": "美東 08:30（香港 21:30）",
    "type": "jobs",
    "sym": null,
-   "name": "12月非農就業",
+   "name": "美國 12 月非農就業",
    "why": "1 月議息前嘅關鍵就業數據。",
-   "impact": "過熱會增加再加息預期，QQQ、QQQM、NVDA、SNDK 較敏感；急弱則引發經濟憂慮，拖累 VOO。",
-   "watch": "新增職位、失業率、時薪。",
+   "impact": "過熱會推高利率憂慮，過弱會引起衰退憂慮；VOO、QQQ 同科技持倉都可能波動。",
+   "watch": "新增職位、失業率、時薪",
    "affects": [
     "VOO",
     "QQQ",
     "QQQM",
     "NVDA",
-    "SNDK"
+    "SNDK",
+    "TSM",
+    "GOOG"
    ],
    "confidence": "confirmed",
    "src": "claude"
   },
   {
    "date": "2027-01-08",
-   "time": "台北 13:30（美東 00:30／香港 13:30）",
+   "time": "美東 00:30（香港 13:30）",
    "type": "other",
    "sym": "TSM",
-   "name": "台積電12月營收",
-   "why": "公佈後可計出第四季總營收，係業績前哨。",
-   "impact": "高過指引有利 TSM 同 AI 晶片情緒（NVDA）；低過預期可能令業績前股價受壓。",
-   "watch": "Q4 營收對比公司指引、全年增長。",
+   "name": "台積電 12 月營收",
+   "why": "可計出第四季全季營收，係業績前重要線索。",
+   "impact": "對比公司指引 523–543 億美元，影響 TSM 業績預期，亦可能帶動 NVDA。",
+   "watch": "全季營收有冇超出指引",
    "affects": [
     "TSM",
-    "NVDA",
-    "QQQ",
-    "QQQM"
+    "NVDA"
    ],
    "confidence": "confirmed",
    "src": "claude"
@@ -330,31 +309,31 @@
    "time": "美東 08:30（香港 21:30）",
    "type": "cpi",
    "sym": null,
-   "name": "12月 CPI 通脹",
-   "why": "1 月議息前最重要嘅通脹數據。",
-   "impact": "高過預期可能令市場押注再加息，全部美股持倉受壓風險增加，QQQ、SNDK、NVDA 尤其敏感。",
-   "watch": "核心 CPI 按月升幅同預期差距。",
+   "name": "美國 12 月 CPI",
+   "why": "顯示全年尾段通脹走勢。",
+   "impact": "意外偏高時，NVDA、SNDK、QQQ/QQQM 可能受壓；偏低則可能支持估值。",
+   "watch": "核心 CPI 對比預期",
    "affects": [
-    "VOO",
-    "QQQ",
-    "QQQM",
     "NVDA",
     "SNDK",
+    "TSM",
     "GOOG",
-    "TSM"
+    "QQQ",
+    "QQQM",
+    "VOO"
    ],
    "confidence": "confirmed",
    "src": "claude"
   },
   {
    "date": "2027-01-14",
-   "time": "業績約美東 00:30–01:00（香港 13:30–14:00），以公司公佈為準",
+   "time": "預計美東 01:00（香港 14:00）業績會",
    "type": "earnings",
    "sym": "TSM",
-   "name": "台積電業績",
-   "why": "會公佈 2027 年展望同資本開支，係 AI 需求風向標。",
-   "impact": "直接影響 TSM（過去業績後兩日平均郁約 3.2%），亦牽動 NVDA、SNDK 同 QQQ。好業績都試過下跌。",
-   "watch": "全年收入指引、資本開支、毛利率、AI 需求。",
+   "name": "台積電第四季業績",
+   "why": "公司未正式公佈日期；全年展望係 AI 晶片需求風向標。",
+   "impact": "直接影響 TSM，亦影響 NVDA、SNDK 同 QQQ。TSM 過去 8 次業績後兩日平均郁約 3.2%（平時約 2.7%）。",
+   "watch": "2027 年指引、資本開支、毛利率、AI 需求",
    "affects": [
     "TSM",
     "NVDA",
@@ -371,35 +350,36 @@
    "time": "美東 08:30（香港 21:30）",
    "type": "other",
    "sym": null,
-   "name": "12月 PPI",
-   "why": "生產端通脹，幫市場估算 PCE。",
-   "impact": "偏高會加深加息憂慮，影響 VOO、QQQ、QQQM；同日有台積電業績，晶片股波動來源較多。",
-   "watch": "核心 PPI 按月升幅。",
+   "name": "美國 12 月 PPI",
+   "why": "補充通脹情況，影響 PCE 預測。",
+   "impact": "如同 CPI 一齊偏高，利率憂慮會加深，影響 VOO、QQQ 同科技持倉。",
+   "watch": "核心 PPI 對比預期",
    "affects": [
     "VOO",
     "QQQ",
-    "QQQM"
+    "QQQM",
+    "NVDA",
+    "SNDK"
    ],
    "confidence": "confirmed",
    "src": "claude"
   },
   {
    "date": "2027-01-15",
-   "time": "美股全日（收市香港 1/16 05:00）",
+   "time": "美股全日（收市為香港 1/16 05:00）",
    "type": "opex",
    "sym": null,
-   "name": "1月期權結算日",
-   "why": "每月期權結算，1 月到期合約通常較多。",
-   "impact": "大型股如 NVDA、GOOG 及 QQQ 可能喺尾市較波動，一般屬短期影響。",
-   "watch": "成交量同收市前急升急跌。",
+   "name": "1 月期權結算日",
+   "why": "1 月到期嘅期權合約通常較多。",
+   "impact": "NVDA、GOOG、SNDK 等股價短線可能較波動，未必同公司消息有關。",
+   "watch": "成交量、大量未平倉嘅行使價",
    "affects": [
     "NVDA",
     "GOOG",
-    "QQQ",
-    "QQQM",
-    "VOO",
     "SNDK",
-    "TSM"
+    "TSM",
+    "QQQ",
+    "QQQM"
    ],
    "confidence": "confirmed",
    "src": "claude"
@@ -409,10 +389,10 @@
    "time": "美東 08:30（香港 21:30）",
    "type": "other",
    "sym": null,
-   "name": "12月零售銷售",
-   "why": "反映年尾假期消費成績。",
-   "impact": "影響經濟同利率預期，主要牽動 VOO；消費強弱亦關係 GOOG 廣告業務。",
-   "watch": "控制組銷售、前值修訂。",
+   "name": "美國 12 月零售銷售",
+   "why": "反映假期旺季消費成績。",
+   "impact": "影響經濟前景判斷同 VOO；消費強弱亦關乎 GOOG 廣告收入預期。",
+   "watch": "扣除汽車及汽油後嘅按月變化",
    "affects": [
     "VOO",
     "QQQ",
@@ -424,78 +404,84 @@
   },
   {
    "date": "2027-01-27",
-   "time": "預計收市後（香港 1/28 早上）",
+   "time": "預計美股收市後（香港 1/28 約 05:00 起）",
    "type": "earnings",
    "sym": "MSFT",
    "name": "微軟、Meta 業績",
-   "why": "兩間都係 AI 大買家，亦係指數重磅股。",
-   "impact": "AI 資本開支影響 NVDA、TSM、SNDK；雲同廣告表現影響 GOOG；微軟、Meta 直接牽動 VOO、QQQ、QQQM。",
-   "watch": "2027 資本開支、雲增長、廣告收入。",
+   "why": "兩間都係 AI 晶片同雲端基建大買家；日期未確認。",
+   "impact": "資本開支指引影響 NVDA、TSM、SNDK；微軟係 QQQ/VOO 重要成分股，雲端及廣告表現亦牽動 GOOG。",
+   "watch": "AI 資本開支、雲端增長、廣告收入",
    "affects": [
     "NVDA",
     "TSM",
     "SNDK",
     "GOOG",
-    "VOO",
     "QQQ",
-    "QQQM"
+    "QQQM",
+    "VOO"
    ],
    "confidence": "estimated",
    "src": "claude"
   },
   {
    "date": "2027-01-27",
-   "time": "美東 14:00，之後記者會（香港 1/28 03:00 起）",
+   "time": "美東 14:00（香港 1/28 03:00）",
    "type": "fomc",
    "sym": null,
-   "name": "聯儲局議息結果",
-   "why": "2027 年首次議息，決定利率方向。",
-   "impact": "意外加息或口風強硬，全部持倉可能受壓；態度放軟則有利科技股。SNDK 過去議息波幅最大。",
-   "watch": "利率決定、聲明字眼、下次加息暗示。",
+   "name": "聯儲局 1 月議息",
+   "why": "2027 年首次利率決定。",
+   "impact": "同科技業績撞期，波動可能疊加；SNDK、NVDA 過去對議息反應較大，QQQ、VOO 亦受影響。",
+   "watch": "利率決定、聲明改動、記者會",
    "affects": [
-    "TSM",
-    "GOOG",
+    "SNDK",
     "NVDA",
-    "VOO",
-    "QQQM",
+    "GOOG",
+    "TSM",
     "QQQ",
-    "SNDK"
+    "QQQM",
+    "VOO"
    ],
    "confidence": "confirmed",
    "src": "claude"
   },
   {
    "date": "2027-01-28",
-   "time": "預計收市後（香港 1/29 早上）",
+   "time": "預計美股收市後（香港 1/29 約 05:00）",
    "type": "earnings",
    "sym": "AAPL",
    "name": "蘋果業績",
-   "why": "VOO、QQQ 重磅股，亦係台積電大客。",
-   "impact": "iPhone 銷情影響 TSM 訂單同 VOO、QQQ、QQQM；對記憶體成本嘅講法可作 SNDK 參考。",
-   "watch": "iPhone 收入、下季指引、記憶體成本。",
+   "why": "QQQ/VOO 重要成分股，亦係台積電大客；日期未確認。",
+   "impact": "iPhone 銷情同指引影響 QQQ、QQQM、VOO，亦影響市場對 TSM 訂單嘅預期。",
+   "watch": "iPhone 收入、下季指引、記憶體成本",
    "affects": [
     "TSM",
-    "VOO",
+    "SNDK",
     "QQQ",
     "QQQM",
-    "SNDK"
+    "VOO"
    ],
    "confidence": "estimated",
    "src": "claude"
   },
   {
    "date": "2027-01-28",
-   "time": "預計收市後；日期未公佈，可能遲至 2/4 或之後",
-   "type": "earnings",
-   "sym": "SNDK",
-   "name": "SanDisk 業績（暫定）",
-   "why": "你嘅持倉中業績波幅最大，各網站估計日期不一。",
-   "impact": "過去業績後兩日平均郁約 10.7%，最大約 18%；業績勝預期都試過大跌。亦影響記憶體股情緒。",
-   "watch": "先確認日期；NAND 價格、指引（上季指引收入 122–126 億美元）。",
+   "time": "美東 08:30 或稍後（以 BEA 公佈為準；08:30 即香港 21:30）",
+   "type": "pce",
+   "sym": null,
+   "name": "美國 12 月 PCE",
+   "why": "聯儲局重視嘅通脹數據。",
+   "impact": "影響議息後嘅利率預期，NVDA、SNDK、QQQ/QQQM 較敏感。",
+   "watch": "核心 PCE 按月及按年",
    "affects": [
-    "SNDK"
+    "NVDA",
+    "SNDK",
+    "TSM",
+    "GOOG",
+    "QQQ",
+    "QQQM",
+    "VOO"
    ],
-   "confidence": "estimated",
+   "confidence": "confirmed",
    "src": "claude"
   },
   {
@@ -503,17 +489,14 @@
    "time": "美東 08:30（香港 21:30）",
    "type": "gdp",
    "sym": null,
-   "name": "Q4 GDP 初值及12月 PCE",
-   "why": "同時公佈經濟增長同聯儲局重視嘅通脹指標。",
-   "impact": "增長弱而通脹高係較差組合，VOO、QQQ、QQQM 可能受壓；通脹回落則有利氣氛。",
-   "watch": "GDP 年化增速、核心 PCE。",
+   "name": "第四季 GDP 初值",
+   "why": "首次公佈第四季及 2026 全年經濟增長。",
+   "impact": "同預期差距大時會影響 VOO、QQQ；太強可能引起利率憂慮，太弱引起盈利憂慮。",
+   "watch": "增長率、消費同企業投資",
    "affects": [
     "VOO",
     "QQQ",
-    "QQQM",
-    "NVDA",
-    "GOOG",
-    "SNDK"
+    "QQQM"
    ],
    "confidence": "confirmed",
    "src": "claude"
@@ -521,16 +504,16 @@
  ],
  "stats": {
   "TSM": {
-   "typical1d": 0.015745037244454807,
-   "typical2d": 0.02720273594076672,
+   "typical1d": 0.016016342849522303,
+   "typical2d": 0.02743714860253821,
    "fomc": {
     "n": 31,
-    "avgAbs": 0.015795736529958897,
+    "avgAbs": 0.015795724550895566,
     "up": 20
    },
    "earn": {
     "n": 8,
-    "avgAbs": 0.031753573152681014,
+    "avgAbs": 0.03175359220865037,
     "up": 4,
     "maxAbs": 0.05032423101634986,
     "last": [
@@ -571,23 +554,23 @@
      },
      {
       "date": "2025-01-16",
-      "move": 0.022727272727272707,
+      "move": 0.02272742517502757,
       "surprise": 0.68
      }
     ]
    }
   },
   "GOOG": {
-   "typical1d": 0.010235600477297602,
-   "typical2d": 0.01696752908343746,
+   "typical1d": 0.010349845450227657,
+   "typical2d": 0.017013682576279887,
    "fomc": {
     "n": 31,
-    "avgAbs": 0.01741504650807521,
+    "avgAbs": 0.017415051932283664,
     "up": 19
    },
    "earn": {
     "n": 8,
-    "avgAbs": 0.057099033527482995,
+    "avgAbs": 0.05709908339133889,
     "up": 4,
     "maxAbs": 0.10892270526980408,
     "last": [
@@ -608,7 +591,7 @@
      },
      {
       "date": "2026-02-04",
-      "move": -0.027502245057418384,
+      "move": -0.027502242589134807,
       "surprise": 6.78
      },
      {
@@ -618,33 +601,33 @@
      },
      {
       "date": "2025-07-23",
-      "move": 0.005673862991651735,
+      "move": 0.005673943149777427,
       "surprise": 5.09
      },
      {
       "date": "2025-04-24",
-      "move": 0.038866220302115506,
+      "move": 0.03886632128200129,
       "surprise": 39.84
      },
      {
       "date": "2025-02-04",
-      "move": -0.04609146581525636,
+      "move": -0.04609168605637559,
       "surprise": 1.18
      }
     ]
    }
   },
   "NVDA": {
-   "typical1d": 0.015521414784972987,
-   "typical2d": 0.022540928681859196,
+   "typical1d": 0.015521414924765053,
+   "typical2d": 0.022607192180817193,
    "fomc": {
     "n": 31,
-    "avgAbs": 0.026047019086848276,
+    "avgAbs": 0.026047037069418723,
     "up": 16
    },
    "earn": {
     "n": 8,
-    "avgAbs": 0.03008648564471371,
+    "avgAbs": 0.03008649314292526,
     "up": 2,
     "maxAbs": 0.07007738456004264,
     "last": [
@@ -670,57 +653,57 @@
      },
      {
       "date": "2025-11-19",
-      "move": -0.003969992580879711,
+      "move": -0.003970076582991533,
       "surprise": 3.46
      },
      {
       "date": "2025-08-27",
-      "move": -0.008802408885449475,
+      "move": -0.008802326215466727,
       "surprise": 4.1
      },
      {
       "date": "2025-05-28",
-      "move": 0.027232300607713755,
+      "move": 0.027232416577093854,
       "surprise": 8.02
      },
      {
       "date": "2025-02-26",
-      "move": -0.051172705313134226,
+      "move": -0.051172647997317466,
       "surprise": 5.25
      }
     ]
    }
   },
   "VOO": {
-   "typical1d": 0.0050274991615356646,
-   "typical2d": 0.007411382182294757,
+   "typical1d": 0.005027449898165837,
+   "typical2d": 0.007411434044658827,
    "fomc": {
     "n": 31,
-    "avgAbs": 0.007740680062951291,
+    "avgAbs": 0.00774071087997512,
     "up": 14
    }
   },
   "QQQM": {
-   "typical1d": 0.007966825717032666,
-   "typical2d": 0.012161935153921444,
+   "typical1d": 0.008136439922583505,
+   "typical2d": 0.01216202338457556,
    "fomc": {
     "n": 31,
-    "avgAbs": 0.01047575702019836,
+    "avgAbs": 0.01047577506741592,
     "up": 17
    }
   },
   "QQQ": {
    "typical1d": 0.008092080911169308,
-   "typical2d": 0.012337977465408267,
+   "typical2d": 0.01233797685799437,
    "fomc": {
     "n": 31,
-    "avgAbs": 0.010500512572014356,
+    "avgAbs": 0.010500522853298206,
     "up": 17
    }
   },
   "SNDK": {
    "typical1d": 0.04652169938578843,
-   "typical2d": 0.06701864960720733,
+   "typical2d": 0.06730910936807172,
    "fomc": {
     "n": 14,
     "avgAbs": 0.052335354903274026,
@@ -771,11 +754,11 @@
    }
   },
   "SPY": {
-   "typical1d": 0.004890557691727027,
+   "typical1d": 0.004890646354946349,
    "typical2d": 0.0073807509483869715,
    "fomc": {
     "n": 31,
-    "avgAbs": 0.007825649218405003,
+    "avgAbs": 0.007825675049666601,
     "up": 14
    }
   }

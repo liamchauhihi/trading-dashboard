@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T04:45+08:00",
+ "generated": "2026-12-03T08:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,8 +9,8 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": true,
- "model": "haiku",
+ "claude_ok": false,
+ "model": null,
  "claude_at": "2026-12-03T04:45+08:00",
  "summary": "最重要係聯儲局加息預期升（花旗預測明年 1 月或再加息），大市升跌分化。英偉達受華盛頓同國會消息影響，閃迪跌因未明。對你持倉：指數 ETF 同 AI 股波動可能加大，新聞仍有變數，留意後續發展。",
  "items": [

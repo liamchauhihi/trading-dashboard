@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:30+08:00",
+ "generated": "2026-12-13T01:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -11,9 +11,96 @@
  ],
  "claude_ok": true,
  "model": "haiku",
- "claude_at": "2026-12-12T22:30+08:00",
- "summary": "聯儲局今日加息至4.00%-4.25%，美股先急跌，之後油價回落、AI股穩定而止跌。對 VOO、QQQ、QQQM 影響最大：加息令估值承壓，波動可能加大。NVDA、TSM 有個股負面消息；GOOG 昨跌1.32%，名單內暫時冇明確原因。",
+ "claude_at": "2026-12-13T01:00+08:00",
+ "summary": "市場最大壓力係聯儲局可能再加息（UBS 認為 2027 年一月加息風險上升），加上 AI 借貸收緊同熊市憂慮。持倉以科技股為主，NVDA、TSM、SNDK 同晶片板塊最受影響，VOO、QQQ、QQQM 跟大市走。持倉上一交易日無超過 3% 嘅升跌。",
  "items": [
+  {
+   "time": "2026-12-13 00:06",
+   "headline": "台海危機或令全球 GDP 損失 10 萬億美元",
+   "source": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdVJlRzJ5QWxZcFZjdTFJcWRIX0dIY2VGblg2aFR0Z3Vfd1BZUktudThPeng2OHdwd3o1MlNjLTRuMldVZi0yX1hiVmEyN2xrYTI0U0k5TmRkYlpfc2FRRXhrYldfOC1KT1JJczVXUFd6dWk0X3BaVzJfQ1RvZFdIaFRzM09uaDNjallVckt3d2VyNmtnVXJ6ZmNyNnFyVDZROVVXSE5rbmhPT3M2blRBSEF2OUdGNXpPWE95MjltQkE5MFJyN2pBNm1QSWd6OFB1OHBmRDlzbUxfYUNFUk5CdzZrN292ZmFhU3FzdWk2c1BBdw?oc=5",
+   "summary": "一位節目嘉賓估計台海危機可導致約 10 萬億美元 GDP 損失，文章指台積電股東要承受呢個風險。屬假設性推算，唔係已發生嘅事。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "down",
+     "why": "台灣地緣風險直接影響台積電"
+    }
+   ],
+   "takeaway": "屬長遠假設性風險，唔係即時事件，留意地緣消息就可以。",
+   "found": "2026-12-13 01:00"
+  },
+  {
+   "time": "2026-12-12 23:33",
+   "headline": "聯儲局信號再加息兩次，建築商警告「政策失誤」",
+   "source": "Wood Central",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XcmE1TEYzbUlPZ2tUTkIxUFdGMWNyUERfcXRqSmJqTTJYWGNGTWE0aFdTeXRGeWR2QUI1R01lbHZNZ2dCT3QtQWhNOFdKLU1BM2VrR3hwMFVaOVRidko0Xzhn?oc=5",
+   "summary": "報道指聯儲局暗示仍有兩次加息空間；美國建築商就警告，加息太多可能變成政策失誤，即係加得過盡。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "VOO",
+     "dir": "down",
+     "why": "加息預期令大市估值承壓"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "納指成分股以增長股為主，對利率敏感"
+    }
+   ],
+   "takeaway": "加息未完，短線波動可能持續，宜留意大市走勢，唔好跟隨標題急做決定。",
+   "found": "2026-12-13 01:00"
+  },
+  {
+   "time": "2026-12-12 23:29",
+   "headline": "UBS：聯儲局 2027 年一月再加息嘅風險上升",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWRhUHd3empjS2ZrQmo0b2ZxVXZvVTFiNFRjQ2djU2ZXeHk1RmhqekYyQjdsXzBOeDQ5VTJSczItQlZlVHZUcFNVckVQV21FSmFrM2VjZmZ4U05kU1FZN2tMbkNuVl9lWE5qRml1SEJPdkFycGFYa01nd2toa25vb2FNd2ticDY4RmkwcEhQbGEwRGp0SkduQTRBdDM?oc=5",
+   "summary": "UBS 因通脹同經濟增長預測都高過預期，認為聯儲局一月再加息嘅機會增加。加息會抽走股市資金，高估值科技股壓力較大。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "科技股比重高，對加息敏感"
+    },
+    {
+     "sym": "VOO",
+     "dir": "down",
+     "why": "大市指數會受利率壓力影響"
+    },
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "高估值增長股，對利率較敏感"
+    }
+   ],
+   "takeaway": "短期波幅可能加大，留意通脹數據同聯儲局言論，唔使因一日新聞即時行動。",
+   "found": "2026-12-13 01:00"
+  },
+  {
+   "time": "2026-12-12 23:21",
+   "headline": "黃仁勳國會作供後，英偉達股票仲值得買嗎？",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNE5qc0FrYkpPNE9BT05QVVRaUWQ5TmVEYkhYNGJBaXhLZWpROTAzWHZKelF0SVBYRkcwQ0FKSXpVcTRGWndmalRLZkdDUkNDd254bnl4Vy0tTW5OdEE2b21DRDg0c2RBMUtpSUlJaG1ucU1xU1dRSFI5WVNKcGtJOG44Sk9jbDZ1ZUZGOFJVQl9GYi1sTXFfX3gtbV9sd0hVSzU4NmN1cVNjSkk?oc=5",
+   "summary": "評論文章討論黃仁勳向國會作供之後，英偉達股票是否值得買。屬個人觀點，未必代表市場共識。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "同華府爭議有關，分析之間意見分歧"
+    }
+   ],
+   "takeaway": "同早前華府爭議一齊留意，英偉達屬高關注股，波幅可能較大。",
+   "found": "2026-12-13 01:00"
+  },
   {
    "time": "2026-12-12 21:14",
    "headline": "Sandisk 股價 85.59 美元，未有跟上晶片股反彈",
@@ -218,21 +305,21 @@
   },
   {
    "time": "2026-12-12 16:32",
-   "headline": "TSM 股價跌 12%（網站報道，未核實）",
+   "headline": "有網站報 TSM 跌 12%，但數字對唔上，未核實",
    "source": "El-Balad.com",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91bHczTThBTk93eFNOQ1JfcXpPMVN4dVdKa2JfV3hmcmFqOHVQSXM5dHNadDBGZUpTYS1INVRHalEtWWJycGRQdg?oc=5",
-   "summary": "該網站報道台積電（TSM）因英偉達、AMD 令晶片股震盪而跌約 12%。但上一交易日 TSM 升 2.07%，呢個數字未能核實，唔可以當準。",
-   "level": "medium",
+   "summary": "一個網站標題稱台積電跌 12%，但名單內嘅上一交易日數據顯示 TSM 升 2.07%，同日其他報道亦講升，數字互相矛盾。",
+   "level": "low",
    "scope": "stock",
    "affects": [
     {
      "sym": "TSM",
-     "dir": "down",
-     "why": "晶片股整體波動，但報道嘅跌幅數字存疑"
+     "dir": "mixed",
+     "why": "數字矛盾，暫時唔可以作準"
     }
    ],
-   "takeaway": "數字同上一日升幅對唔上，先以你券商報價為準，唔好單靠呢個網站判斷。",
-   "found": "2026-12-12 18:00"
+   "takeaway": "唔好當真，以你券商或交易所嘅報價為準。",
+   "found": "2026-12-13 01:00"
   },
   {
    "time": "2026-12-12 16:30",
@@ -302,6 +389,29 @@
    ],
    "takeaway": "油價同利率同時上升，大市會較反覆，你唔使因單條新聞即時行動。",
    "found": "2026-12-12 18:00"
+  },
+  {
+   "time": "2026-12-12 14:52",
+   "headline": "布蘭特油價一周跌 7.5%，報 84.77 美元",
+   "source": "FinanceFeeds",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdnRZS3Z4SkxyY2FFdHJNUTJVNmtSSjRiU1V0djdzOE5tSTJ5cWFqVnM4QWJ5MllCZGZ5NnFBQXdrOEgtSU1QMkJneHUzb1dwRTEwaU0zTG5FeGRveDgycDduU1pXUkIwWWZlSE5HN1ZuWXBla1NrU2JwZElRMGttbUJjRUw0SUlhTGFXM2piWV9CY2xtdTZYX2wyS1FPMzEwZXQxOURvUTNYbm15N1czaFdXSk01Y2ViMXoxeHA2MVZfTDJ4US05QU1R?oc=5",
+   "summary": "布蘭特原油上周跌約 7.5%，報 84.77 美元。油價回落有助緩和通脹壓力，間接影響聯儲局加息預期。",
+   "level": "medium",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "VOO",
+     "dir": "up",
+     "why": "油價回落減輕通脹壓力，對大市有利"
+    },
+    {
+     "sym": "QQQ",
+     "dir": "up",
+     "why": "利率壓力減輕，對增長股較有利"
+    }
+   ],
+   "takeaway": "油價同利率預期有關，留意之後嘅通脹數據同聯儲局言論。",
+   "found": "2026-12-13 01:00"
   },
   {
    "time": "2026-12-12 14:50",
@@ -783,111 +893,6 @@
    ],
    "takeaway": "SNDK 係週期性較強嘅股份，留意價格走勢，唔使單靠一則預測決定。",
    "found": "2026-12-12 04:45"
-  },
-  {
-   "time": "2026-12-12 03:07",
-   "headline": "SanDisk 一個月跌 20%，NAND 價格料 2027 年回落",
-   "source": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMGV5Z0p6ck1UZlRIU3NsODI2MU9DazEtQ1dqMDhPYnRBaDIybk5CdllBU2VkUHZZbENYM2lEWWc4ODM4d2ZvVm9TZXhVZUtEM2RLZkQzOTV3Wi1nYlpXN2otM3NIbXRZdUNZV09iRGdxNnV5QWVtMWNWVzZhSkNVN2pFNkdUNnRpRERDWnIxT3BoY0hhckF0dy1RcjF6UURVcTJRM0ljSDZQTXA3aGxCZVlQT0swRm9XQ09SQzBVSS1ZZ1lYTFBTR0J1am44R19QLUc2ZUJXcXFGZXVXVW8xZ1p0UzNZY010cU4wd3RYWXRpa0Rza2Z6a3V4MzNQanQxRWFieEdWeHc0MWg2WnVlWklB?oc=5",
-   "summary": "文章指 SNDK 過去一個月跌約 20%，主因係 TrendForce 預測 NAND 價格 2027 年起回落；同日稍早記憶體股亦齊跌。",
-   "level": "high",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "SNDK",
-     "dir": "down",
-     "why": "NAND 價格預期回落，直接影響盈利預期"
-    }
-   ],
-   "takeaway": "SNDK 波幅大，留意你自己嘅 −8% 止蝕位，價格預期轉弱係主要風險。",
-   "found": "2026-12-12 12:00"
-  },
-  {
-   "time": "2026-12-12 02:36",
-   "headline": "TSM 11 月營收升 63.5%，但股價報道跌約 5%",
-   "source": "FinanceFeeds",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQU5vdU9WNk9rejlubF90dC1CT1FCb2hkZnUwZ1d1bW1ZMjJsVnhaanVBUHotYWZmVXo4b2w5UDY0azVaOG1qMkpsdXo0OFBMUWxjVGxwUlQ5cHY0cjJQakVMRVk1M1VsbHNSelNISExBMjQ4akl4d1ZqVGNGYnZTLWtvT2ZpaWM3UGFDeW0xTEY?oc=5",
-   "summary": "台積電 11 月營收按年升 63.5%，但報道指 TSM 股價同日跌約 5%。",
-   "level": "high",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "TSM",
-     "dir": "mixed",
-     "why": "營收強勁，但股價報道反應偏弱；資料內上一日升幅與此不符，以收市價為準"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "mixed",
-     "why": "TSM 係科技指數重要成分"
-    }
-   ],
-   "takeaway": "基本面數字好，但股價短期波動大，唔使因一日升跌即時行動。",
-   "found": "2026-12-12 04:45"
-  },
-  {
-   "time": "2026-12-12 02:15",
-   "headline": "NVDA 股價腰斬，但標普 500 幾乎無受影響",
-   "source": "ETF.com",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXpvY1ZsX1ZTd2I1ZjItQWZSV29Yclc1UHVKZ21tTWh0WUt0Y1BhZ294NEp2VmxPbkRUa1BlMU9KRXlHM190YjNURGlMOC01UXozaS1lX1hSVTdJUW9Ib0hWalFkSEtyYjFUVl9yRmhING9SRzhkUDdkd0tlWnN1WEFFTVNyQmM?oc=5",
-   "summary": "文章指 NVDA 股價大跌，但標普 500 指數反應輕微，因為分散投資。",
-   "level": "medium",
-   "scope": "sector",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "mixed",
-     "why": "指數分散，單一股份跌幅影響較細"
-    },
-    {
-     "sym": "NVDA",
-     "dir": "down",
-     "why": "股價大幅下跌"
-    }
-   ],
-   "takeaway": "VOO 係分散持倉，單一股份跌唔使太驚，但要留意 NVDA 佔比。",
-   "found": "2026-12-12 04:45"
-  },
-  {
-   "time": "2026-12-12 02:14",
-   "headline": "Alphabet（GOOG）周五點解跌？",
-   "source": "Invezz",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaWUwRFNMc29HNmktWGRUZkYzYmtDRWRkdEVoeHdOR3ZxQTl3c050N3ZUYXZfdlloY1U0dHFyMURRN0pxdWRVU3FjcmtPalhYWE9zbDY0VXBFbzZxMGxKM2h2R2d5TmFWTmRtWFpieEFuOWY3dTRPbW5fbnlHMFY5eG1Caw?oc=5",
-   "summary": "文章探討 GOOG 周五下跌原因。同期已有嘅新聞包括 Piper Sandler 減目標價同 AI 安全爭議，可能係壓力來源。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "GOOG",
-     "dir": "down",
-     "why": "周五跌約 1.3%，分析師減目標價及 AI 搜尋衝擊令情緒受壓"
-    }
-   ],
-   "takeaway": "GOOG 跌幅未到 3%，主要留意 AI 搜尋競爭同分析師評級變化。",
-   "found": "2026-12-12 12:00"
-  },
-  {
-   "time": "2026-12-12 02:08",
-   "headline": "Citi 指 Google 需求增加，Broadcom 升 8%",
-   "source": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMzNpeDIzd2hmR1c0SV94Q1NIdHRCUzFHMUFFbm1KbUgyQzVrS24yYzFrMWFsNlZIVTlJOW9nYk5NM3Jqa1hqU0t4eVg2NVg0Qkx5WEw1bVpCamNsbTlueHNzUHZocjVlUkFaY2JvNFJNcFM2NVVRUFJQWWVqSDZmak9ZSzF6R2lmMXh6dmpJS2R6SDVSQ3VGYkN6RVRtZHpXdTN2djBLNmZjTHlSLUdLVmdwbW10SUdoaGQyU3M4Y0M2SnF6TVhJWU1JQTk0ZUJZSVFxbld4VXZFZS1NMDZ2blk4ZzFFOUJMNkpnY2dDNGpfejJoWHJkMHNfaF9VUQ?oc=5",
-   "summary": "Citi 指 Google 對晶片需求上升，Broadcom 股價因此大升。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "GOOG",
-     "dir": "up",
-     "why": "分析師認為 Google 需求回升，對 AI 業務係正面訊號"
-    },
-    {
-     "sym": "AVGO",
-     "dir": "up",
-     "why": "Google 需求增加直接利好其晶片訂單"
-    }
-   ],
-   "takeaway": "對 GOOG 係正面訊號，但只係分析師觀點，要再睇後續業績。",
-   "found": "2026-12-12 08:00"
   }
  ]
 }

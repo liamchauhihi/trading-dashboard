@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T12:00+08:00",
+ "generated": "2026-12-13T18:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -11,9 +11,183 @@
  ],
  "claude_ok": true,
  "model": "haiku",
- "claude_at": "2026-12-13T12:00+08:00",
- "summary": "聯儲局剛加息至 4.00%–4.25%，官員仍暗示或再加息，美股先大跌後暫時企穩。持倉上一個交易日多數小幅上升（TSM +2.07%、NVDA +1.56%），GOOG 跌 1.32%，冇持倉超過 3%。主要風險係息率同 AI 股估值，暫時冇個股突發利淡消息。",
+ "claude_at": "2026-12-13T18:00+08:00",
+ "summary": "聯儲局加息後，美國期貨偏軟，市場擔心仲有加息，科技股同大市首當其衝。本週有 ORCL、MU 業績同 PPI 數據，會牽動利率預期。對持倉影響：大市壓力係主要風險，NVDA 受中國 AI 晶片新限制影響較大，SNDK 就留意 MU 業績嘅行業訊號。",
  "items": [
+  {
+   "time": "2026-12-13 17:38",
+   "headline": "本週焦點：ORCL、MU 業績，聯儲局講話同 PPI",
+   "source": "Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb3Jmcl9zNzJ5RHNpeFgzU2I0eGFMRVVYSGRnbk5fdi0yc1BtYzRIdEtSdGR1Vi1hSGNIX0wzbGF5MVRTUGZRRUxVRmJPRGxJcFdUQzlfQmU2d2NqSGdQaXlrdFhlY3FzbU5CY3dpVjhfYlBhZ3IxU1A0Mk92dk1aUWVRbDdkemVmQzY4MGE0VHk5OTgyVXlBVGQyU0tkUDYxcHpzc2gtMUFURTFZ?oc=5",
+   "summary": "本週有 ORCL、MU、NKE、ACN 業績，聯儲局官員講話同 PPI 數據，會影響利率預期。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "mixed",
+     "why": "科技股業績同通脹數據會牽動納指走勢"
+    },
+    {
+     "sym": "SNDK",
+     "dir": "mixed",
+     "why": "MU 業績係記憶體股嘅重要風向標"
+    }
+   ],
+   "takeaway": "留意呢幾日嘅公布日子，波動可能加大。可以睇 Dashboard 嘅重要日子表。",
+   "found": "2026-12-13 18:00"
+  },
+  {
+   "time": "2026-12-13 17:20",
+   "headline": "聯儲局加息後，美國期貨偏軟",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2k3aldnYXhtNElQOVI3UWx2SUtucWUzcWRIMllTZ0Q0VG1jNDJXX3dDUF9OLXBhcUFkZXUycUYwczU3ZExzQ0NXSlZoQkRYLUowUlp5WmoybFNteWhsNHM3eTViakJFTjZZQktkaTVLa2NjdFF1VnRScTlDdEs4M05TMUpESGM?oc=5",
+   "summary": "市場消化聯儲局加息，並擔心之後仲會再加息，美國期貨因此偏軟。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "納指科技股對利率最敏感，加息憂慮令估值承壓"
+    },
+    {
+     "sym": "VOO",
+     "dir": "down",
+     "why": "大市指數受整體加息情緒牽動"
+    },
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "高估值 AI 股較易受利率升溫影響"
+    }
+   ],
+   "takeaway": "短期波動可能增加。留意自己嘅 −8% 止蝕線同 200 日線即可，唔使因一日新聞而驚。",
+   "found": "2026-12-13 18:00"
+  },
+  {
+   "time": "2026-12-13 16:30",
+   "headline": "美國封堵三條中國 AI 晶片漏洞",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc215dW5NMGVqOGJGSTlDYnFCSXdlbUNoWW9kUmJSMW10ellqMGxuSEpQUzdraWVWVTIyc1duVjJKOEgyUkZCWFBJUFFtdVZlSnVCc0g0dUI2WExUa18yTF9SYmY1TE9BTndzUjVhZWwwQ29KejhTNlp5eGJyMWpSbXNTNzNaa2Z4cE1JSUFkNGlRZG9N?oc=5",
+   "summary": "美國收緊中國買入先進 AI 晶片嘅途徑，NVDA、AMD、AVGO 被點名，IO Fund 提醒有相關風險。",
+   "level": "high",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "中國市場或者係收入來源之一，限制可能影響銷售預期"
+    },
+    {
+     "sym": "AMD",
+     "dir": "down",
+     "why": "同受 AI 晶片限制影響"
+    },
+    {
+     "sym": "AVGO",
+     "dir": "down",
+     "why": "同受 AI 晶片限制影響"
+    }
+   ],
+   "takeaway": "NVDA 持有人要留意之後嘅中國業務指引。消息可能令股價大上大落，唔使即時作決定。",
+   "found": "2026-12-13 18:00"
+  },
+  {
+   "time": "2026-12-13 16:07",
+   "headline": "SNDK 公允價值微調，分析員爭拗 AI 需求",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVJqLXNXVEhSV0hnZWQ3Ni1EZDNGUE1EWkNaclI0ek00OGVmNTFwSkx0M1daempxQ3R1R2VSUlBBS0FxYWliYWpJb2NkeElvaW5QRFJYa0lMMnBKVi1ZWFhkbkQtWXoxbE5HSWdHeUM3cUtNcVdscG1SMElzSWkwQnRCaWFTZkpDdlZpeWJMVXVLT0IwTzBxcTE4Yw?oc=5",
+   "summary": "部分分析員微調 SNDK 公允價值，對 AI 需求仍有分歧，報道未見大幅調整。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "SNDK",
+     "dir": "mixed",
+     "why": "估值意見分歧，股價或隨消息波動"
+    }
+   ],
+   "takeaway": "SNDK 今日只升 0.19%，屬平穩。估值分歧係正常現象，留意自己嘅 −8% 止蝕線即可。",
+   "found": "2026-12-13 18:00"
+  },
+  {
+   "time": "2026-12-13 16:00",
+   "headline": "Anthropic 將加入納指100，CoreWeave 被剔出",
+   "source": "AI Weekly",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQld3UFZFS3JvMHkxMHFqdGozYkhBMnFyYU1nYWFHY0g1NTlodld1MmhHM1NTV3JaZWlSTlVnaWQ3WkM5Y2ZPVVc5YnR4aVBHY19NQl9NQmhCWEhqeC0wRnRVdWc5RVJ5ME5vZ09qWV8zMU5KWHJTZVlVVUZ1RERqRGpGRzZvVDVBVjFJRW55N3B4a2VhcmlJNVhOZ2h3aEdHRG54aFhDTQ?oc=5",
+   "summary": "年度調整下，報道指 Anthropic 將於 12 月 21 日加入納指100，CoreWeave 被剔出。",
+   "level": "medium",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "mixed",
+     "why": "指數成分調整，QQQ 會按規則跟隨調倉，影響輕微"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "mixed",
+     "why": "同樣跟隨納指100 調整持股"
+    }
+   ],
+   "takeaway": "持有 QQQ 或 QQQM 嘅人唔使因此操作，指數會自動調倉。留意 12 月 21 日前後嘅成交量變化。",
+   "found": "2026-12-13 18:00"
+  },
+  {
+   "time": "2026-12-13 15:11",
+   "headline": "GOOG 收市跌至 264.80 美元，為 11 月 20 日以來最低",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVh3QUpFNjhnVzJtYlhOZ3hZNGxURGVKUkFyLWN6OE1ITjFuazFic2U1aVVIMkRDVk9vX2o5eEFYLWtVbExZb1Q0OFVnRDJNMVh4ZEpua2hnMGlzdGRxa3VTeGRULWQtTThpZHpRcGh2ajNnME05S1NRQms0WFRVbzQ5cTYyY0x1?oc=5",
+   "summary": "GOOG 收報約 264.80 美元，為 11 月 20 日後最低收市。報道未有交代跌因。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "down",
+     "why": "股價跌至近一個月低位，短期偏弱"
+    }
+   ],
+   "takeaway": "GOOG 今日跌 1.32%，報道未講原因。留意之後有無新消息，唔使因一日跌幅而恐慌。",
+   "found": "2026-12-13 18:00"
+  },
+  {
+   "time": "2026-12-13 14:50",
+   "headline": "MU 季績期權預示約 13.5% 波幅",
+   "source": "FinanceFeeds",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMjliTDdsZHdOQjk4LUt4RElvX2NabWpqM1dUY1VwaFk1MEhpekx2Y180Q3hKYlJ3VWhBWFdRQ3lNR3F5TE9yUTNRSXVJczNod3RmSTlEN3FXQ2lNci1zUUNkWE1DYXlhSTFCYnVzVVlaNS00TmZKekJ2NTVfVlhZdUp1dGt2S2ZTeXp2ZWR4Qi1fLUVxMXBZTmVpcXgtOWY4dlRZRkk0bi01UHBwYjBB?oc=5",
+   "summary": "期權市場估計 MU 季績後股價或大升大跌約 13.5%，記憶體股會留意。",
+   "level": "medium",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "SNDK",
+     "dir": "mixed",
+     "why": "同屬記憶體股，MU 業績會影響 SNDK 嘅行業情緒"
+    }
+   ],
+   "takeaway": "SNDK 持有人留意 MU 公布後嘅行業訊號。波幅大，唔使因單一日升跌作決定。",
+   "found": "2026-12-13 18:00"
+  },
+  {
+   "time": "2026-12-13 12:55",
+   "headline": "NVDA 未來日子表：12 月 17 日至 3 月 GTC 大會",
+   "source": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZVZOdEplR180QzFKc0F1OWQ0a0pvNFl4WW5RMXBtRWpMMW5ZVFRRZUpRbTdZaDY5RExyTi1vR3hxb1FaUXBPUGFOZ2lGdU1WaFpYNmFseS0xbmhSOVhwdi1ueWxjeXJmQk1PYXFua3FnYUk4LV9MdWtCNkVQVmxuN3ZRRXlLdHd6OHJHRlliZjVMdVJXVW1nMDlKOUFxbnVsWnc2TmFEU0lrU2RMU1R1cE1zN1BRNGExOXlF?oc=5",
+   "summary": "報道整理 12 月 17 日至 3 月 GTC 大會之間，可能影響 NVDA 股價嘅日子。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "多個事件日子都可能推動股價，方向未定"
+    }
+   ],
+   "takeaway": "NVDA 今日升 1.56%。可以將 12 月 17 日同 GTC 大會加入自己嘅日程，留意公布。",
+   "found": "2026-12-13 18:00"
+  },
   {
    "time": "2026-12-13 11:51",
    "headline": "Google 股價數據有誤？投資者要核對數字",
@@ -476,6 +650,24 @@
    "found": "2026-12-13 04:45"
   },
   {
+   "time": "2026-12-13 01:13",
+   "headline": "台海危機或令全球 GDP 損失 10 萬億美元？",
+   "source": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWDNvbmdsUTVsYzNTYnJ0NWZRRU4za3plRXdNTnoydjQyMGd3b1drNU10Z04yOVJoWVNHN3dINzdvRlQtX2Njb1ZXTzRtNVlPSm9EWFF4RVhMaVhuY3lsSmtucGVNdFZfT0M1Z2hQLW5PZE5ES0JwckN5UXdJX0pEbUpVcDJqbDZHUWE1UmtLSHdTZWxvWTU3bVRac1RIMmhsakU4d0c1dTNaVkZCdzBrbWYyZGFxV3RqaFFv?oc=5",
+   "summary": "一位節目嘉賓估計台海危機可令全球 GDP 損失約 10 萬億美元，TSMC 持有人或承受此風險。",
+   "level": "medium",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "down",
+     "why": "生產集中在台灣，地緣政治風險係長線隱憂"
+    }
+   ],
+   "takeaway": "TSM 屬長線地緣風險。今日 TSM 升 2.07%，呢段係嘉賓估計，唔係既定事件，唔使因此即時行動。",
+   "found": "2026-12-13 18:00"
+  },
+  {
    "time": "2026-12-13 00:48",
    "headline": "高盛高層稱AI股拋售係「機會」，而唔係離場理由",
    "source": "24/7 Wall St.",
@@ -676,208 +868,6 @@
    ],
    "takeaway": "大市反覆機會大，唔使因一日反彈改變長線計劃。",
    "found": "2026-12-12 22:30"
-  },
-  {
-   "time": "2026-12-12 20:55",
-   "headline": "Anthropic 將於12月21日加入納指100，CoreWeave 被剔除",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN2J4M04zejVlcXJGVDFfWFJiT28tVzdEQmpUYUY5djdkdUVtVmhuOHdLRllXbUVoa3BNT2tqd1ItUG04S0FPNXBjNThyc0RQcFJxUlJtYWwtdnpvcTdieEZwcGU3Rk53WHlOQnh5UHdOQjJnWE1VdjNwRVVZVzEtNHZzaTg?oc=5",
-   "summary": "Anthropic 將於12月21日加入納斯達克100指數，CoreWeave 會被剔除。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "QQQ",
-     "dir": "mixed",
-     "why": "指數成分股調整，QQQ 會按規則買入新股、賣出舊股"
-    },
-    {
-     "sym": "QQQM",
-     "dir": "mixed",
-     "why": "同 QQQ 跟蹤同一指數，調整方式相同"
-    }
-   ],
-   "takeaway": "留意12月21日生效；成分股調整一般對持有者影響有限，唔使即時行動。",
-   "found": "2026-12-12 22:30"
-  },
-  {
-   "time": "2026-12-12 20:13",
-   "headline": "NVDA 面對華盛頓新爭議，涉及黃仁勳",
-   "source": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRk14MkdTNndkN3k2TElZOGdMNTB1dWZHTkhRN1VoV1pUamtjZldlVGRXb25uaUdIam9MYnZQZHZJRDJzcFBXMl9GYi1vTFo5bENRNGdVYlJmRzM1S3ZRNFFXS2Y5Y3JCYWF6U1M0VW51N3RYV3VoYzJTcjhjRkd4NURlQUxSUnZ5aWVrdTFGS3NZcWI0ak1kUU9sSTNVNTJ1UUlGa2NRc0xab1JxamgxQw?oc=5",
-   "summary": "標題指華盛頓對 Nvidia 行政總裁黃仁勳出現新麻煩；細節要睇原文。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "down",
-     "why": "監管或政治爭議可能增加不確定性"
-    }
-   ],
-   "takeaway": "NVDA 近期跌勢大，留意官方行動同公司回應，唔好單憑標題決定。",
-   "found": "2026-12-12 22:30"
-  },
-  {
-   "time": "2026-12-12 19:35",
-   "headline": "聯儲局剛加息至4.00%-4.25%",
-   "source": "AOL.com",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwUGhyMjlsOWd5eklQSEhpUFF4aFRyNUQyOVcxVkVXc1dTdi1lZmk1anlSck83emMtdXBDRzBDRnNMR3B1TnZpYy12SkpHTXlha2otQjRCSEtveFFDRm1KbjZMTDd2Vlh0cXRTX0o4WkZsRG1FOHc?oc=5",
-   "summary": "聯儲局加息至4.00%-4.25%。文章另指加息令借貸成本上升。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "down",
-     "why": "加息令借貸成本上升，大型股估值承壓"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "down",
-     "why": "科技股對利率較敏感，估值壓力較大"
-    },
-    {
-     "sym": "QQQM",
-     "dir": "down",
-     "why": "同 QQQ 成分股相近，同樣受利率影響"
-    }
-   ],
-   "takeaway": "利率仍高，短線波動可能加大；唔使因單日新聞即時反應，留意之後通脹同就業數據。",
-   "found": "2026-12-12 22:30"
-  },
-  {
-   "time": "2026-12-12 19:13",
-   "headline": "Zacks 將台積電評級由買入降至持有",
-   "source": "MarketBeat",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWW1aU1NHRWRVeTBxQXkweG9wY2wwaGVMTzdiVVZTVTVhQzVicDlURjFyZHlXRFNfZ2gtRFUzTXgyNGN2ZEljQm82bzVCd0d6bHZEUnNBYWptYkFEYi1fUGhiV25HWGtVbktZT0VMWjNEVzFrLWlKUkhuSEMtaEY3a0h1S09DSW9yMEhBWC16dDQ1RzEwRnkwVjV2MTZ0WVhUb2pFX0ZUOFl0TkZkYmR1am1CT0s3SldJUGx3Rl9FOWQ0MW1tN2toM0h1WFBoWU1vR1ROd2lNN0k0QQ?oc=5",
-   "summary": "Zacks Research 將 TSM 評級由買入降至持有。同日另有 TSM 跌12%報道，但未核實，同昨日升2.1%唔一致。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "TSM",
-     "dir": "down",
-     "why": "評級下調，短期情緒可能受壓"
-    }
-   ],
-   "takeaway": "單一機構評級調整影響通常有限，留意台積電業績同指引。",
-   "found": "2026-12-12 22:30"
-  },
-  {
-   "time": "2026-12-12 17:59",
-   "headline": "分析：低息年代完結，估值或承壓",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWU1WU05jTjRuNVBGeG8zT1hCcHQ1WTFTc21Dbm1naVBsRjRCWmFKa3RNeGRPQ0dhNW55Z1I1R2p2Z1Rob3U0VHl5b2ozTmw5RHJwcmpZd0dTWlBFNzRxME5nV2Vqa0Rydi1yelUyczJKLXZ4VGEzcUtvd29tekoxb29nMk9pUnl2b0VkS21TTGhpZ0JtR3BrZEF0ZmNrTkFiN25uWldrYkZkYnZMblNobGtTUXBMT1hPN2FwUzJpNzIydWVILTl5bnF3bmZMYVRfOWNXY29CZzBZQU14TlR0UlFuQlhNLU9kd2VldVlnVGJMSWU0YlR6RkNVQQ?oc=5",
-   "summary": "投資者 Steve Eisman 指「廉價資金年代已經完結」，屬評論觀點。",
-   "level": "medium",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "down",
-     "why": "利率環境轉變或令大市估值承壓"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "down",
-     "why": "高估值科技股較易受影響"
-    },
-    {
-     "sym": "QQQM",
-     "dir": "down",
-     "why": "同 QQQ 相近"
-    }
-   ],
-   "takeaway": "屬評論觀點，長線留意利率環境，唔使即時改變持倉。",
-   "found": "2026-12-12 22:30"
-  },
-  {
-   "time": "2026-12-12 17:20",
-   "headline": "Alphabet 自由現金流為負，睇法分歧",
-   "source": "TIKR.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeW9YNlJVOHNQTGoxSFVTemVVR1owSnJmcFQ5Z0tiV0M5eWVENGhEYi10WHNmbnRzVm1LOW1keVpESWNUSUR3VG02blEyandWTUZTeDJwTUlHN2NQczdYdEJQa3BleHRwOTM2UkZ1ZVdpWkVnMVY1UWdBMzJtcHhwMndvUGpKaXItclNwYUptYnA5THhmYVBrNnhZUlZseGRpR2NxMWlaX1V4UGt0aWhrWHRVaVZmWkY5T2xlUWNObDRzdw?oc=5",
-   "summary": "分析師 Gil Luria 認為 Alphabet 即使 AI 放緩都可能受惠，但文章指公司自由現金流為負。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "GOOG",
-     "dir": "mixed",
-     "why": "現金流為負係風險，但分析認為 AI 放緩時仍可能受惠"
-    }
-   ],
-   "takeaway": "GOOG 近一周跌約6%，留意下周走勢同現金流數字，唔使單憑一篇文章行動。",
-   "found": "2026-12-12 22:30"
-  },
-  {
-   "time": "2026-12-12 17:19",
-   "headline": "聯儲局加息，美股指數面對壓力",
-   "source": "UBS",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVjVYd2NlejNQZmUwSWRDQkZsRDgzX3V2M2x3YkVqamhsTkxPb2ZaMkV6SkZKOXVZWFFxZWZsSkYzcFR1WGRJeVpITGxXeER5U3NteXN0bEMxTHAydDZ1QnJna1VFNjg5VlBoUVlSaFJvUmFWaXR0clhGNFNSZ1JYeEZRZ2RhSkJ4eEdNdHlNRXNJMXRUaXcwbVBVUm1lNUE?oc=5",
-   "summary": "UBS 快訊指聯儲局今日加息。加息一般令高估值科技股承壓，大市波幅可能加大。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "QQQ",
-     "dir": "down",
-     "why": "加息令高增長科技股估值受壓，QQQ 持有大量科技股"
-    },
-    {
-     "sym": "VOO",
-     "dir": "down",
-     "why": "大市利率上升，標普 500 短期可能受壓"
-    }
-   ],
-   "takeaway": "短期波動可能加大，你持有嘅 ETF 唔使因一日新聞驚慌，留意 bot 嘅水平提醒即可。",
-   "found": "2026-12-12 18:00"
-  },
-  {
-   "time": "2026-12-12 16:32",
-   "headline": "網站報 TSM 跌 12%，但數字對唔上，未核實",
-   "source": "El-Balad.com",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91bHczTThBTk93eFNOQ1JfcXpPMVN4dVdKa2JfV3hmcmFqOHVQSXM5dHNadDBGZUpTYS1INVRHalEtWWJycGRQdg?oc=5",
-   "summary": "一個網站報 TSM 大跌 12%，但按已知資料，TSM 上一個交易日係升。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "TSM",
-     "dir": "mixed",
-     "why": "報道數字未核實，同上一個交易日升 2.07% 對唔上"
-    }
-   ],
-   "takeaway": "唔好單信 12% 呢個數字，等可靠來源核實先再決定。",
-   "found": "2026-12-13 04:45"
-  },
-  {
-   "time": "2026-12-12 16:30",
-   "headline": "Nvidia 同 Tesla 股價領跌華爾街",
-   "source": "Ticker News",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0RxNFlTaFFNTUkxQ0dZZHA3R3BBT3B2V1o0Z3c4UmZXTmxpZGZGVzNweEpsOUhjcjhMeFpzVUNwR1VPRDRxb25CSngwcm96SEJPT2JraVZjQ0tHMzM2YnJTeGV6aGpUUXBmc2NaTTJNMU5adENRWTNnV05BRDhEeEFJQktKeEV2WlJJ?oc=5",
-   "summary": "報道指 Nvidia 同 Tesla 股價帶領美股下跌，科技股走勢偏弱。",
-   "level": "high",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "down",
-     "why": "報道直接提及 Nvidia 股價下跌"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "down",
-     "why": "NVDA 係 QQQ 嘅重要成分股，佢下跌會拖累指數"
-    },
-    {
-     "sym": "QQQM",
-     "dir": "down",
-     "why": "同 QQQ 跟蹤納指 100，成分股 NVDA 下跌會影響表現"
-    }
-   ],
-   "takeaway": "NVDA 同 QQQ、QQQM 都會受影響，留意波動，按你既止蝕規則睇清楚即可。",
-   "found": "2026-12-12 18:00"
   }
  ]
 }

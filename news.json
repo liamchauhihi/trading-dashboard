@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:00+08:00",
+ "generated": "2026-12-13T12:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -11,9 +11,173 @@
  ],
  "claude_ok": true,
  "model": "haiku",
- "claude_at": "2026-12-13T08:00+08:00",
- "summary": "聯儲局剛加息至4.00%-4.25%，仍暗示再加，高息係大市最大壓力；特朗普要求減息，同聯儲局立場相反，市況或更波動。持倉昨日升跌都未超過3%。NVDA、SNDK受行業消息影響較大，QQQ、QQQM要留意納指成分股調整。",
+ "claude_at": "2026-12-13T12:00+08:00",
+ "summary": "聯儲局剛加息至 4.00%–4.25%，官員仍暗示或再加息，美股先大跌後暫時企穩。持倉上一個交易日多數小幅上升（TSM +2.07%、NVDA +1.56%），GOOG 跌 1.32%，冇持倉超過 3%。主要風險係息率同 AI 股估值，暫時冇個股突發利淡消息。",
  "items": [
+  {
+   "time": "2026-12-13 11:51",
+   "headline": "Google 股價數據有誤？投資者要核對數字",
+   "source": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzUzSXo1RTJ1MzJFWVI1cElWMFhCbEN3STZJbDlhVGxCU1B5bGlUTUs1dXJWTzhrRHJZWGlfczhZZzBVa2FsanYtWjFWalA4Z2s5RlhDVl9DMDU5clR3alVNWk9NUnFreG5EMmxkX0dvbFNlbGhVQWVlM0l5Q2x2UjIyOGJfOXFxaGRpRDR1QVBNMHNDZFJwVlp1RVlIRm9md3dGRk9WV3YyLThodzVQcUF5cVIwV3VkLUotbTlneUlDd9IBygFBVV95cUxNNUUwZnR4NUVKbjFYWWptc1FITENEanFiT3J4R2Rqb0tlVDUzVWt3ejJWb19nQTVqY2g3VXBUU0JsZENQc3UxNlpBOEpydTlkOS1BeDJsbzUtODJBNHpwZldGTTlfaEt0dHdoVDFFMjZVbDFXM1JWUy1xdDMyeWJWU2JiZGstYnBkRE9UTE85M1NaX09TYWQtYUthak8wc0RwazgzNWMwcWFXb3pJc0FuQm9FT04zMnJ0N3VvcTNEZzJTYlVVd0gxcWZn?oc=5",
+   "summary": "文章提醒投資者核對股市數據，因為 Google 搜尋顯示嘅股價資料可能有錯誤。屬於提示，並非公司消息。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "mixed",
+     "why": "冇公司層面嘅新消息，只係數據提醒"
+    }
+   ],
+   "takeaway": "GOOG 上一個交易日跌 1.32%，名單內暫時冇相關個股新聞，主要跟隨大市。",
+   "found": "2026-12-13 12:00"
+  },
+  {
+   "time": "2026-12-13 11:12",
+   "headline": "加息後股市走軟，AI 憂慮加深",
+   "source": "Beansprout",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50dlllRFlHbDNLOHJDYm5HS0ljWl83MnZ3dmJ3QTV1TGpOZHJFOWNyU0laWC1RalQ3UFFka2UwOTJUOHlkZ3I2UkF3WnM4VHN6WGhkcHdiekxOSUtKam40YzFR?oc=5",
+   "summary": "周末市場總結：聯儲局加息後股市下跌，AI 股憂慮加深，市場擔心息率長期偏高會壓低估值。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "SPY",
+     "dir": "down",
+     "why": "大市指數受加息同 AI 憂慮拖累"
+    },
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "科技股比重高，對息率敏感"
+    }
+   ],
+   "takeaway": "大市同息率係而家最大風險，一日波動唔使即時改變長線持倉，但要留意息率走勢。",
+   "found": "2026-12-13 12:00"
+  },
+  {
+   "time": "2026-12-13 09:01",
+   "headline": "有分析員話英偉達每股盈利或只有 1.25 美元",
+   "source": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjhVb19YY3BYYkZFRDBvWVBoRVZfcHdUR3R2T1hwSC1nMG5scnNkTXJiUUQ0LW9XLVNHbExxY1dKUHB5OTl4U1lzU1ZvTWh1VDR4NC1hYVg2ZXd2VnVrcm1oZjI2Ni0xMzZWbnNmZHVERURSeHprUVpDRkZ4YVRtTXJJUkd2YzBxaWM5aTcxS3lweE9KUzFzcEZnMklNV3hIN1k3WElVOTE3Nlh3SUFNM0FPQk5mWjhSajg0?oc=5",
+   "summary": "George Noble 認為英偉達每股盈利可能只有 1.25 美元，但華爾街有唔同意見。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "盈利預測分歧大，要睇實際業績"
+    }
+   ],
+   "takeaway": "市場對英偉達盈利睇法分歧，等公司正式業績出嚟再評估會比較穩陣。",
+   "found": "2026-12-13 12:00"
+  },
+  {
+   "time": "2026-12-13 08:50",
+   "headline": "華爾街止住全球拋售，油價回落、AI 股企穩",
+   "source": "NewsNation",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRnRXNHYyZ2R3cTlaR2ppaXhyN1p1YXNfSFZZQ3FCVF9aYmlxeEo3azhxY2dxLWQ5NmVSVEd1aHBYZ3B6aEsxQ25nU3VkRkxXaTEzRnphTVdSeDZtdFJZQ0FFQlNJcmtMY0NGTjl0TGhGS1BiY2hYVkpBT21YVlBmcjJtTFpFU0x3TENEODZtXzB2THpjVEN5UDRSSEtidXpXSTJoaG9SWHVOVHVLY2l1ZjIyZDlRRmJaYXZrVNIBwgFBVV95cUxQRHFlMjJnQ25MRjhZOFFDY2RTRFJPQXk1SVJ4b044bU5FRXQycXllaDViV0x4UFVBRnVUNFQydkZqVmZibVliNlhEZGNxajZLUVFvR202cC1ZNGxaRDhRU2xrVUdtOUtBelN4Zl9SaGhNNXNqb19BVHFaX1FvVWVCbDNsQkRGLWhfOFVpNkFLaV96aWRRSkZmYU5ZX2ctM2h2OHRlNkRiSGV4RE53c1ZPMkhOSVloSlpmUTlJU2R6Y01Ddw?oc=5",
+   "summary": "油價回落同 AI 股穩定，美股拋售暫時止住，但報道形容「至少暫時」，未確定趨勢。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "SPY",
+     "dir": "mixed",
+     "why": "反彈係暫時，未必持續"
+    },
+    {
+     "sym": "QQQ",
+     "dir": "mixed",
+     "why": "科技股反彈基礎未穩"
+    }
+   ],
+   "takeaway": "反彈未必持續，持有 VOO、QQQ 嘅人留意之後幾日嘅走勢就可以。",
+   "found": "2026-12-13 12:00"
+  },
+  {
+   "time": "2026-12-13 08:50",
+   "headline": "聯儲局 Waller：或仍需要再加息",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU2hCN214bF9XVFhlLVpXY2haR0h2bENhM09TTXJZZHN5elY3a1F0dUpWQTllVnpVRkVxVnJVSzJvN1RjT05RdTZjeEVXT3h1cnM2ZkFqS2RzZW1HZTlTbG5MYVV0elpkaHN4ZmdQbUJCcFprcGJmbUVGSDRzMzYxVw?oc=5",
+   "summary": "聯儲局理事 Waller 表示，為壓低通脹，或者仍然需要再加息。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "加息預期令成長股估值承壓"
+    },
+    {
+     "sym": "SPY",
+     "dir": "down",
+     "why": "息率高拖累整體估值"
+    }
+   ],
+   "takeaway": "聯儲局暫時未有減息信號，息率高嘅時期，科技股估值要多留意。",
+   "found": "2026-12-13 12:00"
+  },
+  {
+   "time": "2026-12-13 08:43",
+   "headline": "英倫銀行、歐洲央行、日本央行本周有望加息",
+   "source": "bloomingbit",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JSjNEY1dJY1FIVC1jSUxBSV9GUG9KaElDak5JUVo5UzR4UTJLY1FrWmJtQ0FiMFpmZDNOM2VZX3VPaDFicVRFSTA5MVhrdzRkYWFKWg?oc=5",
+   "summary": "英倫銀行、歐洲央行同日本央行本周都有望加息，全球收緊貨幣步伐加快。",
+   "level": "medium",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "SPY",
+     "dir": "mixed",
+     "why": "全球加息或影響資金流向，影響未定"
+    }
+   ],
+   "takeaway": "全球一齊收緊，留意大市波動，唔好單靠一條新聞下決定。",
+   "found": "2026-12-13 12:00"
+  },
+  {
+   "time": "2026-12-13 08:02",
+   "headline": "美國債息加息後反覆波動",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
+   "summary": "聯儲局加息後，美國國債息率反覆波動，市場消化加息影響。",
+   "level": "medium",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "債息高對高估值科技股不利"
+    },
+    {
+     "sym": "VOO",
+     "dir": "mixed",
+     "why": "大市受息率影響，方向未定"
+    }
+   ],
+   "takeaway": "債息升會增加高估值股壓力，短期波幅可能加大。",
+   "found": "2026-12-13 12:00"
+  },
+  {
+   "time": "2026-12-13 07:03",
+   "headline": "Dan Ives 話黃仁勳在英偉達嘅任期或快將完結",
+   "source": "TheStreet",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa0lpTkhLekdUU3g0SGRBUmVudzZoMnppcTdNTWVfRldYTk9yckNMRWNoUHRIenJOSzkwMEhtVzdTWHF5RzBJeGRveEJ5QmNrOUw0Rkh1eTJDNDAzRTFqRHVlYnplM0JydVlUdDhSWDlCTmtzVElWd3lxUENKcENWY0lCc0FCcFFkYWRhWU9Fb21wcmhQWF9EQTBkNkVjZw?oc=5",
+   "summary": "分析員 Dan Ives 認為黃仁勳在英偉達嘅任期或快完結，屬於個人睇法，未有官方公布。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "管理層變動嘅不確定性可能令投資者擔心"
+    }
+   ],
+   "takeaway": "呢個係分析員嘅意見，未有官方消息，留意公司之後有冇正式公布。",
+   "found": "2026-12-13 12:00"
+  },
   {
    "time": "2026-12-13 07:00",
    "headline": "BofA Hartnett：離開「雲端九」，華爾街最後避風港可能變成下一個大空倉",
@@ -36,6 +200,24 @@
    ],
    "takeaway": "呢類觀點係策略師意見，唔保證方向；你可以留意波動，但唔使因為一則標題就改動持倉。",
    "found": "2026-12-13 08:00"
+  },
+  {
+   "time": "2026-12-13 06:51",
+   "headline": "英偉達四年利潤大增，利潤率仲撐得住？",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2ZYOHhCQ3lsQjNkd3JMY1JxUTZyVDc4bXFlVFF6R2M4d0xsS2hpU2lteE1mbDQxRl9ZVjFUcXNGSFNBSkw2cDNtckljaW5rT2k5N0MwMEoxVHZGZnRmLUVFbjVvUXVtRDhfN1Zyd0JKb2JGb0hRWWRQYnk0ZXlQVEU0cVB2WjhnMVNENG84V1ctUHM?oc=5",
+   "summary": "文章指英偉達利潤由約 97.5 億美元升至約 1,200 億美元，但利潤率能否維持仍有疑問。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "盈利增長係好消息，但利潤率會唔會回落未知"
+    }
+   ],
+   "takeaway": "盈利增長好強，但要留意利潤率同之後嘅業績指引。",
+   "found": "2026-12-13 12:00"
   },
   {
    "time": "2026-12-13 06:12",
@@ -82,6 +264,29 @@
    ],
    "takeaway": "息率方向仍未明朗，你唔使因一則新聞即時改變長線持倉，但要留意大市波動。",
    "found": "2026-12-13 08:00"
+  },
+  {
+   "time": "2026-12-13 05:35",
+   "headline": "英偉達同台積電，邊隻較值得買入 2027？",
+   "source": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbnhhcGEtOXpqM09MZEJBQXZfZHhPeExQV0IxLTNTek04QjRpYjFDelVzMzNRb3lELTc5bmNlaElDaHhvS1JrcGsxeGtydTlpakVoWmNqTjRleUcwUlFYNFNuVmNfQnVlamlocF96VlhBNnBpdk1FcmlUY3BqUXFVZGlucFNDLUp5ekpCb3VSdzU4a3cyOURJQnZ4RjM5ZTdBVU1jTmozWlBVczQtWHduaXUteWl1SVRrSWJ5M2lmdllOQUJXMEdLSlJHWmRfbTdTWlBNaF9rbFh1TG82R2o2QVpnNlN4ZkhOemVScnpNZExsUDJKbndrYVFBeDltaFJiRGVqdW84WjdIQWJLTi1vcVhpS3FRd1FUVExZ?oc=5",
+   "summary": "分析文章比較英偉達同台積電作為 2027 年 AI 投資選擇，並非新發生嘅事件。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "mixed",
+     "why": "屬於比較分析，冇新數據"
+    },
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "同上，屬於比較分析"
+    }
+   ],
+   "takeaway": "純分析文章，對你持倉冇即時影響，可以當作參考。",
+   "found": "2026-12-13 12:00"
   },
   {
    "time": "2026-12-13 05:35",
@@ -673,206 +878,6 @@
    ],
    "takeaway": "NVDA 同 QQQ、QQQM 都會受影響，留意波動，按你既止蝕規則睇清楚即可。",
    "found": "2026-12-12 18:00"
-  },
-  {
-   "time": "2026-12-12 15:00",
-   "headline": "Anthropic 入納指 100 前面對兩大考驗",
-   "source": "The Market Periodical",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVlBNb2dUZHBScl9RNnByWnFoR0tHT2I0eHVaZWNXTVhfSmRSRXI1UVNSUTNlZlJHRzB2WkhoYnpEVjYwOXJLSzR1Wi1sZVE1SFo3eEZHLThMdGtDSVd1ZzRJRlNpX0kzeGVIelZmZFJjd2ROeVg3cDFfdERpb2syQURyY25KTWhpV1ZOb0oxNGw2NEdNRDdUYUZrZTNOa25ZcFN3bTU4REZVTkdsQUl3?oc=5",
-   "summary": "文章指 Anthropic 有望納入納斯達克 100 指數，但入選前仍面對兩項考驗。",
-   "level": "low",
-   "scope": "sector",
-   "affects": [
-    {
-     "sym": "QQQ",
-     "dir": "mixed",
-     "why": "指數將加入新成分股，影響要等正式調整先知"
-    },
-    {
-     "sym": "QQQM",
-     "dir": "mixed",
-     "why": "同 QQQ 跟蹤納指 100，成分股調整前影響未明"
-    }
-   ],
-   "takeaway": "QQQ、QQQM 會跟指數調整，但目前只係消息，未正式生效，留意官方公布即可。",
-   "found": "2026-12-12 18:00"
-  },
-  {
-   "time": "2026-12-12 14:55",
-   "headline": "加息遇上能源供應衝擊，借錢成本或再升",
-   "source": "Energy News Beat",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxObG1iNUVzZG5ZM1ROQjg5T0lYbXd5ZW1xZHlNVy1xZHpUNlBaZmRESXVwVTVVb1pud3ljeEtDeGF4V3dTa1dKRVFrbGd0ejhSdHhtODJEYVdmSzVZM2l4Q0JOcHk2VGsybmF4ZVFuSjBna0FWTW5BcjBZVnM3dzRCWUNjOWVaTFpkeFkwc3d3Y1JYSVJSeEtySVBWc1Z0SVQxWlpZdWJkNVRWajFaSkZDa2pHSGc3MkZqWFZQSzZaanAtbzZGV3dvc1NVX0ROaGFlVzBZVnRxbGw2TEdiX3ZHdUpOYXh3alZiaHotNkxCVS04SHdVVDNlZndRVWk0Z0VGczd2azZ3MWU3bzZ3a0dBUmJRazY?oc=5",
-   "summary": "文章引用國際能源署（IEA）話，今次係世界面對過最大嘅能源供應衝擊之一；能源企業借錢成本或會上升。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "mixed",
-     "why": "油價高會推高通脹，令利率難以回落，但對大市影響仍未清楚"
-    }
-   ],
-   "takeaway": "油價同利率同時上升，大市會較反覆，你唔使因單條新聞即時行動。",
-   "found": "2026-12-12 18:00"
-  },
-  {
-   "time": "2026-12-12 14:52",
-   "headline": "布蘭特油價一周跌 7.5%，報 84.77 美元",
-   "source": "FinanceFeeds",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdnRZS3Z4SkxyY2FFdHJNUTJVNmtSSjRiU1V0djdzOE5tSTJ5cWFqVnM4QWJ5MllCZGZ5NnFBQXdrOEgtSU1QMkJneHUzb1dwRTEwaU0zTG5FeGRveDgycDduU1pXUkIwWWZlSE5HN1ZuWXBla1NrU2JwZElRMGttbUJjRUw0SUlhTGFXM2piWV9CY2xtdTZYX2wyS1FPMzEwZXQxOURvUTNYbm15N1czaFdXSk01Y2ViMXoxeHA2MVZfTDJ4US05QU1R?oc=5",
-   "summary": "布蘭特原油上周跌約 7.5%，報 84.77 美元。油價回落有助緩和通脹壓力，間接影響聯儲局加息預期。",
-   "level": "medium",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "up",
-     "why": "油價回落減輕通脹壓力，對大市有利"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "up",
-     "why": "利率壓力減輕，對增長股較有利"
-    }
-   ],
-   "takeaway": "油價同利率預期有關，留意之後嘅通脹數據同聯儲局言論。",
-   "found": "2026-12-13 01:00"
-  },
-  {
-   "time": "2026-12-12 14:50",
-   "headline": "GOOG 一周跌約 6%，留意下周走勢",
-   "source": "FinanceFeeds",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWjVBcllNbkxNc0ZGdDliak9ROUlTQ1NGTVZaYlhQUDB6LU9TMlNZVE5TdVNVN1hoUnB2QkpwZWRHMzR6Q1NZS3FPVEY2bWZFcC1XNE9EMU9VY3lPdi03WHhFNE0zYll0ZFM4WUtIYzBxdW5icEFKVFNUV25xd2Y0SjY1V2gyWkVyTC1nU1VvN3YwVzRaY3p4TEZRVTBjWGUzZ212TENneGNzNTB0bXFRMm4xWUFOUQ?oc=5",
-   "summary": "文章指 Alphabet（GOOG）一周跌約 6%，報約 264.80 美元，並列出下周展望。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "GOOG",
-     "dir": "down",
-     "why": "近一周股價下跌，短期受壓"
-    }
-   ],
-   "takeaway": "GOOG 持有者可留意股價會否守住近期支持位，bot 會按既定水平提醒你。",
-   "found": "2026-12-12 18:00"
-  },
-  {
-   "time": "2026-12-12 14:20",
-   "headline": "Nvidia 股價仍較高位跌 42%",
-   "source": "The Globe and Mail",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbnF6XzJrcFRHQm83N3hJREhPNFZEbGxDaEgxN1pHNWJha0NkVEZfR0h2RkpuWDIwWHVqc3BRenYza2NOY3liVG5zei1uLU1BUmJNRThvVkJUVEU3SklNTXRTRzluMThQNlkwaTN5dlZzTTI1Vkk4elR2eXJ3SFNXT3FWb2tHZjQwN25tQ3JEZzVLSmpsNzNSa1VuTmczVVQ1VDJvVmxHdzlVY1dqSHRia3lMaTNVbllxMTVtLWFwWW1nM2JnZW1ZRXpJelhFMDVVXzFjc3JfR29wU0lUa19yRG9qWEpzekxScHdRME9OQkZEOGVFTGJzMkwxRUJOVHVFYkdEUzFwX1JpQlc0WTZudXotWmRHdnRsMDF5d051SVJNUQ?oc=5",
-   "summary": "文章指 Nvidia 股價由高位仍跌約 42%，市場對 AI 晶片股信心受壓。",
-   "level": "high",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "down",
-     "why": "股價由高位已跌近四成，跌幅大"
-    }
-   ],
-   "takeaway": "NVDA 持有者要留意波幅大。對照你自己嘅 −8% 止蝕線同 200 日線，睇清楚你嘅計劃。",
-   "found": "2026-12-12 18:00"
-  },
-  {
-   "time": "2026-12-12 14:01",
-   "headline": "Dan Ives 選 GOOGL 作 2027 年 AI 贏家",
-   "source": "Stocktwits",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONlNpUk5WeXA3MzBfbjZTSm45dFpvYmViOEtHS0daMGh0aWU1X2Y3b3hBRGR0QmVLNGVxWmxyZVJQd19TR0ZzYVYyZURPUy1zbVZIMWFleXF0cW9IUkVfcEVMTmJYWVJFWW1NMnQ5Vk9YcjFNYkNNaXZtR1pmOWxoREVUelN5dnFNUEFDa0FhdTRGY3JWeXhMWjhNOGItQmxtMWVmc0lhRUtTRzNNVEtpUFdVVDVaSjlYdTZacFk5clQtUGFzTGRsVUY2SUJCdw?oc=5",
-   "summary": "分析師 Dan Ives 將 GOOGL 列入 2027 年 AI 贏家名單，屬看好觀點。",
-   "level": "low",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "GOOG",
-     "dir": "up",
-     "why": "分析師正面評論，屬觀點而非業績數據"
-    }
-   ],
-   "takeaway": "分析師觀點只供參考，唔係買賣指示。",
-   "found": "2026-12-12 22:30"
-  },
-  {
-   "time": "2026-12-12 12:50",
-   "headline": "標準普爾500指數快照：CPI回落令本周累積下跌",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlNiTWVqc1lZUFBVWVNmc2JYeU9PdEpIZFIxNU1uV3VlLV9taDBRZi1kSS15dkRrOHRUeTh1ZUtyT1ROS0FyR3ZFNDc5UTNjVkVGdWpPM1hfcmFBeFpONi1iTE1ycXJRTUQwTnNxUmt5QW1uTGtXTFVMN3E0WmgtcVBRQXp1MFJCcTRnTE9YNWc1UEJsTnc?oc=5",
-   "summary": "標題指本周標普500因CPI相關因素錄得周跌，屬於上周已經發生嘅走勢。",
-   "level": "low",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "down",
-     "why": "上周大市偏弱，VOO 跟住標普500走勢"
-    }
-   ],
-   "takeaway": "呢個屬於上周回顧，唔係新變化；長線持有 VOO 嘅你可以留意通脹同利率走勢。",
-   "found": "2026-12-13 08:00"
-  },
-  {
-   "time": "2026-12-12 11:03",
-   "headline": "Citi 指 AVGO 係 2027 年首選晶片股",
-   "source": "Stocktwits",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPLXBVbkxtODkyRzlZcElBMEhxXzZILUsyTmUtdHFhYVJpVWF3ejRWVkZndmw4aEJ4LWk1VGV6VWZrWS1qN0J4cnZ4VVVSUFItUFQ1ZHdIekVzSzZYV291UUduOGNrMlRmTFdjWUJUOG9raWFhSFV1ZHlOZmRMREpEckF2UGVyWnJ3MUNxR294TlhrWGYyYWRJWXBHcFZFQ0NnaDltLUJac21yaTNGdi1CVEtjNy1rUTFFWFg4cGZDcnM4SFhFbFFDRE9vM0F1R0VpeW9xSXpTOTRZZUYwYWF6WjgwbW1uLS1YR3NmZE9hX2R3YnNRbUhPZzhiSHNBRXplMjk5dg?oc=5",
-   "summary": "Citi 引述 Broadcom（AVGO）第四季業績，指 Google TPU 業務增長，認為 AI 前景仍然正面。",
-   "level": "medium",
-   "scope": "sector",
-   "affects": [
-    {
-     "sym": "GOOG",
-     "dir": "up",
-     "why": "Google TPU 增長，對 Google 自家 AI 晶片業務有利"
-    }
-   ],
-   "takeaway": "GOOG 持有者可留意 TPU 相關消息，呢條係分析師觀點，唔係確定結果。",
-   "found": "2026-12-12 18:00"
-  },
-  {
-   "time": "2026-12-12 10:30",
-   "headline": "Waller：收到特朗普要求減息電郵，即刪除",
-   "source": "Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmpNVkktRkNBSEMyakt0cWpvYWZ4aDNiS3BUYlRBVTdWWXp5cFJrVktOV2JsUlZtU0diWWRDMmxad2pYRzU0QVBRUEd6ZmNMS1UzazdFUzFSQnhJajhvZWk1bThjdzRCUTFmakNfcFdzX0lzc3RRRkU0dERNY3lTM0hRUlpLelhXcHZKcGtJbTl5X0FKLVR6OVJwdw?oc=5",
-   "summary": "聯儲局官員 Waller 表示睇完特朗普要求減息嘅電郵就刪除；另有報道指官員重申控制通脹係首要任務（NAI500）。",
-   "level": "medium",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "mixed",
-     "why": "減息與控通脹嘅拉扯令利率預期多變"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "mixed",
-     "why": "科技股對利率預期敏感，方向未明"
-    }
-   ],
-   "takeaway": "利率預期可能反覆，留意大市波動，唔使因單一發言改計劃。",
-   "found": "2026-12-12 12:00"
-  },
-  {
-   "time": "2026-12-12 09:16",
-   "headline": "美股收高：科技股拋售暫停，油價回落",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-   "summary": "納指同標普 500 收高，科技股賣壓暫停，油價下跌令市場情緒回穩。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "up",
-     "why": "大市收高，大型股跟隨反彈"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "up",
-     "why": "科技股帶動升勢"
-    }
-   ],
-   "takeaway": "收高一日唔等於趨勢已扭轉，市況仍然波動；ETF 持有者唔使因單日變化改計劃。",
-   "found": "2026-12-12 12:00"
   }
  ]
 }

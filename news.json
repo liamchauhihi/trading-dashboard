@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T08:00+08:00",
+ "generated": "2026-12-17T12:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -11,9 +11,147 @@
  ],
  "claude_ok": true,
  "model": "haiku",
- "claude_at": "2026-12-17T08:00+08:00",
- "summary": "聯儲局偏鷹派，市場擔心再加息，摩根大通亦下調 2027 年標普目標，大市波動會加大。TSM、SNDK、NVDA 昨日大升都有具體新聞推動，但 NVDA 股價仍遠低於高位。QQQ、QQQM 受大型科技股影響較大，VOO 比較分散。",
+ "claude_at": "2026-12-17T12:00+08:00",
+ "summary": "加息押注（熱 PPI）同 AI 晶片股反彈互相拉扯，道指一度抹去 2026 年全部升幅。TSM、SNDK 有個股消息支持；NVDA 受機構減持同大客戶自研晶片話題影響，波動大。",
  "items": [
+  {
+   "time": "2026-12-17 11:38",
+   "headline": "道指抹去 2026 年全部升幅，加息押注升",
+   "source": "Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDFNQnBRY2tSSXhVTi02bUVBNWhhQUg1ODVSVDNKZzBHUkV2Y29BcWtMeGw4TWxzcU10bHJ2OHU1dWVkNEVXMlZ4OV9ZcEF3OEdHQ0M0Vk5HdUpkVGoxLWh4MVhIRnktTmtFdGJTZ3Rwc2JmUDlpTDJBa0R6cTA3NlY5ZmlXbEJzT254dGxoV2U?oc=5",
+   "summary": "報道指核心 PPI 偏熱，市場加碼押注聯儲局加息，道指跌 1.62%。時間線同其他標題不一致，以官方收市數為準。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "VOO",
+     "dir": "down",
+     "why": "大市下跌會直接影響大市指數 ETF"
+    },
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "加息預期會壓低高估值科技股"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "同 QQQ 成份股相近，同樣受壓"
+    }
+   ],
+   "takeaway": "息口預期升會壓低高估值股。一日數字唔代表趨勢，留意下次議息同通脹數據。",
+   "found": "2026-12-17 12:00"
+  },
+  {
+   "time": "2026-12-17 10:37",
+   "headline": "ARK 繼續沽英偉達，同時減持 Meta、Palantir",
+   "source": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa0dEaG1nX0FLOXpEbXpxd1FaT3M2ZENicWNMeHE1RkZwU200UDJIQnM5TzlmSWtpdHFRR3hfbFQ1X1pDM2EzN1p2NWdOcGNWVmxZRWFNQ1RaQ3htLW0wbnkxRWxDeXJXVjJRNEsxeUhxdWt2UWJ6c1ZMLVl6N1ZtTzZiS2JpZFgydDJCWTJjcF9RWUhRS1htUVBpUU5fZXhqczRPSWc4WkFycVlGTU9oaU9kdVpKd25SM2VVUi15UUs2VS1iQ3kxM1JiQUVxVTREYi1PekFlQ2U?oc=5",
+   "summary": "ARK 基金繼續減持英偉達，同時減持 Meta、Palantir、亞馬遜。另有評論人 Cramer 話「走出 NVDA」，市場睇法分歧。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "機構基金持續減持，情緒偏淡"
+    }
+   ],
+   "takeaway": "專家同基金意見分歧，唔好單靠名人言論決定。留意 NVDA 能否守住長期支持位。",
+   "found": "2026-12-17 12:00"
+  },
+  {
+   "time": "2026-12-17 10:13",
+   "headline": "AI 晶片股領漲，美股數週來最大反彈之一",
+   "source": "Ticker News",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQkRfZjdMYjJiYnVKNDlaRXBlQVR2RE1KS1NaVmswNmhvOFFnelJRa3VKX3plSHpBel9uR0lnbS0zazJkRDZadURGaUFGR0xoSXlBYWh5cWhZbTBJMXpmVzI2by1YYlp2MTlVS2ZuLVM3OF9jUTFDbFhvYm5rcU9EVlNB?oc=5",
+   "summary": "標題指 AI 晶片股帶動科技股反彈，大市同納指齊升，係數週來最大的一次反彈。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "up",
+     "why": "科技股反彈帶動納指 ETF"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "up",
+     "why": "同 QQQ 成份股相近，同樣受惠"
+    },
+    {
+     "sym": "VOO",
+     "dir": "up",
+     "why": "大市升，科技股佔比高"
+    },
+    {
+     "sym": "NVDA",
+     "dir": "up",
+     "why": "AI 晶片股領漲，直接受惠"
+    },
+    {
+     "sym": "TSM",
+     "dir": "up",
+     "why": "晶片股同步上升"
+    }
+   ],
+   "takeaway": "反彈令持倉全部回升，但一日升唔等於趨勢逆轉，波動仍然大。",
+   "found": "2026-12-17 12:00"
+  },
+  {
+   "time": "2026-12-17 09:49",
+   "headline": "SpaceX 據報同博通開發 AI 晶片",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSTR2R0lwb0tKU1kybXMwMTgzcnFhOEl2a3hqZV9yNXZaRXNwN2JCLXNfNlVRVmhUZG52d2tmTnBzZnNxUUs5bUd4SDlzeU5ESm5mb1dfZDUycHFnN3MyLXV0U2FMZk9fWFpncGE5aUlsankzQUZmOV9BclJzb1ZXTDVCQk8tZExPRER6czNKeXVCZ1k?oc=5",
+   "summary": "報道指 SpaceX 同博通開發自家 AI 晶片。馬斯克之前曾全力買入英偉達，今次反映大客戶有自研晶片計劃。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "大客戶自研晶片，可能分薄英偉達未來市場"
+    }
+   ],
+   "takeaway": "大客戶自研晶片係長線風險之一。留意之後會唔會有更多公司跟隨。",
+   "found": "2026-12-17 12:00"
+  },
+  {
+   "time": "2026-12-17 09:09",
+   "headline": "Google Cloud 收入 307 億美元，升 103%（標題引述）",
+   "source": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUl91VXRJWTkwNG94WlZTUEtQUV9fQXVBeEJCWmZrVE4wMGlWNkx3dXpSeGxpLWNSNXVyell0OElLenVEUHU4dDliSnZ3ekVMejREN2NMeU0wOEZqeTlOcG5fbnFqM0FBbHRkTGtIRWRTT3FrWG5icVdFanY0OFl3Uko3T24zTi1MNnI1dQ?oc=5",
+   "summary": "標題指 Google Cloud 收入 307 億美元，按年升 103%，並同 Meta 比較。來源係博客，數字未經官方核實。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "up",
+     "why": "雲端增長快，支持 AI 故事"
+    }
+   ],
+   "takeaway": "雲端係 GOOG 重要增長動力，但數字要以公司正式財報為準。",
+   "found": "2026-12-17 12:00"
+  },
+  {
+   "time": "2026-12-17 08:45",
+   "headline": "台積電 11 月收入按年升 64%（標題引述）",
+   "source": "Pluang",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hTjRhQU5maGdQVUx5SnY0ZEJUT1lfc05acE9xY240LWNmcngwSjFWOXFLdUlGbHNMU1U1U2J3d0hCc3d6eVBBU2tDRWJiSGFDdGpWZTdQVjJiSFdEMTJ3NDZ2TW1rUW1QUDdrQjBaTXdtMnBIazlqdXVn?oc=5",
+   "summary": "標題引述台積電 11 月收入按年升 64%，支持 TSM 股價。數字未經核實，以台積電正式公布為準。",
+   "level": "high",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "up",
+     "why": "月度收入強勁，反映 AI 晶片需求強"
+    }
+   ],
+   "takeaway": "TSM 上一個交易日升 5%，今日有基本面消息支持。留意德州廠稅務投票等後續消息。",
+   "found": "2026-12-17 12:00"
+  },
   {
    "time": "2026-12-17 07:50",
    "headline": "英偉達股價由高位跌近一半，AI 雲端融資引憂慮",
@@ -151,6 +289,24 @@
    ],
    "takeaway": "加息預期會令大市承壓、波幅加大，但唔使因一句講話就改動長線計劃。",
    "found": "2026-12-17 08:00"
+  },
+  {
+   "time": "2026-12-17 05:13",
+   "headline": "SNDK 升 12%：蘋果 85 億美元存儲交易",
+   "source": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOQnByOGt2TDlUUlkwY3hGNEZGc0VuZUtKWlVIZTNiTEpGTmMza1JhRkI4TW40cWVvT1duV1RBME5yRnNuNzc3b3NCYjNWOWlONEJ0eG5hYjl1ZG5tUkxlMjZFRGpDclJQMDg5REdlM1dMOEJvVEh3cFF4MHVIYVhsdFdLdTR0bFFMXzBVeWdkeUxuQmdiMTNpVWJSdmtRMU5YWnZfdkIyN2o3SGlZWWFBUmJSeTk5Smdabld3SXNqNkpmV3JOM21tWTRqRzB2QndYUVlGLVRObHhkWER6RjVvNEVnWnhzLXVzN2prVlRTUXNVOVRSNWNoNGVJNTFITTJ0c1pZemVkOU9rREVJYXRHVkhWU3RYNl9BOWRDRnlOTGRmTXhpdE11UE9fVDBzU1J2VDVLUTBXVm9QckM5SlJv?oc=5",
+   "summary": "SNDK 同美光受蘋果 85 億美元存儲交易帶動齊升。不過 SNDK 股價仍比一個月前低 17%。",
+   "level": "high",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "SNDK",
+     "dir": "up",
+     "why": "直接受惠蘋果存儲交易，股價大升 12%"
+    }
+   ],
+   "takeaway": "一日大升反映情緒，波幅本身好大。持有 SNDK 要留意升勢會否回落。",
+   "found": "2026-12-17 12:00"
   },
   {
    "time": "2026-12-17 04:56",
@@ -330,6 +486,34 @@
    ],
    "takeaway": "現時只係報道，未經正式公布，唔好當作已確認嘅消息。",
    "found": "2026-12-17 04:45"
+  },
+  {
+   "time": "2026-12-17 03:20",
+   "headline": "56% 基金經理預期大型科技股會削減 AI 開支",
+   "source": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnVwUnVkcldpaTBnQ1BuZ2kwSXc4d21zeTU0ZVFKQjFsY3RyNVZFb2h6aE9CcHJTeUxuSUNpbDhKREdvMGxoWkpJX2o3WExHb3JENkZST3h3NF93MjJLZjh0a0FKZjJjZDVpQVo3WEhCazZvZlVEYzZsQzE0UFFsSU9lUV9adDJkYUEzWW5yLWhGSnVtQ0xzMkdueER5cFhTa0c4SA?oc=5",
+   "summary": "一項調查（標題引述）顯示 56% 基金經理預期大型科技股會削減 AI 開支，對 AI 股構成疑慮。",
+   "level": "medium",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "大型科技股佔比高，AI 開支放緩會影響估值"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "同 QQQ 成份股相近"
+    },
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "AI 開支若減少，直接影響晶片需求預期"
+    }
+   ],
+   "takeaway": "QQQ、QQQM 同 AI 大股相關，情緒轉變會影響估值。唔使即時反應，留意大科技公司下年 AI 開支指引。",
+   "found": "2026-12-17 12:00"
   },
   {
    "time": "2026-12-17 03:19",
@@ -642,24 +826,6 @@
    "found": "2026-12-17 01:00"
   },
   {
-   "time": "2026-12-16 23:25",
-   "headline": "Google Cloud 錄得 307 億美元，升 103%",
-   "source": "shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUl91VXRJWTkwNG94WlZTUEtQUV9fQXVBeEJCWmZrVE4wMGlWNkx3dXpSeGxpLWNSNXVyell0OElLenVEUHU4dDliSnZ3ekVMejREN2NMeU0wOEZqeTlOcG5fbnFqM0FBbHRkTGtIRWRTT3FrWG5icVdFanY0OFl3Uko3T24zTi1MNnI1dQ?oc=5",
-   "summary": "報道比較 Alphabet 同 Meta 的 AI 業務，指 Google Cloud 錄得 307 億美元、升 103%（期數以原文為準）。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "GOOG",
-     "dir": "up",
-     "why": "雲端業務增長強勁，對 GOOG 係正面消息"
-    }
-   ],
-   "takeaway": "雲端增長係 GOOG 嘅正面重點；但股價近日連跌六日，留意大市同 AI 情緒的影響。",
-   "found": "2026-12-17 01:00"
-  },
-  {
    "time": "2026-12-16 23:02",
    "headline": "中美同意加強半導體合作，晶片股反彈",
    "source": "Seeking Alpha",
@@ -726,152 +892,6 @@
     }
    ],
    "takeaway": "你持有嘅 ETF 今晚會跟住科技股郁，波動大，唔使單靠標題判斷。",
-   "found": "2026-12-16 22:30"
-  },
-  {
-   "time": "2026-12-16 22:12",
-   "headline": "評論：2027 年減息或被低估",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1RjaHk4OEEyZjFVYzhYcUl1enU5NGs3UmVsV1JTcHlwcEVGMXhSc3RvT3prUlcxYTRqRFJFZjJDLWtXbGt0aUpfWlRCSENGa2tzTUkwOEotalFfV1RoS2xoUGJJOWtETjJ5b3VyR1BpLXhyNVBxWlhoZVBKdUhXbUY5N2x0WDc2UFhPaGh4TnU1a0JsX2p1VXRpZTBtQUpkR0duRm9ZN2ZNU1FuVmhNUG5aQnU1al9ibUN5a0cxdDRmSWNW?oc=5",
-   "summary": "Reuters 評論認為，市場對 2027 年減息嘅預期可能太低，同加息憂慮睇法相反。",
-   "level": "medium",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "QQQ",
-     "dir": "mixed",
-     "why": "加息同減息預期分歧大，科技股定價唔穩"
-    },
-    {
-     "sym": "VOO",
-     "dir": "mixed",
-     "why": "利率方向未定，大市估值仍有波動"
-    }
-   ],
-   "takeaway": "市場對利率走勢睇法唔一致，短期波動可能較大，慢慢睇就好。",
-   "found": "2026-12-16 22:30"
-  },
-  {
-   "time": "2026-12-16 22:07",
-   "headline": "英偉達預測市盈率跌至約 8.3 倍",
-   "source": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzN5cG01WmhXZVlINzJvR1ZUck14Uy1pN2ZHcGZDeU80d0J4UV9IbW51WjJZd3ZFZklWTWtSM1RVWktzLXNKVUU4bzA4X1Q5OFVOelBoeXFxc2JUaDNvMEtpalN5eFlDRUM0bkw0dUM3a0tYeTJQczlTbmhoeHV1RHJ6eTZPSnpNNXhMQ2JvTzRJNDRvcnFrQXZqNF9udkdsT1JmMg?oc=5",
-   "summary": "文章指英偉達今年股價跌約三成，以遠期盈利計算市盈率約 8.3 倍。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "mixed",
-     "why": "估值變相宜，但市場仍擔心 AI 投資同加息"
-    }
-   ],
-   "takeaway": "估值低唔代表即刻反彈，要睇盈利同市況變化。",
-   "found": "2026-12-16 22:30"
-  },
-  {
-   "time": "2026-12-16 22:00",
-   "headline": "CNBC：聯儲局或要加息超出點陣圖預測",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN0lQNjg2RUozMkRxRmxVTm13TUwtamtFTTVnQTBoODB6cENLMmxQb2M5VGEwaFVjZElZTTdBZW1QZkljUnJvWUs5X25ySC0xTDd2TGZYQ2MxYzhmZEsxZTNNNFI3Ty1HZVc2dEJOaXlyaE16dXdXTG5VZlk1QW91N0hrVE5jVWZybjJwa3VDLTMyVF9nVjMyQzZqZ0c0TURaNVdqZEU5SnkyT2U5RC11d3RlOXFmWWRxdHhEUzFxUnI4LXVoakE?oc=5",
-   "summary": "Aperture Investors 的 Kraus 認為通脹頑固，聯儲局可能要加息多過官方點陣圖所示。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "QQQ",
-     "dir": "down",
-     "why": "加息會壓低高增長科技股估值"
-    },
-    {
-     "sym": "QQQM",
-     "dir": "down",
-     "why": "科技股比重高，受加息預期影響大"
-    },
-    {
-     "sym": "VOO",
-     "dir": "down",
-     "why": "加息預期令大市估值承壓"
-    }
-   ],
-   "takeaway": "加息預期係科技股急跌嘅主因之一，留意之後通脹數據同聯儲局言論。",
-   "found": "2026-12-16 22:30"
-  },
-  {
-   "time": "2026-12-16 21:18",
-   "headline": "英偉達夾在特朗普晶片提議與自家停運之間",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVBUam1KUWZwX0thTmJyWUJic3h5ZFQ1Mmk5d2pkUDNiQlNmckM4UDd6OVVZSlU2NmZ3cnJvS2YzcjNjUldtLUYxejdMTWZDek9aSDVFQi16NF9HalZsX29QWHh2UnVZRzYtLUhTNXhIVWRvVF9ZSWJnLXBCMGxUYm9vVDZ6NlIwcWIwX2lFb3hVSGlwbFk0UlI2SDU1bF9H?oc=5",
-   "summary": "特朗普對中國晶片出口似乎開放，但英偉達暫停向中國出貨，兩方面消息交錯。",
-   "level": "high",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "mixed",
-     "why": "今日跌約 3.6%，主因早前報道中國停供；特朗普態度係正面"
-    }
-   ],
-   "takeaway": "中國晶片政策反覆，留意正式公布，唔好單睇標題就急住決定。",
-   "found": "2026-12-16 22:30"
-  },
-  {
-   "time": "2026-12-16 20:43",
-   "headline": "美光 AI 記憶體價格 2027 年或翻倍",
-   "source": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnJPWFF2dDlWeGdKZkdLbUhEX213MnlIakRnWjRiVENQdkFmOUJxYVlJUE01eHVVZ002MDNPX0FqV09GQVJGaENuc29vME05VUtaOWlRem5RbGhsWFVUbS1WeFdCaGpab3J2MXk2X2Y0OU1kTV85aHdUaE5YWDFvSkEwTnNfRUpINkkwOUJERnV2QUd1RXZwSnVhaG9pNDhjMi1NZEtfRzROUHBoSWNBZ2ZWX1M?oc=5",
-   "summary": "文章稱 AI 記憶體價格 2027 年或大幅上升，但股價未必同步。",
-   "level": "high",
-   "scope": "sector",
-   "affects": [
-    {
-     "sym": "SNDK",
-     "dir": "up",
-     "why": "行業價格向上係利好；今日跌約 4.6%，主因 AI 融資同加息憂慮（早前報道）"
-    },
-    {
-     "sym": "MU",
-     "dir": "up",
-     "why": "同屬記憶體行業，受惠於同一趨勢"
-    }
-   ],
-   "takeaway": "行業前景向好，但業績前後波動大，留意美光周四公布業績。",
-   "found": "2026-12-16 22:30"
-  },
-  {
-   "time": "2026-12-16 20:21",
-   "headline": "一位分析員給閃迪 170 美元目標價",
-   "source": "Quiver Quantitative",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHBBQjB6c1lPUEIxVlFRMnhhVVFZZWhiRS1SYm5VV20zcW4yVnJPMFNHRzNrZTN4UmJFUUFzSV85cmxqVEZFZUZVY1NxdEVFaHRzZF9qM08yajF3SW0xZjVmVWtKZEJxQjdOaUt2NnZpcGY3UGFHYlhCRjRVRU5QUUlUX0tXbFFHQXNBN1lWVFFoUzU3?oc=5",
-   "summary": "一位分析員給閃迪 170 美元目標價，睇法偏正面。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "SNDK",
-     "dir": "up",
-     "why": "目標價係單一分析員睇法，唔代表市場共識"
-    }
-   ],
-   "takeaway": "睇好聲音有，但估值仍有爭議（見早前 Trefis 報道），唔好只跟一個目標價。",
-   "found": "2026-12-16 22:30"
-  },
-  {
-   "time": "2026-12-16 20:19",
-   "headline": "四州起訴 AI 公司，要求停止訓練",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHhqaVNVeUFyNzBIVmo0YVB4NzlxZ000VFJRQkZQNFdNTlFyMHNKQzh6RVZZdVR1UWUxUEFhR0tKMjBHRkdfQ1NpYV9tZnZEaGRCeDJTeThVeEdpMUJ6Zm9rM0FPbHM4eHZpcy1Fc0puNS1DWVBibEZNTURjT1NJVTUwOWNZdzBBNHdtUkZDWmNLTGdld1JKcWhCeEVkbXloSExTdURESWhubWJCT1BOeFZYQW1hVVV2NlE?oc=5",
-   "summary": "美國四個州起訴 OpenAI、Anthropic、谷歌等公司，要求暫停 AI 訓練。",
-   "level": "high",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "GOOG",
-     "dir": "down",
-     "why": "新增法律風險，今日跌約 1.6%，股價已連跌六日"
-    }
-   ],
-   "takeaway": "法律風險係新變數，留意法庭同後續發展；報道來自引述，詳情未核實。",
    "found": "2026-12-16 22:30"
   }
  ]

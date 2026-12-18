@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:30+08:00",
+ "generated": "2026-12-19T01:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,8 +9,8 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": true,
- "model": "haiku",
+ "claude_ok": false,
+ "model": null,
  "claude_at": "2026-12-18T22:30+08:00",
  "summary": "今晚最受關注係聯儲局官員（Williams、Hassett）講緊利率可能仍要升，加上今日係四巫日，大市波動可能加大。NVDA 同 AI 晶片股近日大升，但 Micron 業績引發記憶體見頂憂慮，SNDK 盤前跌超 6%。持倉主要受科技股同利率影響。GOOG 昨日升 5%，名單入面未見明確原因。",
  "items": [

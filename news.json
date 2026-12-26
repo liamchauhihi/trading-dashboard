@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:00+08:00",
+ "generated": "2026-12-26T18:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,9 +9,237 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": false,
- "model": null,
- "claude_at": "2026-12-18T22:30+08:00",
- "summary": "今晚最受關注係聯儲局官員（Williams、Hassett）講緊利率可能仍要升，加上今日係四巫日，大市波動可能加大。NVDA 同 AI 晶片股近日大升，但 Micron 業績引發記憶體見頂憂慮，SNDK 盤前跌超 6%。持倉主要受科技股同利率影響。GOOG 昨日升 5%，名單入面未見明確原因。",
- "items": []
+ "claude_ok": true,
+ "model": "haiku",
+ "claude_at": "2026-12-26T18:00+08:00",
+ "summary": "市場最重要係聯儲局可能於 2027 年再加息，加上 AI 股泡沫警告同美伊最新衝突，大市偏波動。持倉方面，昨日冇一隻升跌超過 3%；NVDA、TSM 受 AI 晶片需求影響，QQQ、QQQM 同 GOOG 就留意 Mag 7 集中風險。SNDK 暫時冇相關新聞。",
+ "items": [
+  {
+   "time": "2026-12-26 17:44",
+   "headline": "前 SEC 主席警告 AI 泡沫或於 12 至 24 個月內爆破",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNT3JmNzI2MHhZRkdpUGZuNWlTMlhjTVJRek9VUlNhUGQxSGoxd3VramR1NEhGRXBUcUF3OGJNZlo5dnJBcjNUY2pQT1h2SGN3YkQwckh5c0dySG9aZlV6cC1yYV8tWUZRX1oyRHV6XzhycVVjYnExTWpWa2V6SEs4elppRnVjOXoyMHRWRTgwY1N3MjNmYXJtSXoxVUc1UjZBZE5keXFaUmxrWENKUFBLX21DUDRvQWN0MmNBWU82RmFGM3VHc2Vtd0J6UWVicHczemZMTHhSSERZQnVVQXBsbzBPU1J2aFlma0tmY0UxRS1sRzFDY1hfVkFZUEtQNDBPck5YM3A4VVY?oc=5",
+   "summary": "前美國證監會主席 Gensler 警告 AI 泡沫可能爆破，並指股市通常會在泡沫爆破前見頂。屬於個人觀點。",
+   "level": "medium",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "科技股比重高，泡沫論最直接影響"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "同 QQQ 成分相近"
+    },
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "AI 股估值如果回落，佢受影響最大"
+    },
+    {
+     "sym": "TSM",
+     "dir": "down",
+     "why": "AI 晶片需求係泡沫論嘅核心"
+    }
+   ],
+   "takeaway": "呢類警告係意見，唔係事實；留意 AI 股估值，但唔好因一句話就決定買賣。",
+   "found": "2026-12-26 18:00"
+  },
+  {
+   "time": "2026-12-26 17:35",
+   "headline": "市場擔心聯儲局 2027 年或再加息",
+   "source": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3VGXzNrN0NhUUQ5UVdtakk2RFlKdVJzd0RQM0kzWXNXMzZIYVQySTBVdG0xUTdJamFKMzk0ZUlxSHl2WWVucnVwSjRVRG10bVlFcHc5dDdzUm9SM1d2VVc0YnBCdnBndUtsUG80LVNxM25LbWJ5cU16U01Dal9ZMkwyU3NnWWxhQ0xWdXJ3d0xFaEQtQWRLelFVZjVQWTNQYWdtNThfMFFMV0VMS0w4NEViQTRHV1RpMnZYQ3ln?oc=5",
+   "summary": "報道指通脹持續，聯儲局可能在 2027 年繼續加息。加息預期會令高估值科技股承壓。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "科技股比重高，對加息較敏感"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "同 QQQ 成分相近，利率上升影響類似"
+    },
+    {
+     "sym": "VOO",
+     "dir": "mixed",
+     "why": "大市指數，影響要看各行業表現"
+    }
+   ],
+   "takeaway": "利率方向係長線風險，唔使因一條標題而改變持倉，留意之後嘅通脹數據同聯儲局公告。",
+   "found": "2026-12-26 18:00"
+  },
+  {
+   "time": "2026-12-26 17:20",
+   "headline": "Dan Ives 話晶片股「超賣」，NVDA 值得買？",
+   "source": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZFhsSlY4cnhreDl4TFFZRE5OVDFtSVBxWjg3MXQ0Tmx6eTVzZnBUSTlSUy1jWWx2YmdNOUpvY0xGclczV01lQUswRmg4SVNoRllGQ0hkbWhMSXljRUU1cmM3NHZHbzduVXRRdUJuVmFZTlM3OU5CYnBmN2NhS0g3cTlnVTlwOVZEVTJSek9WN1oySmllOUkteHpfMHo4WG5iS3R4QkdKaEdoakxhV3FHZnEzODlKSGRHY0pqVGZtVVZlRm82ZWpxWmtIYU5fT3VVakRkcmJmNjNMZnk4UGNpN0U5MUJHUF8zZS1JQ2JtdjljLVU?oc=5",
+   "summary": "分析師 Dan Ives 認為晶片股相對 AI 基建支出已經「超賣」。文章係意見文章，並無新業績數據。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "up",
+     "why": "分析師認為股價相對 AI 需求偏低"
+    }
+   ],
+   "takeaway": "呢個係分析師意見，唔係買入指示；你要自己判斷 NVDA 嘅估值同風險。",
+   "found": "2026-12-26 18:00"
+  },
+  {
+   "time": "2026-12-26 16:46",
+   "headline": "策略師稱「Mag 7」時代已經過去",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdUFYd0REbTllWHR6bzhzcC1mQWRISTgxVlVmN2VkOGNfZENsZjc0MlZUQVBFckk2TTN2NjZjVWlnNF9GQjJZUFREbWJxcTJfTTFWSS01RGdFWHVaUVpuOFY2dHJLcWpDbHRpVlhoenJmRjc1eERpY2t4WlJ3RFNpM1RvN1NtNGFMcVZXVHNmMGZpeXpvWXE1SXRhZ0VXTXB2LWZtOUhWekhVRHdkaEhWVnpLTXlpRWV1WHkxZlRhWUNsOVdJV0FTbHc4SEFaLW9LbnlKaUJBaExIUDRycEpjMXVtTWFaNWgyQUFwNHVaWjhMUFNMdWZVQkJhYXNUQ3V1RDRJeHYybkEtZzZjUXRlYXAtQnFSY1N4NVFtdw?oc=5",
+   "summary": "有策略師指大型科技股嘅主導地位已經結束，認為投資者應該轉向其他板塊。屬於個人觀點。",
+   "level": "medium",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "QQQ 持有大量 Mag 7 股票，集中風險較高"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "同 QQQ 相似，集中於大型科技股"
+    },
+    {
+     "sym": "GOOG",
+     "dir": "mixed",
+     "why": "屬於 Mag 7，但報道未有針對佢"
+    },
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "屬於 Mag 7，評論對佢影響未明"
+    }
+   ],
+   "takeaway": "如果你持有 QQQ 或 QQQM，留意科技股集中風險，但呢個只係一位策略師嘅觀點。",
+   "found": "2026-12-26 18:00"
+  },
+  {
+   "time": "2026-12-26 16:29",
+   "headline": "美光財報後股價下跌，有人話可能係買入機會",
+   "source": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQkphRWU2MVJnRGl4emFnclV4XzhjYWFRbUdZd1RuQWpXeUE3M2VaUlY1SXJ3dzdQVUVQOUQyemVCOTRKcS0yMk5RcEt0OVNtaENCaGliTEhlT3BHcEVtaVppZC1oUm1lTDRzQWlLWU1UdmdUYndkOWRGTW1KdGY1MEpXZkVSTkt3a1Y5S094YnRfaG5JWU9mdnFXanZBWlVpdXY5OHo0dF9rOVlGNks4SG5Xc1YydS00TmlnU3gxZDZCSEktd2JmbGNiYUZJNHlveVJWQW1NNWRWb01aOFFuT0ZJb29GYWRETldNV0oyYzN2Z0E?oc=5",
+   "summary": "美光財報後股價下跌，文章認為有可能係買入機會。內容係評論，唔係新業績數據。",
+   "level": "medium",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "同屬 AI 晶片板塊，情緒會互相影響"
+    },
+    {
+     "sym": "TSM",
+     "dir": "mixed",
+     "why": "同屬晶片板塊，要看整體 AI 需求"
+    }
+   ],
+   "takeaway": "同行業股價波動會影響情緒，但要留意係評論文章，唔係確認嘅利好。",
+   "found": "2026-12-26 18:00"
+  },
+  {
+   "time": "2026-12-26 13:20",
+   "headline": "Google 搜尋佔新聞網站流量比例兩年內減半",
+   "source": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUUtocXVIVmlZSE9kWnlOUW9odVV4bnl0RVlDNGVLd25QTk4tNTZiWGtxTFp3YWloUXRFX3pKNWZKQl83WjlFcDh6NEwzaWY1V1VUdXJyWEpULXo1QVdGc19IcmFpcE9maHdRbTBhb2ZjeF9weDJEM1VNVlFOeFBmazhsUXpzMllqeE1DbVNyZXZZVTluckxoNy1DTHkxOGFtSjlEMUtjZXVoR3Y0?oc=5",
+   "summary": "The Globe 的調查指出，Google 搜尋帶給新聞網站嘅流量比兩年前大減。反映 Google 搜尋業務嘅變化。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "down",
+     "why": "搜尋係 Google 主要收入來源，流量減少或影響前景"
+    }
+   ],
+   "takeaway": "留意 Google 搜尋嘅業務動向，但單一調查唔足以判斷整體影響。",
+   "found": "2026-12-26 18:00"
+  },
+  {
+   "time": "2026-12-26 04:09",
+   "headline": "2500 億美元 Nvidia 需求報告令 AI 晶片股受注意",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
+   "summary": "文章提到 Nvidia 需求報告數字達 2500 億美元，並整理 3 隻 AI 晶片股。報道未有提供完整數據來源。",
+   "level": "medium",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "up",
+     "why": "報道指 AI 晶片需求仍然強勁"
+    },
+    {
+     "sym": "TSM",
+     "dir": "up",
+     "why": "TSM 係 AI 晶片供應鏈重要一環"
+    }
+   ],
+   "takeaway": "需求係利好，但要留意報道係二手整理，詳情最好睇 Nvidia 官方資料。",
+   "found": "2026-12-26 18:00"
+  },
+  {
+   "time": "2026-12-26 01:25",
+   "headline": "美伊再度交火，美股期貨仍然上升",
+   "source": "Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1VrRTBBd2VXeUNHd2xTYnh2QVMyaUM4Z3YxWG5KVWdOM1NXLWp1Z1piaGIzZ1lkbHJaT1RxM0JpQWdqcDVHc0dxX3FfVzFxUlJQYWUydDNlcTUyM2ZTSEEyTnZ5YVJpY0tZRVNrTkJlc2RHMmFFbjJURldTekR2RkZONE5QZlpUN3htOGd3QXNMQ0stbktvWVZweURkOGg1RGNFMnBPRFZNZ0t6ZnNDNHI1Zm9hTVpQM1Nocl9VYjNnUkRPelE?oc=5",
+   "summary": "美國與伊朗再有新一輪軍事衝突，但納指同標普 500 期貨仍然造好。地緣風險未必即時影響股市。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "mixed",
+     "why": "地緣風險會令市況波動，但期貨暫時造好"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "mixed",
+     "why": "同 QQQ 相似"
+    },
+    {
+     "sym": "VOO",
+     "dir": "mixed",
+     "why": "大市指數，短期受避險情緒影響"
+    }
+   ],
+   "takeaway": "衝突升級可能令股市短期大跌，唔使即時行動，留意事件發展同大市走勢。",
+   "found": "2026-12-26 18:00"
+  },
+  {
+   "time": "2026-12-26 01:24",
+   "headline": "聖誕行情會否提早出現？標普 500 由 12 月 15 日起升 6.6%",
+   "source": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLXNsaWRPZkctME1sZFlCRzA0RlJ5OFlnQjNOZE4wa09JbUpXUnA5eE5ROHlWNDhoSGdjenp0MXlpWmpnTkdRMlBmTE5wM1RZRXliSDYwY3FMaExOV1JLZGtsMGYtcnRUS2k3TXNhUFJVcXZJU3RYdVdudk5XdHJybGxjWmVEWUUySy1wa2JudzVBNVE3UE5hY1U2N25vRWd2TmtHbWpXbmFiTnJRcG1sbkVHckNOSWhjMVNwZDV4Q2MxY3ZmSlBvcGpvUHR5LVNtaXVDVHdsUnVEYXI3bnRHcUgxRWQ?oc=5",
+   "summary": "標普 500 由 12 月 15 日起累積升約 6.6%。文章提到聖誕假期期間嘅升勢。",
+   "level": "low",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "VOO",
+     "dir": "up",
+     "why": "VOO 追蹤標普 500，近期大市造好"
+    },
+    {
+     "sym": "QQQ",
+     "dir": "up",
+     "why": "大市升勢一般會帶動科技股"
+    }
+   ],
+   "takeaway": "近期升勢係好消息，但短期升得快亦可能會回調，唔使因此改變長線計劃。",
+   "found": "2026-12-26 18:00"
+  }
+ ]
 }

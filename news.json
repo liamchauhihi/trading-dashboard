@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T22:30+08:00",
+ "generated": "2026-12-27T01:09+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -11,9 +11,186 @@
  ],
  "claude_ok": true,
  "model": "haiku",
- "claude_at": "2026-12-26T22:30+08:00",
- "summary": "年底最受關注係聯儲局：有策略師話 2027 年初或加息兩次，市場亦擔心聯儲局同特朗普衝突。NVDA 標題顯示大跌約 24%，晶片管制消息亦受關注。SNDK 暫時冇相關新聞（只有期權報價頁）。大市及 QQQ、VOO 嘅利率風險要留意。",
+ "claude_at": "2026-12-27T01:09+08:00",
+ "summary": "最重要嘅係中國威脅會就美國晶片出口法案報復，可能影響 TSM 同 NVDA；NVDA 由高位已跌逾四成，波幅仍大。聯儲局較偏鴿派嘅說法對 QQQ、VOO 或有利，但未確定。大市暫時冇新嘅重大衝擊。",
  "items": [
+  {
+   "time": "2026-12-27 01:04",
+   "headline": "Seagate：AI 帶動數據儲存需求",
+   "source": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTXJhQXJqYmIzUml0c2dHYkhOVWpGekNTeFYxNmpsOG9rLXZWRDFqdEUwTVlxbU13TVA0Y1VKeVhsbi1ZbTRrREdkSTZ5Wm85S2FCRjBsLUZkTDJBSFZSYkgyRk5uUGo2UzZuVkotMmk2eEkzY0dxUGJQNHBQdUc5VW5FalAwdHkyOG1TbDJJTUZPQnpsLWtveW1NVVJRQnJvY3Rock9ERTdOMElRaFVMRy1pUGZJWjl0XzhsRWdlZXR1TC1yN0Vj?oc=5",
+   "summary": "文章指 AI 帶動數據儲存需求，同業 Seagate 或有機會。內容係行業觀點，並非 SNDK 公司公告。",
+   "level": "low",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "SNDK",
+     "dir": "up",
+     "why": "AI 帶動儲存需求，行業大方向對儲存股有利"
+    }
+   ],
+   "takeaway": "屬行業趨勢文章，唔使即時因此買賣。",
+   "found": "2026-12-27 01:09"
+  },
+  {
+   "time": "2026-12-27 00:30",
+   "headline": "Barchart：GOOGL 或以負回報收 2026",
+   "source": "Barchart.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNDRpczNPVW1zTGV3QmxsZG9wMmwtOE11Z2NzMHhmTDRLdjk3SGlhb0FDUGtiZFExcUFFcVZraWJ3WWd4Uzdwam9nUVN4UTlKbDUwcmdHTDRWWXg1cEtaQ25sVEE5TVBvYUJMRlgwcjRzdXdPMmJ3SWlVeXphNXJOdFZiUVotU0dWRF85Z0JXYlRuWUNLTHBMbm9Nc2R3UGlDQ0wtQU5RODhlQVl5Y3NGUC0wSGwzTV9TU3FQZ3UxclU2cUhz?oc=5",
+   "summary": "文章預測 GOOGL 可能以負回報收結 2026 年，並談 2027 年前景。屬分析觀點。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "mixed",
+     "why": "文章係預測，唔係已發生嘅事實"
+    }
+   ],
+   "takeaway": "當係參考觀點，唔好以一篇預測作決定。",
+   "found": "2026-12-27 01:09"
+  },
+  {
+   "time": "2026-12-27 00:18",
+   "headline": "聯儲局 2027 年投票成員或偏向鴿派",
+   "source": "Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVS01aSDJUbllwcWJBREhTOGhFdXUyV181dVhNWXNmdUl6bFRqdEJ3SUNCWmU5aUYxSXFWbkZDSDlXeENUdkxibHJmVzZIeEJfT0tEbXNuUmpSQjh0YXhaaU9RNk1MMTlMUGppVTZ5dHhic0E?oc=5",
+   "summary": "文章指 2027 年投票成員輪換，或令政策偏向放寬。此與市場早前擔心加息的說法有分歧。",
+   "level": "medium",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "up",
+     "why": "若利率預期回落，高估值科技股一般較受惠"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "up",
+     "why": "同 QQQ 成分股相近，受影響方向一致"
+    },
+    {
+     "sym": "VOO",
+     "dir": "mixed",
+     "why": "大市影響較分散，利好或不明顯"
+    }
+   ],
+   "takeaway": "聯儲局路線仍有爭議，唔使因一篇文章改變長線持倉。",
+   "found": "2026-12-27 01:09"
+  },
+  {
+   "time": "2026-12-26 23:33",
+   "headline": "美元八週連升結束",
+   "source": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLTZ2VFNLWnd4MDZJQVVoYjV0TFl6dXlJTGRBNXk1Z1VDcEFIcFI0NXhWNl9VTVFlSDFxOEMyaXlQYWJIZDJ2TmFQck9JZVJ3UGwwazROYU14WDd6N3VJWDd5SmJuOExVSDFHa1pxUGF5dnZkZFdxT0cteTlYRk5LUEV5N2l3Y0JBSDI2cXhwSWlKTDctVlU5ZXFrcnB1V1dIemotX0NiOUhlaUo3SlVJeDZLMTdVZkE4UTlhSkt2ZnpRbTQ1UGg1bEt5ODllam9tNURJQ3JR?oc=5",
+   "summary": "美元指數結束八星期連升，文章認為今年表現仍可能係 2022 年以來最好。",
+   "level": "low",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "mixed",
+     "why": "美元轉弱對海外收入較多嘅公司或有幫助，但影響不大"
+    }
+   ],
+   "takeaway": "匯率波動屬正常，暫時唔使特別處理。",
+   "found": "2026-12-27 01:09"
+  },
+  {
+   "time": "2026-12-26 23:14",
+   "headline": "中國威脅報復美國晶片出口法案",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVm52VjNUbVE2bzNtLXVDLVc4NG9fN1psbVRrZGhNNXRxeUZQaDZ3akJHdDRLNHF0RDdDcXkxSG1haTlQdXVFelNhaHlTWFlEMENMeExJSGlyR0ZwOEpTV2ZqRTdueHNIME9pMmI4bEhab3NDMmdNVGhWMno2VHZfcUhEeTRiTjFpSWo1cG5DVzFlYVVfNFE?oc=5",
+   "summary": "中國表示，如果美國通過晶片出口法案，會採取報復措施。",
+   "level": "high",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "down",
+     "why": "晶片貿易摩擦升級，會增加供應鏈及市場情緒風險"
+    },
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "晶片出口限制及報復都可能影響其中國業務預期"
+    }
+   ],
+   "takeaway": "留意中美晶片政策消息，唔使因單一報道即時行動。",
+   "found": "2026-12-27 01:09"
+  },
+  {
+   "time": "2026-12-26 23:01",
+   "headline": "Alphabet 證券集體訴訟通知",
+   "source": "Morningstar",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRmUtSGtsdHMxZW5kekRiZEM2OEd0RW5nN2phUGc4a2VvV3hoejM2LW1Qc3VDOUdBVlM1SHhlZE45czRsalZCZnlac1JVRVgyZExiRlpFUGtqRzZSb2xSLUZIR2lYRjJrZFotVzVCeUYxdU0wVVhFUlpuSmZIVjYzRnlyV2ZuTDR4UmVpMVd3NVMzQkdwQjBIcEkzREs2bU9xQ0JnQ05HbWtRWkUzVEpSSGk1OUhUX2dLaGZkRmN5ZW9LSXNac0pjckRRa0cxcXZnbU9xUHhEMWh6WlJCUkwyZ2tZZjc?oc=5",
+   "summary": "律師事務所通知，GOOGL、GOOG 股東可以考慮領導 Alphabet 證券集體訴訟。案件未有判決。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "mixed",
+     "why": "屬法律程序通知，未必有實際財務影響"
+    }
+   ],
+   "takeaway": "呢類通知好常見，唔使驚，但可留意案件進展。",
+   "found": "2026-12-27 01:09"
+  },
+  {
+   "time": "2026-12-26 22:58",
+   "headline": "TSM 今年升 14.6%，利潤升 59%",
+   "source": "FourWeekMBA",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObmRRUElkZGN0YUFPbVpIbzgtdlBkSGw5cTdsaXcxem1UbnIxWmNQc21TQkJTa2VfQnlyMnVMYm41SmFXQVhKaXpxNUZQQzdoOFZDS05SNEhDTmZDbHNwRGFOdDN2aFpfdGlObHFMTFpQbExsUVp1V3JERFJ3WG5ldDdjOA?oc=5",
+   "summary": "文章指 TSM 今年股價升約 14.6%，利潤升約 59%。數字以文章為準。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "up",
+     "why": "基本面數字向好，支持其盈利增長"
+    }
+   ],
+   "takeaway": "基本面有支持，但仍要睇你自己嘅成本同止蝕位。",
+   "found": "2026-12-27 01:09"
+  },
+  {
+   "time": "2026-12-26 22:26",
+   "headline": "半導體股可能加大回購，NVDA 或受惠",
+   "source": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOGlGa2lxSlg5RUhnOVYyOTlWR0RsNVBDQzhEYnpGZzV2UWZRaWtpSC1YZFNyM3BLU3ZraXlUaXdvNWIzMXFTN202NTRScnlpTGFmaVU1bXQ4dHE0YkhUSVo1NHNGWHQyYkhidDJMcjFaTkV1U21RQ1VEZDlOOEpnZ2libGJvQVZJOWtzTnQ0SlFVMTMwWkh6QXRSUzlFTERKZ3M2a0dxdFJwVEhYUkdhZ1d4UW1tWnpRMWNlZW1XcnQ5dHlGWm94M2tGWG1hcVlBZTRKZk9udTQ5TWViT2lrSA?oc=5",
+   "summary": "一篇評論認為半導體股今年可能加大回購，NVDA 股東或受惠。屬觀點。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "up",
+     "why": "回購可以支持股價及每股盈利，但屬評論觀點"
+    }
+   ],
+   "takeaway": "回購係正面因素，但唔保證股價升。",
+   "found": "2026-12-27 01:09"
+  },
+  {
+   "time": "2026-12-26 21:32",
+   "headline": "NVDA 股價由高位已跌 41%",
+   "source": "BeInCrypto",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Jd2xuYUVUXzRIdmRaZkZuSzNCMXBGaWxlN0FiSTIyVmxiZ25BaXZFYWoxN1h3U01uaFNiSmh1d0d5MHJaTWd3SmJoaG5TNFdYLVl6LU5OVWJqUG94allucTdiRnVWQWlFRVllTzRacw?oc=5",
+   "summary": "報道指 NVDA 因同自家客戶競爭等因素，股價由高位跌約 41%。報道數字同早前「跌約 24%」口徑不同，要以你睇嘅報價為準。",
+   "level": "high",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "股價已大幅離開高位，顯示市場對其前景有分歧"
+    }
+   ],
+   "takeaway": "持有 NVDA 嘅你，留意波幅大，對照自己嘅止蝕線（−8%）。",
+   "found": "2026-12-27 01:09"
+  },
   {
    "time": "2026-12-26 21:18",
    "headline": "NVDA 跌約 24%，其他 S&P 500 股票跑贏",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:00+08:00",
+ "generated": "2026-12-26T22:30+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -11,9 +11,160 @@
  ],
  "claude_ok": true,
  "model": "haiku",
- "claude_at": "2026-12-26T18:00+08:00",
- "summary": "市場最重要係聯儲局可能於 2027 年再加息，加上 AI 股泡沫警告同美伊最新衝突，大市偏波動。持倉方面，昨日冇一隻升跌超過 3%；NVDA、TSM 受 AI 晶片需求影響，QQQ、QQQM 同 GOOG 就留意 Mag 7 集中風險。SNDK 暫時冇相關新聞。",
+ "claude_at": "2026-12-26T22:30+08:00",
+ "summary": "年底最受關注係聯儲局：有策略師話 2027 年初或加息兩次，市場亦擔心聯儲局同特朗普衝突。NVDA 標題顯示大跌約 24%，晶片管制消息亦受關注。SNDK 暫時冇相關新聞（只有期權報價頁）。大市及 QQQ、VOO 嘅利率風險要留意。",
  "items": [
+  {
+   "time": "2026-12-26 21:18",
+   "headline": "NVDA 跌約 24%，其他 S&P 500 股票跑贏",
+   "source": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOE1MR1hnNnN4a0lzUHUxTjJDSXdMb2lIQnpRMW9xdGowUEg5S09EaUFLWmJ3WWszREFSVU9YNUJzQWtCTmRYQUFlMndrRXRzNi1ueFFidVJtYXZQVUFKTV90bDZxZ2dsZlc0OWhaQ0twN2dBeVRIVUQ5azIwSk03MklEaVdhTlh6dTV0dU9rc3NISFBuOWI5TjBRZFZVMDY4Z2xYMHNHaTR3ams?oc=5",
+   "summary": "標題指 NVDA 跌咗約 24%，而標準普爾 500 指數其他成份股表現較好。跌幅嘅計算基準同跌因未有喺標題入面寫明，要睇全文先知。",
+   "level": "high",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "標題直接指股價大跌，呢個係持倉最直接嘅壞消息"
+    }
+   ],
+   "takeaway": "你持有 NVDA 嘅話要留意跌幅有幾大同原因，對照你自己嘅止蝕線（成本 −8%）睇，唔使因標題而即時行動。",
+   "found": "2026-12-26 22:30"
+  },
+  {
+   "time": "2026-12-26 20:49",
+   "headline": "特朗普週六「出手兩次」，古巴或成下一步",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFM3UUp1M010ZGtMVFhYdktwVWE2S2dhS1hRcGIyeE81SFpnU3dOOXlKQ3Z0UmtuMjdBY3BCYjI5Q1VFUHZ2cUJmUUFFN2tFU3JqTk1MYU1QSFhxTGIwVkxSTmFqNE1mT3JUcXExTE1kYlhmNWhPSE1MdEV5TVVBTFZ4X194SFROVnFCQ25ENUduQmxiZzBZdmpLZ3RUNzZ2S045dWplTGQyYXdRcXc?oc=5",
+   "summary": "標題提到特朗普週六「出手兩次」，後文估計古巴可能係下一個目標。具體行動同內容未核實，只可當作地緣風險留意。",
+   "level": "medium",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "mixed",
+     "why": "地緣風險升高時，股市可能短暫波動"
+    },
+    {
+     "sym": "VOO",
+     "dir": "mixed",
+     "why": "大市情緒受地緣消息影響"
+    }
+   ],
+   "takeaway": "屬地緣風險，內容未經核實；留意官方消息，唔好因標題即時判斷方向。",
+   "found": "2026-12-26 22:30"
+  },
+  {
+   "time": "2026-12-26 20:46",
+   "headline": "年底行情受 NVDA 晶片管制消息影響",
+   "source": "GuruFocus",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDMTFzQzZoUjVrM0lxbGIteUc2cFRFeTRXaFp1MmlpSmdNb2ViOGFVMzQ0N2dqY1FaM2pFLWlEX2hjVDlaZ3g2ZzhQSlRvSEE?oc=5",
+   "summary": "週末市場回顧，標題指晶片管制消息係年底走勢嘅主要因素之一。管制嘅具體內容未喺標題寫明。",
+   "level": "medium",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "晶片出口或者管制消息會影響 NVDA 嘅海外銷售預期"
+    },
+    {
+     "sym": "TSM",
+     "dir": "mixed",
+     "why": "AI 晶片行業一齊受管制消息影響"
+    }
+   ],
+   "takeaway": "留意管制嘅具體內容同會唔會影響出口，對 NVDA 同 TSM 持有者嚟講屬行業風險。",
+   "found": "2026-12-26 22:30"
+  },
+  {
+   "time": "2026-12-26 20:30",
+   "headline": "文章：GOOG 估值仍然有吸引力",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVVmcWxHVm10VVlSMHFHVzNvdEZudHhXaWh5d1RpaF9MQ21JZHJ2MnotY21JMmFMaEhkVDRRb05LREpvQXFjalFqdDlpdHhVeEJqR0NYYm1WVGxpaDFlaFNKWC0tdG9OYTZmRnhoNldLNzN5UnRfVkNGa3IyLXlNRkE1T2lyMWEzNV9QdVdUeE5mY19hOFl2NWZJaFpqQWNNLVkxTWRSMk9PTGRtZ1g2TFBxMUo5VE8zbmdhUjJR?oc=5",
+   "summary": "文章係作者嘅評論，拿 Anthropic 同 Broadcom 嘅估值同 GOOG 比較。屬觀點，唔係新嘅業務或者財務消息。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "mixed",
+     "why": "屬評論觀點，冇提供新業績或者公司公告"
+    }
+   ],
+   "takeaway": "屬作者觀點，唔代表事實；GOOG 今日升 1.3%，但文章冇解釋原因。",
+   "found": "2026-12-26 22:30"
+  },
+  {
+   "time": "2026-12-26 20:07",
+   "headline": "SpaceX 或成 2027 年 NVDA 最大客戶",
+   "source": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUWhMTkJteGhWdGtVQS1tSDFKQ2tVYi1BRVZ4clE5blpsdmZsOFJEX1M1anpBMXllY2JNTGV6dWtONkRyNkU4RGdQX3NkVDhsa3FVbnJCNGpFelg3VXpIaXdKNkU3cndCVGNUMUZMcWQ1ZFJMMGlFWnRrUFc4Y2xMbFFhVkZUUmhDdDc3b2d6Ymd1YXo0N2FESWtSOWlFMnhrWVVNeUw4VXhTTUlPX2xmZUdTY1VwR0RUZ1ZKWDQ4VGlyalFKaDNna0hJTmE5QWMxYS1xdjZOb2tiSDBZczk5MU5xbjdwaVh2aERaRjZQSTRrZFU4STBJaU5CQnQxV2tsenlOX29R?oc=5",
+   "summary": "文章分析 SpaceX 有機會喺 2027 年成為 NVDA 最大客戶之一，對 NVDA 嘅需求會有影響。屬預測，未有確定合約。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "up",
+     "why": "如果大客戶需求成real，會增加 NVDA 嘅收入預期"
+    }
+   ],
+   "takeaway": "屬預測，未有確認嘅合約，唔好當成已發生；睇下一次財報或公司公布就知。",
+   "found": "2026-12-26 22:30"
+  },
+  {
+   "time": "2026-12-26 19:30",
+   "headline": "策略師：聯儲局 2027 年初或加息兩次",
+   "source": "Asianet Newsable",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRERuTEVpd01mWE01aEdEYzhzZzlMOVZQVzFFbHJ4QUFIRUFpM2JIbzdnOU8xQkwtOUV5aDYyTndZdVlSaUpxNkhBTVExbEdTSEZEUmR2TXR1eExQSmFMYmlfYUpyTnZyUk5EZ3AyY1BaSVJFVXcwREVXUnFhamozX0ZESWZBMnVNSUZ5V2dzY3lGYWZiRk91V1JoajI5Tkh3aVpUODlTQ1liRjByTXN2NDBnSWFXcUZ6QUc4VHFvN2gyMjNTd3VDZFRHdzM1N0VKY2djdEpLaS1xZU81MHB3dUNNZHJrYWI1UUlETGk0TGV6QXEwRkRaMzI2MWNpWDFEaDd5UktuSlNhVHZ1T050VzZJX2RPc28w0gGeAkFVX3lxTE53MFZGR2dvZ0RJcjEtRDRXOF9mQ3JRWUJNalBlUUlnZGhZdjNlcnZHRGE2OEFYQWg2NmFWOXZuLWR3ZnhFSWdVOEZVWGc2MHVKcHdzaDRpTHRENlMyWFdLemlKc29UdVBwbWtXdUFwOVkxbkhWTU12R2dRRHVMb2NsM2Njb2dwY2V0NE52MjFPd3pROXp6YXQtLW1QazdUS0RuaEF3Nk1WbVU1S0V3RENLWEFRaXo5TzRySHVHLV9xVm1vcUJIRjhHc3FRazA0b0hNeTZHUndPdmtTYjFET1JGWmR2WHhxNnhPNTdscHE4ZXR2dURBc1lBZjJ2bEk5clFzd3l3aUtBQUo2RWtHUGlwbGlYZ2VaVHJsT0c1aVE?oc=5",
+   "summary": "標題係一位策略師嘅睇法，指聯儲局 2027 年初或者加息兩次，比早前「或再加息」更具體。屬預測，唔係已確定嘅決定。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "利率上升通常對高估值增長股構成壓力"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "同 QQQ 追蹤納指 100，同樣受利率影響"
+    },
+    {
+     "sym": "VOO",
+     "dir": "down",
+     "why": "大市加息預期升溫，對整體股市有壓力"
+    }
+   ],
+   "takeaway": "屬策略師預測，唔好當成事實；留意聯儲局會議同債息走勢，唔使因一篇標題即時郁倉。",
+   "found": "2026-12-26 22:30"
+  },
+  {
+   "time": "2026-12-26 19:00",
+   "headline": "特朗普同聯儲局 2027 年或正面對撞",
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uRTN0c0hYRlczdE5HM3JvVVhEYmtHc0dLbUtvcDJHMVJiVGZrZ2JMcC1zLWMzU0thMEpSZEROdGRMYS1fcUtFQm9YU1YxVGFNc2NmQ0xyTGhiY0pXRnQ1NWNYRVliYWM0NHZuRHJYYlFRNUd2Qmh5NGhUY9IBgAFBVV95cUxOdmVRUWVESHdIUlV6MGxicEFFdXFBN1IyMlM4d3JPVU95ZnFEdGFYaElHOUdCSlNESVNReklfbXdObWVFcHN5MEZyMU03OU5RTU16OHZ0N1E5WjA4elVYUUhqRXlweXh2UExDSHNlQzdFaVVEWGhmRXVONDd3WTh1OQ?oc=5",
+   "summary": "文章講特朗普同聯儲局 2027 年可能有政策衝突。內文未核實，標題只顯示有衝突嘅可能性。",
+   "level": "medium",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "VOO",
+     "dir": "mixed",
+     "why": "政策不確定性增加，大市波動可能加大"
+    },
+    {
+     "sym": "QQQ",
+     "dir": "mixed",
+     "why": "利率路徑不明朗，成長股估值可能受影響"
+    }
+   ],
+   "takeaway": "屬政治同政策風險，暫時未有具體決定，留意即可，唔使即刻有動作。",
+   "found": "2026-12-26 22:30"
+  },
   {
    "time": "2026-12-26 17:44",
    "headline": "前 SEC 主席警告 AI 泡沫或於 12 至 24 個月內爆破",
@@ -74,6 +225,24 @@
    ],
    "takeaway": "利率方向係長線風險，唔使因一條標題而改變持倉，留意之後嘅通脹數據同聯儲局公告。",
    "found": "2026-12-26 18:00"
+  },
+  {
+   "time": "2026-12-26 17:22",
+   "headline": "TSMC 計劃發行約台幣 69 億綠色債券",
+   "source": "AD HOC NEWS",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM1kxbk1oVDBnR2drcmdVS0h6WVVtYmVWWmc5dEdLT3hLM1kzY3pmMnVlc25vWHo2dk1GdWpESkhhRDJzM2VWcFp0ZGNEWVBMOExheHhtTlhCUHVVd3JKS3dYTklLX0VaRzhXekFGMXNyR3lwWEZ5LVFxNElaUTV5eTVpNGtoMDNNcTlUZXVjSVRXQ2xLaEdTOEdfRlhrZm40YzR2OHN5amJqYlRuSy1uQlRR?oc=5",
+   "summary": "台積電計劃發行台幣 69 億（TWD 6.9 billion）綠色債券，屬融資安排。標題冇提到用途嘅細節，對業務影響未明。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "mixed",
+     "why": "屬融資安排，本身對營運影響較細，用途未明"
+    }
+   ],
+   "takeaway": "屬例行融資消息，唔使因此擔心或者行動。",
+   "found": "2026-12-26 22:30"
   },
   {
    "time": "2026-12-26 17:20",
@@ -240,6 +409,24 @@
    ],
    "takeaway": "近期升勢係好消息，但短期升得快亦可能會回調，唔使因此改變長線計劃。",
    "found": "2026-12-26 18:00"
+  },
+  {
+   "time": "2026-12-26 00:15",
+   "headline": "VOO 當日升 0.8%，主要受思科股價帶動",
+   "source": "Quiver Quantitative",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUYySnQzeTVzUVFwMWxjWjNVOTVneXdpdHFOMXV4azRtSVV0cF93SFBKWTZOSllKRlBZamt1WncwNFhlc2k3dXp6bWlkWS1RZmJFc0ZIaFRXeGd2VVlzaXBQUjVIdzZHaGxQVVNKTmhxbkh1MW9mMXl1SFZXTlo3T2pMWFZfYndNc01aclU3TUo?oc=5",
+   "summary": "標題指 VOO 當日升約 0.8%，主要係思科（CSCO）股價變動帶動，VOO 持有大量大型股。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "VOO",
+     "dir": "up",
+     "why": "升幅主要來自單一成份股思科，屬大型股分散效應"
+    }
+   ],
+   "takeaway": "VOO 係大市基金，單一股升跌影響有限；你唔使因今日升幅而有任何行動。",
+   "found": "2026-12-26 22:30"
   }
  ]
 }

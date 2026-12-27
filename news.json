@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:02+08:00",
+ "generated": "2026-12-27T12:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,11 +9,208 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": false,
- "model": null,
- "claude_at": "2026-12-27T04:56+08:00",
- "summary": "今次未能取得最新新聞標題，暫時冇相關新聞，唔會估。上一個交易日：SPY +0.79%、QQQ +0.53%、NVDA +0.72%、GOOG +1.3%、TSM -0.5%；冇持倉升跌超過 3%，無需另查原因。稍後再試。",
+ "claude_ok": true,
+ "model": "haiku",
+ "claude_at": "2026-12-27T12:00+08:00",
+ "summary": "最近大市最受關注係聯儲局可能維持高息，甚至加息，美債息亦接近 2001 年以來年底高位，科技股同大市都有壓力。持倉上週五升跌都在 3% 以內，冇需要追查大跌原因。NVDA 同晶片股則有評級同中國限制等負面消息。",
  "items": [
+  {
+   "time": "2026-12-27 11:28",
+   "headline": "美債息接近 2001 年以來年底高位",
+   "source": "Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVE1ZURUN190SFdVb2hBc1lCX0oyWmk5TWNncmt1US1vVlBfTXE5RUttYl95c0FIZnBYdWcwVlNzdVlycktrQTZ4OFBtbzBPOWJvQnNxUzFSUHNjM09yZWRGQnRHVEVMd0ZLSGg4RXhtOWRMaGw0aHdUd3FPYjl2ZllTeGZzOTJ3a29yZGdlZEtJM1dnWTdHUWZlc20zTHNmM1c5YkNpZHIxRmpUaFhPTnZQeEg3d3h4X29JWFV5UnhFcjJIZHp6VjhDcmRCRHB6TmYw?oc=5",
+   "summary": "分析師 McGlone 警告，比特幣跌勢可能拖累股市，債息接近 2001 年以來年底高位。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "分析師警告科技股或受拖累"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "同 QQQ 走勢相近，風險相同"
+    },
+    {
+     "sym": "VOO",
+     "dir": "down",
+     "why": "債息高會令大市估值承壓"
+    }
+   ],
+   "takeaway": "科技股同大市都可能受壓，留意債息同比特幣嘅走勢。",
+   "found": "2026-12-27 12:00"
+  },
+  {
+   "time": "2026-12-27 08:07",
+   "headline": "晶片股下跌，AAPL 同 BRK.B 反而上升",
+   "source": "GuruFocus",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VN1dLVnBSdkg0QWhrZnBTVHhZbkZsWndtNFcxRG0wVks4QXpjUFNHbzVhSTZLX3RLWUdMQk1FczJDSEVtbnpvWU5qalNCWHd4S0QyRjB3eXQwYkhlOFVld1Nfb2ZoT1B3VGlBYmlrUDlJRUJ4eHIwN0FOTDR5N1E?oc=5",
+   "summary": "標題指晶片股下跌，而蘋果同伯克希爾就上升。",
+   "level": "medium",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "標題指晶片股整體下跌，同行股一齊受壓"
+    },
+    {
+     "sym": "TSM",
+     "dir": "down",
+     "why": "同屬半導體股，跟隨板塊走勢"
+    },
+    {
+     "sym": "SNDK",
+     "dir": "down",
+     "why": "同屬半導體板塊，受整體情緒影響"
+    }
+   ],
+   "takeaway": "晶片股波幅大，持有 NVDA、TSM 同 SNDK 嘅人要留意同行股走勢。",
+   "found": "2026-12-27 12:00"
+  },
+  {
+   "time": "2026-12-27 08:03",
+   "headline": "美國失業金數字將考驗 1 月加息個案",
+   "source": "Antigua News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWThvaXlBR2d1QXlaenpkWFMzeWJzam42VVBEUWFQeVpUX2xld2xzVnRXLVpYaHkySmtJdWpaVTQ1ZXVHNVlkLWc0RTQ5RjZxQzB6NUc5eDFNMk9YUnoyUFRNMUx2bjVrRFlfOWhnSzhsR2czNVpreFlhdG9xQzJOZXQxaTNXMDRUdV9jNEFibHd0Sk43OWUwTQ?oc=5",
+   "summary": "標題指就業數據會測試市場對聯儲局 1 月會唔會加息嘅判斷。",
+   "level": "medium",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "VOO",
+     "dir": "mixed",
+     "why": "就業數據可以令加息預期上升或者回落"
+    },
+    {
+     "sym": "QQQ",
+     "dir": "mixed",
+     "why": "數據好壞都可能引起利率預期變化"
+    }
+   ],
+   "takeaway": "就業數據公布前後大市可能有波動，唔使因為單一數字而驚慌。",
+   "found": "2026-12-27 12:00"
+  },
+  {
+   "time": "2026-12-27 06:40",
+   "headline": "S&P 下調 NVDA 信貸評級，面對中國新限制",
+   "source": "Barchart",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSktla0F3SEp1bU95ZEdPdGNpOENsVUFOQkhwYzVBcG9LbVJkU2wtRGg2a0lhOEJwV05qU2txUDExZkJnN0JvbDg2NndWbWd6c09RUXFCaGxpRGRjZ2tmVU1Zc1VwRV9mSG1oU1p2dXFSOG12SWFvR0pxOU16dzZXaEd3VjJkV2hHZlRiUTRBcWZfRnVLdmdHUkxJckRBLURjQ3N3anVobl9RemNuYlZsVnhkcExEREJyX1BEOGxzNGV0czFIaEtTbGxvT0V0SlByX2dzb1NoQ1VzbEJHekVKXzR3UXRQU1k3bzQ1RUVEM0o?oc=5",
+   "summary": "標題指 S&P Global 下調 Nvidia 信貸評級，而且 Nvidia 面對中國新限制。",
+   "level": "high",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "評級下調加上中國限制，短期情緒會受壓"
+    }
+   ],
+   "takeaway": "留意中國限制會點樣影響出貨同業績指引，唔好單憑標題判斷。",
+   "found": "2026-12-27 12:00"
+  },
+  {
+   "time": "2026-12-27 05:21",
+   "headline": "聯儲局預測 2027 年利率維持高企",
+   "source": "Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51QzhPUUQ4cW1xcTBOb1doLWFOQkZkbVRtSmppM0pBNkV2SXFRdzJGSXVLdFd5WEgtczdHdG9sejJLZThSa0VLVUFHRUVTeWplSS1nZ3JvWDlwQ29JLWVWaVkwd0tEQ2Y1OW8yRnR6aEx2SFI2Z0IzLXk0WQ?oc=5",
+   "summary": "標題指聯儲局預測 2027 年利率都會偏高，減息要等到 2028 年。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "VOO",
+     "dir": "down",
+     "why": "利率長期偏高，大市估值會承壓"
+    },
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "科技股對利率較敏感，估值壓力較大"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "同 QQQ 成分股相似，受利率影響"
+    }
+   ],
+   "takeaway": "利率高企通常對科技股同大市估值較不利，可以留意債息走勢。",
+   "found": "2026-12-27 12:00"
+  },
+  {
+   "time": "2026-12-27 04:35",
+   "headline": "文章：TSMC 佔代工市場約 75%",
+   "source": "Pluang",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHUkdSN1BUOTRPN0xUX0Q1cVpNYjVFMmdoak1fd0N5M0RZbmhpNWp5dnhlNG9YM1pzckpMcEFVbkhlLWdHWXZ6SDhVRUg1bzFFR2VRNkZDTUh4dGcxVHVDTFZtTkh1dVd0bl9ObG1UU2dsSnhLNjJzV3NibGZzZw?oc=5",
+   "summary": "文章指 TSMC 佔代工市場約 75%、先進晶片約 90%，作者認為值得買入，屬於意見文章。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "up",
+     "why": "文章強調市佔率高，但屬於作者觀點"
+    }
+   ],
+   "takeaway": "呢類文章係觀點，唔代表一定會升，參考就好。",
+   "found": "2026-12-27 12:00"
+  },
+  {
+   "time": "2026-12-27 04:30",
+   "headline": "Michael Burry 一星期內沽出 NVDA 持股",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSEJfQW9XeEpIbTJseHlBMVp0ZW9fWHNqX1VNRENGMHdfSkx3UXYzTjA2Y2NXcWV1c2dlVzJVallnVHBOMlJ1WFVXS25kQ1hjczJ0cFRqRVNKUlRFeDM3b2QxbTN4ODE5WlhMVk9TNzB3M2VZQnFoRzI5cjUxYkxwZzFCYkJad1huc1VfMl9ZcV9vSG9iRC1KZmVaTlJOaldNa2dNQW93SV8wY1UzVE9namdVOTBCQUEyRGQzc3NQQWk1elU3UTNLemt6cWM2MWtWYUFjaUV6VDdWbTZWbkE?oc=5",
+   "summary": "標題指 Michael Burry 一星期內已沽出 Nvidia 持股，改為建立另一隻 AI 晶片股倉位。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "知名投資者減持，市場會留意，但唔代表業務轉差"
+    }
+   ],
+   "takeaway": "呢個係大投資者嘅個人決定，NVDA 自己嘅業績同指引更加重要。",
+   "found": "2026-12-27 12:00"
+  },
+  {
+   "time": "2026-12-27 02:26",
+   "headline": "SNDK 今年升 154%，但仍比高位低 70%",
+   "source": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUjhCTjlyeDJqVXRzLWJnTUlLQ1QyWUU2anUzdzJqVlR6U2VUNV9lZk9nVVJ4d04tNWZxR1plbDh5Si1ueGpzOEU1M2xxcDFia0ZVdFc2dUtlbnloNThVU0hLUDc4Vl9IWXN5YWR4VFNUQUV6RU5jM1FlTGs3TzdQand2eTJiZFpXYXkzYlVybGZPNUNPSndIaW13Z0lzNVp0alc3UkRsclB4U3Z4S2Y5ag?oc=5",
+   "summary": "標題指股價今年升 154.2%，但仍比高位低約 70%，並提到 889 億美元合約必須守住。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "SNDK",
+     "dir": "mixed",
+     "why": "股價已大升但離高位仍遠，合約規模要守得住"
+    }
+   ],
+   "takeaway": "股價波幅好大，留意合約同業績有冇兌現。",
+   "found": "2026-12-27 12:00"
+  },
+  {
+   "time": "2026-12-27 01:33",
+   "headline": "Sergey Brin 今年送出 7.76 億美元股票",
+   "source": "FourWeekMBA",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0cEZGNEQ2aGJvdWZJNFpaUE9UclI3b0MweHQ5VkVwdktDaXF0Y1YwdVZ0clU2QWVzSGZpNjJWWTQ3UzJrSlJlVzRvMWg0Z25saXFaQTdFbW1uX3dpQ2xMRXRjYUNHRFRvUmNjRg?oc=5",
+   "summary": "標題指 Google 創辦人 Sergey Brin 今年送出約 7.76 億美元股票。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "mixed",
+     "why": "標題只話送出股份，未必代表看法有變"
+    }
+   ],
+   "takeaway": "大股東送股通常唔會直接影響股價，留意公司業績同指引就夠。",
+   "found": "2026-12-27 12:00"
+  },
   {
    "time": "2026-12-27 01:04",
    "headline": "Seagate：AI 帶動數據儲存需求",

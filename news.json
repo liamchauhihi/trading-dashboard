@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T01:00+08:00",
+ "generated": "2026-12-28T04:45+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,8 +9,8 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": true,
- "model": "haiku",
+ "claude_ok": false,
+ "model": null,
  "claude_at": "2026-12-28T01:00+08:00",
  "summary": "聯儲局會議紀要即將公布，市場押注明年 1 月再加息，科技股估值承壓。持倉中 SNDK 被削目標價，NVDA 有 SoftBank 擱置 15 億美元股份購買消息。GOOG、VOO、QQQM 暫時冇新相關新聞。",
  "items": [

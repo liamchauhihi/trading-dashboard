@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:00+08:00",
+ "generated": "2026-12-27T18:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,8 +9,8 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": true,
- "model": "haiku",
+ "claude_ok": false,
+ "model": null,
  "claude_at": "2026-12-27T12:00+08:00",
  "summary": "最近大市最受關注係聯儲局可能維持高息，甚至加息，美債息亦接近 2001 年以來年底高位，科技股同大市都有壓力。持倉上週五升跌都在 3% 以內，冇需要追查大跌原因。NVDA 同晶片股則有評級同中國限制等負面消息。",
  "items": [

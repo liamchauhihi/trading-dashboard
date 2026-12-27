@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:30+08:00",
+ "generated": "2026-12-28T01:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,11 +9,175 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": false,
- "model": null,
- "claude_at": "2026-12-27T12:00+08:00",
- "summary": "最近大市最受關注係聯儲局可能維持高息，甚至加息，美債息亦接近 2001 年以來年底高位，科技股同大市都有壓力。持倉上週五升跌都在 3% 以內，冇需要追查大跌原因。NVDA 同晶片股則有評級同中國限制等負面消息。",
+ "claude_ok": true,
+ "model": "haiku",
+ "claude_at": "2026-12-28T01:00+08:00",
+ "summary": "聯儲局會議紀要即將公布，市場押注明年 1 月再加息，科技股估值承壓。持倉中 SNDK 被削目標價，NVDA 有 SoftBank 擱置 15 億美元股份購買消息。GOOG、VOO、QQQM 暫時冇新相關新聞。",
  "items": [
+  {
+   "time": "2026-12-28 00:51",
+   "headline": "NVDA 會唔會成為 2027 年大沽空目標？",
+   "source": "Finbold",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNLW9NMFQxNndQYklzaTVKajNROUdrMzViTUVIeVdCY2N5RFRDS1RSM0hLcjU4NWUyUjU5OW9jWUFYWFp3amVJblEzdnNvZFZqNnVXc3JFY0NoMHNiaE9vTV9MX09PUEU5dmRBcGJhMjE1UQ?oc=5",
+   "summary": "文章屬於觀點分析，討論 NVDA 估值同 2027 年可能面對嘅沽空風險，並非新嘅公司公告。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "觀點文章，唔代表實際趨勢"
+    }
+   ],
+   "takeaway": "你持有 NVDA，呢類文章只作參考，重要係留意公司公告同大市變化。",
+   "found": "2026-12-28 01:00"
+  },
+  {
+   "time": "2026-12-28 00:27",
+   "headline": "美股 12 月底最後一個週一，留意焦點",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQnp4cXIwVml5dkJFa3JONi1kUTctcWwxVVZINlpGd3pvczBlaTg4VXVZX0t1TnUzTkNQR2hxcHRLUTNtMl9DYmhYc0Jjd2ZETVRsM0ltVmp0Y3hQSmlMbmRYdGhxZFN2Y0lBZ1FhTElfZ0h0QnBGWmRrdS03S2lUd1Rsd1RJbUROV0ttOGYxbXFKSzl5WERBSklNSlpNaXJnOHRMNDhIWk5kMXJmUDFpMkFVRlpKR2ZHdTJXeWYteGNaYnlGSV8xMlhsbWpsWk9LVXRIaWJ2RE9EYU9uTEl0NVFVOXpEbFk5WTVXRHVRQVR1OU02OHNsc01MWkxwdjdwUlBudlBBOEhjNDZ6WnE2ODRXaXYyQ1N6ZkhaSUF2ZXVMVWd5aHA5MEdrd212Yk9P0gG2AkFVX3lxTFBEVG8ySE1TREZyeENXZ3NuX0FWb05DYzR4Wmxrb1VoSUh6T3gzYU41M3BmNHQ3WEp2RmZFaTZDWWlZbW1zaHptMEtYbWVxbXJKRUtrRjVTNlhkZlRqQWVEX3pGTDFrNVZjU3dqeFZMMEJCM0pzVnVFOGp4RFNLZ2RFTEpxWDJnU2lYM3NfaU05d25qS2wyNXhvR0RIUmVJYlFQR0FwWVJUWEVwcWROX2wwb2EzLW1hdzdMdjBHeW5MSmxWWmRkd0JjSl9CWTE2Yy0yNmtkYXdGZGo2UmRIMEJmSk9JYUkySXo5TC1hUDBicktBSzVUZTQyUnMtSVBhNjdDaHYwS2dySW9UVVQ0bnU0NTVfNTJfV2NhNXlrT3ZDakJXWGQwV2RCenNXbVpKcEdSWmgxZWc?oc=5",
+   "summary": "今個週一係 2026 年最後一個交易日嘅前奏，市場會留意幾個主要因素，預期交投可能較平靜。",
+   "level": "medium",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "SPY",
+     "dir": "mixed",
+     "why": "年底交投常較淡，方向未明"
+    },
+    {
+     "sym": "QQQ",
+     "dir": "mixed",
+     "why": "科技股受大市情緒同紀要影響"
+    }
+   ],
+   "takeaway": "你持有 VOO、QQQ 或 QQQM 呢類大盤 ETF，短期波動係正常，唔使因為年底消息即時反應。",
+   "found": "2026-12-28 01:00"
+  },
+  {
+   "time": "2026-12-28 00:05",
+   "headline": "記憶體股今年領漲 AI，但難題在明年",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tNjlVNzdQWUVLT003bTdaSDlGdkNyRmpIanhZT01LRGZZSW5MUWVjWXZZeFd0RWtZU0xKYUFGVlY0TVF4dUtiejVyeWp3TUhSc2FQUTVZTVNyNUpBcVRHM0tFSU9JdElSSzhrVkRQbUlMNnRUSUE?oc=5",
+   "summary": "文章指記憶體股係 2026 年 AI 行情中升幅最突出嘅一類，但市場開始討論明年升勢能否延續。",
+   "level": "medium",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "SNDK",
+     "dir": "mixed",
+     "why": "行業升幅大，但高位後嘅走勢有分歧"
+    }
+   ],
+   "takeaway": "你持有 SNDK，記憶體股波動大，留意業績同價格走勢，唔好只睇一篇文章下決定。",
+   "found": "2026-12-28 01:00"
+  },
+  {
+   "time": "2026-12-27 23:26",
+   "headline": "市場押注聯儲局 1 月再加息，等待會議紀要",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5",
+   "summary": "聯儲局 12 月會議紀要快將公布，市場預期聯儲局 1 月可能再加息，焦點放在會議對通脹與利率的語氣。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "加息預期升，高估值科技股較易受壓"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "同 QQQ 成分相近，受利率預期影響"
+    },
+    {
+     "sym": "VOO",
+     "dir": "mixed",
+     "why": "大市指數股，影響較分散"
+    },
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "高增長股對利率較敏感"
+    }
+   ],
+   "takeaway": "唔使因為一篇預測就即刻改變策略，留意紀要嘅用字同利率走勢就可以。",
+   "found": "2026-12-28 01:00"
+  },
+  {
+   "time": "2026-12-27 23:25",
+   "headline": "SoftBank 暫停 SB Energy 上市，Nvidia 15 億美元購股受阻",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGlGVUc1bjdYMTdabXBmOTloUVVLa2NKNHV0TG82cENNckhReTZQX1VKc1BObVpMdnJydzQ5akNKNVlicEdaSndfR2pXOVo2dDI0bFVJeWdldk1ESkRBYmN0X1VxOWhkZTRwTjVXTXItdXY4MXhSZXlNdEtwM1d0VzEtdUZjb3Y4ZUFIRG5B?oc=5",
+   "summary": "SoftBank 暫停 SB Energy 首次公開招股，原本計劃中嘅 15 億美元 Nvidia 股份購買亦因此受阻。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "mixed",
+     "why": "一項投資交易延後，對業務影響有限，但反映部分資金安排有變"
+    }
+   ],
+   "takeaway": "你持有 NVDA，呢件事屬於交易層面消息，唔使因此即刻有行動，留意之後有冇正式公布。",
+   "found": "2026-12-28 01:00"
+  },
+  {
+   "time": "2026-12-27 21:46",
+   "headline": "SNDK 12 月內三次被削目標價",
+   "source": "FinanceFeeds",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRm5oSEhhSEJxSGxKdlV4YUVIaGJiSDZwWUtTTnVjMnNFQlpZRjdncVZMQ0JYOGZMNDZNU1BtUURXRGdidDNsRWVuWHpwOWdJRkFrV1lTYXFPR25HWXNHOVlLV0NJeXUya1lLQjFVRVp4WEdhUEVKODJtR0g4VVVIeTJuUEJ2M1RhN2JBclJ4Z2NwdWVvTXd3Unh5SE5GVUVWakE?oc=5",
+   "summary": "SNDK 股價約 87 美元，分析師今年 12 月連續三次削低目標價，反映市場對記憶體股短期前景趨向保守。",
+   "level": "high",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "SNDK",
+     "dir": "down",
+     "why": "連續削目標價會影響市場情緒"
+    }
+   ],
+   "takeaway": "你持有 SNDK，留意目標價同業績指引，波幅可能較大，跌破你既止蝕位要按規則處理。",
+   "found": "2026-12-28 01:00"
+  },
+  {
+   "time": "2026-12-27 20:01",
+   "headline": "2027 年 AI 股宏觀展望",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVBma3JMOFV4bWpHejczV3JReG9jVGNZRDZXNm1nelFqMlFfYWN1WDgycV9mcjd0cHBlZWhBT2twblF4ODZTZGdJWnpackllaVFIM0w0Ym1XVG5BNE5oZ3B0ZkZnVW5XWEdDWnBkSi1ZaDZ0N2M3cTRtU1B4a0loUnFqdk5nSHBNVzJKOUFPN21MODRDTEVtQksxcGNBUUdudHlsWFd2U01ReklrWVN3ZlV3?oc=5",
+   "summary": "分析文章，討論 AI 相關股票喺 2027 年嘅宏觀環境，屬於展望而非新事件。",
+   "level": "low",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "mixed",
+     "why": "行業展望，觀點分歧"
+    }
+   ],
+   "takeaway": "你持有 QQQ 或 QQQM，呢類文章作背景參考即可，唔需要即時行動。",
+   "found": "2026-12-28 01:00"
+  },
+  {
+   "time": "2026-12-27 15:15",
+   "headline": "台積電過去一個月升 2.19%",
+   "source": "JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFdSYm9pWmJTTmNLOXVsczhWMXBsQjJvV25uM21aWEZ6NG5YXzd4TW9lX3lQMHpueEtGODI3T2EtRG1wazVtWmtIWWpOUHluQnhfaF91ZHFUZnZENTU3ZG56VEJBcm5zTmVqZlUwM3QxbTlPQkhHXy05eVhaX0pLMGtoUHRXV3NNbHFOblh5NGxQUlJiY3BrQTY0SXYyWU12b2FQa1hoZExFUQ?oc=5",
+   "summary": "台灣股市指數新聞，指台積電過去一個月小幅上升約 2.19%，屬於價格走勢報道。",
+   "level": "low",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "up",
+     "why": "過去一個月小幅上升，但幅度細"
+    }
+   ],
+   "takeaway": "你持有 TSM，呢類短線走勢報道參考價值有限，留意長線業績同指引即可。",
+   "found": "2026-12-28 01:00"
+  },
   {
    "time": "2026-12-27 11:28",
    "headline": "美債息接近 2001 年以來年底高位",
@@ -709,98 +873,6 @@
    ],
    "takeaway": "留意 Google 搜尋嘅業務動向，但單一調查唔足以判斷整體影響。",
    "found": "2026-12-26 18:00"
-  },
-  {
-   "time": "2026-12-26 04:09",
-   "headline": "2500 億美元 Nvidia 需求報告令 AI 晶片股受注意",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
-   "summary": "文章提到 Nvidia 需求報告數字達 2500 億美元，並整理 3 隻 AI 晶片股。報道未有提供完整數據來源。",
-   "level": "medium",
-   "scope": "sector",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "up",
-     "why": "報道指 AI 晶片需求仍然強勁"
-    },
-    {
-     "sym": "TSM",
-     "dir": "up",
-     "why": "TSM 係 AI 晶片供應鏈重要一環"
-    }
-   ],
-   "takeaway": "需求係利好，但要留意報道係二手整理，詳情最好睇 Nvidia 官方資料。",
-   "found": "2026-12-26 18:00"
-  },
-  {
-   "time": "2026-12-26 01:25",
-   "headline": "美伊再度交火，美股期貨仍然上升",
-   "source": "Stocktwits",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1VrRTBBd2VXeUNHd2xTYnh2QVMyaUM4Z3YxWG5KVWdOM1NXLWp1Z1piaGIzZ1lkbHJaT1RxM0JpQWdqcDVHc0dxX3FfVzFxUlJQYWUydDNlcTUyM2ZTSEEyTnZ5YVJpY0tZRVNrTkJlc2RHMmFFbjJURldTekR2RkZONE5QZlpUN3htOGd3QXNMQ0stbktvWVZweURkOGg1RGNFMnBPRFZNZ0t6ZnNDNHI1Zm9hTVpQM1Nocl9VYjNnUkRPelE?oc=5",
-   "summary": "美國與伊朗再有新一輪軍事衝突，但納指同標普 500 期貨仍然造好。地緣風險未必即時影響股市。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "QQQ",
-     "dir": "mixed",
-     "why": "地緣風險會令市況波動，但期貨暫時造好"
-    },
-    {
-     "sym": "QQQM",
-     "dir": "mixed",
-     "why": "同 QQQ 相似"
-    },
-    {
-     "sym": "VOO",
-     "dir": "mixed",
-     "why": "大市指數，短期受避險情緒影響"
-    }
-   ],
-   "takeaway": "衝突升級可能令股市短期大跌，唔使即時行動，留意事件發展同大市走勢。",
-   "found": "2026-12-26 18:00"
-  },
-  {
-   "time": "2026-12-26 01:24",
-   "headline": "聖誕行情會否提早出現？標普 500 由 12 月 15 日起升 6.6%",
-   "source": "The Globe and Mail",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLXNsaWRPZkctME1sZFlCRzA0RlJ5OFlnQjNOZE4wa09JbUpXUnA5eE5ROHlWNDhoSGdjenp0MXlpWmpnTkdRMlBmTE5wM1RZRXliSDYwY3FMaExOV1JLZGtsMGYtcnRUS2k3TXNhUFJVcXZJU3RYdVdudk5XdHJybGxjWmVEWUUySy1wa2JudzVBNVE3UE5hY1U2N25vRWd2TmtHbWpXbmFiTnJRcG1sbkVHckNOSWhjMVNwZDV4Q2MxY3ZmSlBvcGpvUHR5LVNtaXVDVHdsUnVEYXI3bnRHcUgxRWQ?oc=5",
-   "summary": "標普 500 由 12 月 15 日起累積升約 6.6%。文章提到聖誕假期期間嘅升勢。",
-   "level": "low",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "up",
-     "why": "VOO 追蹤標普 500，近期大市造好"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "up",
-     "why": "大市升勢一般會帶動科技股"
-    }
-   ],
-   "takeaway": "近期升勢係好消息，但短期升得快亦可能會回調，唔使因此改變長線計劃。",
-   "found": "2026-12-26 18:00"
-  },
-  {
-   "time": "2026-12-26 00:15",
-   "headline": "VOO 當日升 0.8%，主要受思科股價帶動",
-   "source": "Quiver Quantitative",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUYySnQzeTVzUVFwMWxjWjNVOTVneXdpdHFOMXV4azRtSVV0cF93SFBKWTZOSllKRlBZamt1WncwNFhlc2k3dXp6bWlkWS1RZmJFc0ZIaFRXeGd2VVlzaXBQUjVIdzZHaGxQVVNKTmhxbkh1MW9mMXl1SFZXTlo3T2pMWFZfYndNc01aclU3TUo?oc=5",
-   "summary": "標題指 VOO 當日升約 0.8%，主要係思科（CSCO）股價變動帶動，VOO 持有大量大型股。",
-   "level": "low",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "up",
-     "why": "升幅主要來自單一成份股思科，屬大型股分散效應"
-    }
-   ],
-   "takeaway": "VOO 係大市基金，單一股升跌影響有限；你唔使因今日升幅而有任何行動。",
-   "found": "2026-12-26 22:30"
   }
  ]
 }

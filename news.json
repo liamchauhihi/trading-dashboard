@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:00+08:00",
+ "generated": "2026-12-28T18:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,8 +9,8 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": true,
- "model": "haiku",
+ "claude_ok": false,
+ "model": null,
  "claude_at": "2026-12-28T12:00+08:00",
  "summary": "市場開始押注聯儲局 2027 年首季或會連續加息，特朗普同時再度要求減息，利率方向有分歧，大市波幅可能加大。NVDA 受中國晶片法案影響最直接。台積電、GOOG 暫時冇相關新聞。",
  "items": [

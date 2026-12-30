@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:00+08:00",
+ "generated": "2026-12-30T22:30+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,8 +9,8 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": true,
- "model": "haiku",
+ "claude_ok": false,
+ "model": null,
  "claude_at": "2026-12-30T18:00+08:00",
  "summary": "美股三大指數收低，大型科技股回落，市場開始押注聯儲局 2027 年可能加息，債息高企。對你持倉的影響：科技股比重高嘅 NVDA、TSM、GOOG 同 QQQ 系列壓力較大；VOO 較分散，影響較細。",
  "items": [

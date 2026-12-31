@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T22:30+08:00",
+ "generated": "2027-01-01T01:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -9,8 +9,8 @@
   "QQQ",
   "SNDK"
  ],
- "claude_ok": true,
- "model": "haiku",
+ "claude_ok": false,
+ "model": null,
  "claude_at": "2026-12-31T22:30+08:00",
  "summary": "年尾市場偏弱：聯儲局紀要偏鷹，摩根士丹利預測 2027 年加息三次，油價急升令美股期貨開市前下跌。今日持倉跌幅都細（大市約 0.1%，NVDA 跌 0.35%，TSM 升 0.37%），主要風險係息口同油價。",
  "items": [

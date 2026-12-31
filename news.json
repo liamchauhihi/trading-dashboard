@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T04:45+08:00",
+ "generated": "2026-12-31T08:00+08:00",
  "holdings": [
   "TSM",
   "GOOG",
@@ -11,9 +11,101 @@
  ],
  "claude_ok": true,
  "model": "haiku",
- "claude_at": "2026-12-31T04:45+08:00",
- "summary": "最重要係聯儲局紀要偏鷹，官員傾向繼續加息，加上 AI 股前景受質疑，道指跌穿 5 萬點，大市承壓。對持倉：QQQ、QQQM、VOO 主要受大市拖累；NVDA 跌 2.7%，有報道指資金轉去博通，又面對中國對手壓力；TSM 就受中美晶片政策消息影響。",
+ "claude_at": "2026-12-31T08:00+08:00",
+ "summary": "聯儲局紀要偏鷹係大市主調，會影響 QQQ、QQQM、VOO。晶片股方面，Google 自家 AI 晶片消息令 NVDA 受關注。GOOG 因安全事件股價向支持位靠近。SNDK 暫時冇新相關新聞。持倉昨日升跌都未超過 3%。",
  "items": [
+  {
+   "time": "2026-12-31 07:10",
+   "headline": "Google 自家 AI 晶片急升，NVDA 或受壓",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxMdVlHWGRFTTBaWFl1Ukd2aDktamJDUXh0UkxxLWUwUDlUMFJURnd5NXJmU1lMZ3hnNVZfb3YxYW5oeWtHOGxCR3hiM1dnNzQzMk9RQkNVN29HLTh5TFJ4NVZ4TVNlMXpZanNOUkc2YTlPUGg2X20yS01kMXlGOUptemxRcklRamV0SWlIVHRwcFh3V2dpV3VuaXhHbXRrUmRVMEV0aG1vYWh6N3QtXy1hNjJ0UTRadw?oc=5",
+   "summary": "標題指 Google 自家 AI 晶片進展加速，令市場留意英偉達嘅競爭壓力，但未有具體數字。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "NVDA",
+     "dir": "down",
+     "why": "市場擔心 Google 自家晶片會搶走部分 AI 晶片需求"
+    },
+    {
+     "sym": "GOOG",
+     "dir": "mixed",
+     "why": "自家晶片發展可能有利，但報道未有業績數字"
+    }
+   ],
+   "takeaway": "NVDA 已由高位跌約 51%，留意之後動向，唔使單靠一條標題決定。",
+   "found": "2026-12-31 08:00"
+  },
+  {
+   "time": "2026-12-31 06:39",
+   "headline": "Google 遭入侵，GOOG 股價向支持位靠近",
+   "source": "FXLeaders",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlphTmc5cUk1clpRQVRIX29ZVkpDaWQ2cnNFaTkxMjFwbk0tOG1vak16TTFrWXFQWm44LVN2NUl6am1HeF8xLWJFQXdhUzJUSkVYYUwtdFU5Yi0tZTM2cGJtQkZiQUVRMEpQSm8ta1FEVWlqOFR1bUhBcG84cDdDYjR5dDh2TXQzbGRZUXBFMk1LdE9QZnRlQlBjUzZud2xuWWlIWURNSHotTDlZSzZ0ZjRBUGRrZzRXc01IY1hrNHVtV0k?oc=5",
+   "summary": "Google 被揭出 AI 模型代碼遭盜，市場質疑其網絡安全，GOOG 跌幅大過大市，股價靠近支持位。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "down",
+     "why": "安全事件令市場憂慮，股價靠近支持位"
+    }
+   ],
+   "takeaway": "留意 Google 官方回應同之後嘅安全披露；昨日 GOOG 跌 1.19%，未超過 3%。",
+   "found": "2026-12-31 08:00"
+  },
+  {
+   "time": "2026-12-31 06:18",
+   "headline": "晶片股調整「看來已完成」，台積電今年仍升約 13%",
+   "source": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYllTcmwxR1BoaFd1YTVUdkg1eWhLamN3LW1vZUhCdVhkQmF0QWtlRVB6NVdqUmk4VTN5UWpMdXJlOW9yeHFNaUxIaU5mZk1rcDNIWXJnS243Rm9rQTE3d0xja2JvNms2OEtVRURsU2NlYVdNSVNNd1AtQWxGNHFCSlNIQVZPb3ByY1g0a2VBcmlwTkhiSHllRV84bUpxNGxzMGJYR3lZX2dabEtCQWtUUG5kY1FCdGVsUXFkejQ1YVY0RDJhSFloS05VZ2d1M3dvOHVFYUgtT21SbnhGdmZ3Rw?oc=5",
+   "summary": "Mike Wilson 認為晶片股調整已完成；台積電今年累積仍升約 13%，但年尾有回調。",
+   "level": "medium",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "up",
+     "why": "行業情緒轉穩，但只係分析員睇法"
+    },
+    {
+     "sym": "NVDA",
+     "dir": "up",
+     "why": "同屬晶片板塊，情緒有機會受惠，但未必保證"
+    }
+   ],
+   "takeaway": "呢個係分析員睇法，唔係保證；留意之後幾日嘅實際走勢。",
+   "found": "2026-12-31 08:00"
+  },
+  {
+   "time": "2026-12-31 05:13",
+   "headline": "聯儲局紀要被解讀為 2027 年較難捱",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSEFobGNCcWpXRlBaYWpzTHg3bzg0OXpsWWtkT2RGcTVtRmF0VmhlajRxbUlfOWZVRnVKdm5kRkJraUJ1ekw0N1NBd2dlSF92UUExSkFqemRLTFBfcHpsQi02RE4tNlcwWGFSOFVNUG1CTVlwV3BpY3ljVlgtU05PRUN3Z0VOdkRtczR5R2ZieC1YLTY2blB3OUY0QUdHME01VjJr?oc=5",
+   "summary": "分析員指聯儲局會議紀要顯示 2027 年環境較難，市場擔心利率會維持高位。",
+   "level": "high",
+   "scope": "market",
+   "affects": [
+    {
+     "sym": "QQQ",
+     "dir": "down",
+     "why": "納指 100 成分股多屬科技股，對利率較敏感"
+    },
+    {
+     "sym": "QQQM",
+     "dir": "down",
+     "why": "同 QQQ 追蹤納指 100，同樣受利率預期影響"
+    },
+    {
+     "sym": "VOO",
+     "dir": "down",
+     "why": "大市股，受利率同大市情緒影響"
+    }
+   ],
+   "takeaway": "唔使因一篇評論即刻行動，留意之後通脹同就業數據，以及聯儲局官員講話。",
+   "found": "2026-12-31 08:00"
+  },
   {
    "time": "2026-12-31 04:28",
    "headline": "華為營收創新高，中國對手加大投資",
@@ -140,6 +232,24 @@
    "found": "2026-12-31 04:45"
   },
   {
+   "time": "2026-12-31 04:07",
+   "headline": "台積電 2027 年資本開支或達 800 億美元",
+   "source": "Yahoo Finance Singapore",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaUg0Rko5TEVBZ25sT2VuOEdtRmFRQmZGb2MyeXlpZExRVHdzc1dPYlBuZF9HVmFxcU12clYzZHhTZ2xCTXl6bElFTTc2Z0dKblQ2WHlMOWgtRlFlS19RTHVQRHByMm9XUkxISWVYTGs0a0ZrZXh2OWJ4WGNIN3VXY0Z5TzRGZUs3b1Z0UF96MlBKeVlnTmtac2ZoT3oyUQ?oc=5",
+   "summary": "報道提到台積電 2027 年資本開支或約 800 億美元，亦提及晶片價格可能再升。",
+   "level": "medium",
+   "scope": "stock",
+   "affects": [
+    {
+     "sym": "TSM",
+     "dir": "mixed",
+     "why": "投資大增代表公司積極擴充，但成本同時上升"
+    }
+   ],
+   "takeaway": "資本開支大增未必即時提升盈利，留意公司正式指引同業績數字。",
+   "found": "2026-12-31 08:00"
+  },
+  {
    "time": "2026-12-31 03:56",
    "headline": "Burry 轉持博通，英偉達今日跌約 3%",
    "source": "24/7 Wall St.",
@@ -174,6 +284,24 @@
    ],
    "takeaway": "SNDK 業務轉向 AI 同數據中心係正面結構轉變，但仍受記憶體價格週期影響。",
    "found": "2026-12-31 04:45"
+  },
+  {
+   "time": "2026-12-31 03:36",
+   "headline": "Google 披露 AI 模型代碼被盜，網絡安全股齊升",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fdDlUeWpNQ3NsSkVmOURkZURyOVp4eFZPZWRnY3E5R2hPNENtVnBYSVJ4aGNKTGxuMU12RkVaTUJMcDRSNEhNREdYX19OenVIZVBOc0RRb2M3WW5rLVpqdk1YQW9mempMN2cxQmVwdnhhZ3M?oc=5",
+   "summary": "Okta 盤中一度升 8.9%，同業網絡安全股同日上升。",
+   "level": "low",
+   "scope": "sector",
+   "affects": [
+    {
+     "sym": "GOOG",
+     "dir": "mixed",
+     "why": "Google 自己受事件影響，但同業股價反而上升"
+    }
+   ],
+   "takeaway": "如果你持有 GOOG，留意之後嘅安全披露同官方跟進，暫時唔使因呢條新聞即刻改變想法。",
+   "found": "2026-12-31 08:00"
   },
   {
    "time": "2026-12-31 02:49",
@@ -739,144 +867,6 @@
     }
    ],
    "takeaway": "政治同央行嘅爭拗會令波動加大，但暫時冇直接改變你持股嘅基本面。",
-   "found": "2026-12-30 08:00"
-  },
-  {
-   "time": "2026-12-30 07:01",
-   "headline": "美股三大指數收低，大型科技股再度回落",
-   "source": "Temple Daily Telegram",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZFU4M0p0VU9ZZ1RNam9UMi15cU1nMkRyWmpROTFNVmE5ODVNaGxCRXFuYTdmTUdqNkdCOHNzTEJiT2VrVVJsN0pNenQtS1h4ZVo3NmdyV2MtYl80VGxaMnpCY3dJN2FsSngzQzRXd2pQX0N0M1ozbEczN1FFOElPdTIwaEc?oc=5",
-   "summary": "華爾街股市收低，大型科技股再次拖累大市。詳情要睇原文。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "QQQ",
-     "dir": "down",
-     "why": "科技股回落，納指同 QQQ 受壓"
-    },
-    {
-     "sym": "VOO",
-     "dir": "down",
-     "why": "大型科技股佔 S&P 500 好大比重，所以 VOO 跟住跌"
-    }
-   ],
-   "takeaway": "指數 ETF 跌得較少係正常。短線波動大，唔使因一日跌而即時行動。",
-   "found": "2026-12-30 08:00"
-  },
-  {
-   "time": "2026-12-30 06:56",
-   "headline": "債息升，大市跌勢擴大",
-   "source": "Investor's Business Daily",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmtUdEItS0xvb1NKWGE0NzlNc2ZKTXpKblBDNGJNSGlhTi1TdlRpd2loaV9vckZKS3FHU1F6R093UE9fNmhkelBybVc3bE8xdzhRQWg0bEZvRTBKSFBfVFgxd2JiX0ZSUnpINmVrZmgzdHp1YVNZSnRWVWpHNGV4WEhGY3VtaW5LYXhTNnpCY25Hd2JUWVRlRERiWEhRbXlvT2J3Ng?oc=5",
-   "summary": "美國國債息上升，令股市指數跌勢擴大。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "down",
-     "why": "債息高，大型股估值受壓，指數 ETF 跟住跌"
-    },
-    {
-     "sym": "QQQM",
-     "dir": "down",
-     "why": "科技股對利率較敏感，債息升時壓力更大"
-    }
-   ],
-   "takeaway": "債息係主要壓力來源。如果你計劃買入，可留意債息會唔會繼續升。",
-   "found": "2026-12-30 08:00"
-  },
-  {
-   "time": "2026-12-30 06:44",
-   "headline": "Google Gemini 遭黑客偷代碼，大市連跌",
-   "source": "Stocktwits",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSDhqYll0NWQ0YTRvbGN1UVV5S2M1Z29UME9leXBZekNaTUdGSDhlUGlUSTBKSTU4bnB2WmQxaTgwR3Z1LWRzV2tiZGdzZmpHY3QxZWhNVDZQY2FsVldQV1lhVjc2Rmh0cUpJcU14aVIxaFRzWjR1SmxDcEwyTUJzbzhqZ2ZBbGhJTmlIZnR5SUdUNVVUWW5HVmgxdWk4cmh5Uk1NazhvVUEyUUhYV2dWYmxXYnJqdFR6RE5HWWdqRVZVYU5lZHFYNzhBTVp5enJWY1pJS2NjSFhES2ZlSWRNSzYtR1RjWWVIUU9uY2tCd1I1bHJHVXNfN1gzVXF3QndJcGIxblEycWhtZw?oc=5",
-   "summary": "報道指 Google 的 Gemini 遭網絡攻擊，標普 500 同納指一星期內跌幅最大，報道點名 NVDA、GOOG 等股票。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "GOOG",
-     "dir": "down",
-     "why": "Gemini 代碼被偷，消息令 Google 股價受壓"
-    },
-    {
-     "sym": "NVDA",
-     "dir": "down",
-     "why": "報道點名佢，屬大型科技股，跟隨大市下跌"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "down",
-     "why": "納指下跌，QQQ 同 QQQM 成分股以科技股為主"
-    }
-   ],
-   "takeaway": "主要係大市情緒拖累，唔係你持股單獨出事。留意之後 Google 有冇進一步披露。",
-   "found": "2026-12-30 08:00"
-  },
-  {
-   "time": "2026-12-30 05:45",
-   "headline": "台積電跌幅大過大市，標題指出",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWTJBb2hMdmJkbHVNUlFIbDJERVo5UkZfTW8tZkZMM2pua0ZGNm9JYWptTUJ5dnJ0bkpPbFNOTVVRSmpfQVdPcDROVW4yb1dzLXQ2NHdkRmo5bXNueTJyNF9hWk8wUHRKSGcwTGlNN0I2LTJHUEM1UlFqbDkxa2JvVHVJMkI4SVB5TkZQWnV3US0wdw?oc=5",
-   "summary": "文章標題指台積電（TSM）跌幅大過大市。詳細原因要睇原文。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "TSM",
-     "dir": "down",
-     "why": "上一個交易日跌約 1.6%，跌幅大過大市"
-    }
-   ],
-   "takeaway": "跌幅未到 3%，暫時唔需要特別行動。留意下一次業績同 AI 訂單消息。",
-   "found": "2026-12-30 08:00"
-  },
-  {
-   "time": "2026-12-30 05:37",
-   "headline": "大行 Mizuho 對英偉達發出提醒",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU2JWeWU2WURTWktrZTU5TUp0b280WTM0Z093aTBoeTFHUUxSdDV3SlhtOENlSVVTbHNQd2pWNjdSdzlOemE0MjFxZ1lWbVcxYUpqVzdmeXhoV1dsLW44NTFPOExqZWc3SVk4QXc3SHVycW1TLWlZdGNFWlQ3NmpJSC1ZZzA2VmVEek5rMWdfNU9PeVdKUXUtZnhEN0pLLUNDeWwxRGJKWWVZTG9XaVUybTM0Yw?oc=5",
-   "summary": "標題指 Mizuho 向英偉達投資者發出提醒，詳細內容要睇原文。",
-   "level": "medium",
-   "scope": "stock",
-   "affects": [
-    {
-     "sym": "NVDA",
-     "dir": "down",
-     "why": "分析師提醒通常令投資者更謹慎，對股價有short-term壓力"
-    }
-   ],
-   "takeaway": "分析師意見只係參考。你可以自己睇清楚原因再決定。",
-   "found": "2026-12-30 08:00"
-  },
-  {
-   "time": "2026-12-30 05:27",
-   "headline": "聯儲局紀要今晚公布，市場押注 1 月加息",
-   "source": "investingLive",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQck9jNkdrLVhfTnRVbDZoZjV4Q00yQ21qakRDTVBVU1FuR0ZvRm9qc3luSTROSjhQcUNkV2xXRG1UOFUtT1p5UkktX19mUE85TUdsTklESXhCNVBmUkFKbjg0UkhsaU9lTGF2Y01zR3Aza2lhUUJpLXFhbm1wTlBMVGp4Z1pxVmw3OTV2Q2xOam5lRzJrX0VmNENnMl85b1NRZFpmS2pnbU55ZjlfemxZaHNuaGU4QWVOdHpGbQ?oc=5",
-   "summary": "市場預計聯儲局紀要可能顯示加息討論，有人押注 1 月加息。",
-   "level": "high",
-   "scope": "market",
-   "affects": [
-    {
-     "sym": "VOO",
-     "dir": "down",
-     "why": "加息預期令股市估值受壓"
-    },
-    {
-     "sym": "QQQ",
-     "dir": "down",
-     "why": "科技股增長股對加息較敏感"
-    },
-    {
-     "sym": "SNDK",
-     "dir": "down",
-     "why": "高息同強勢美元會令高波幅股票承壓"
-    }
-   ],
-   "takeaway": "紀要公布前後波動可能較大。唔好因一份紀要即時改變長線持股計劃。",
    "found": "2026-12-30 08:00"
   }
  ]
